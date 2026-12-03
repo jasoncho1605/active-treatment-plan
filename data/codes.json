@@ -1,5 +1,5 @@
 {
- "source": "Common Spinal ICD-10 Codes and CPT Codes (school handout). Not an exhaustive list.",
+ "source": "Common Spinal ICD-10 Codes and CPT Codes (Parker University handout). Not an exhaustive list.",
  "rules": [
   "Pain codes (M54.2, M54.6, M54.50, M54.59): on exam day, only use as the primary diagnosis on the treatment plan if more testing is needed for a suspected working diagnosis. List the suspected working diagnosis in the text box with the primary diagnosis on VO. If a better code fits the exam evidence, do not use these as the primary diagnosis.",
   "Internal structural diagnoses (spondylosis, disc herniation) need objective evidence (imaging).",

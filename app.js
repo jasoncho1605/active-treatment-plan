@@ -89,12 +89,12 @@ function options(p) {
     const items = all.filter((it) => columnsFor(it.name).includes(col) && (c.modalities.includes(it) || col === "Needling"));
     const v = verdict([col], p.id);
     if (v.empty && !items.length) continue;
-    out.push({ key: "mod-" + col, title: label(col), col, v, items, detail: items.length ? names(items) : "School guidance" });
+    out.push({ key: "mod-" + col, title: label(col), col, v, items, detail: items.length ? names(items) : "Parker University guidance" });
   }
   const other = c.modalities.filter((it) => !columnsFor(it.name).length);
   if (other.length) out.push({ key: "other", title: "Referral and other options", col: null, v: verdict([], p.id), items: other, detail: names(other) });
   out.push({ key: "education", title: "Patient education", col: "Education", v: verdict(["Education"], p.id), items: [], detail: "What to tell the patient" });
-  for (const col of INFO_COLS) { const v = verdict([col], p.id); if (!v.empty) out.push({ key: "info-" + col, title: label(col), col, v, items: [], detail: "School guidance" }); }
+  for (const col of INFO_COLS) { const v = verdict([col], p.id); if (!v.empty) out.push({ key: "info-" + col, title: label(col), col, v, items: [], detail: "Parker University guidance" }); }
   return out;
 }
 function itemCode(p, it) { const v = verdict(columnsFor(it.name), p.id); return v.empty ? it.evidence : v.code; }
@@ -157,8 +157,8 @@ function render() {
 // ---------- home ----------
 function renderHome() {
   setRegion(null);
-  let h = `<section class="hero wrap"><h1 class="disp">Treatment<br>Plan</h1><div class="eyebrow">Backed by your school's evidence</div>
-  <p>You have the diagnosis. See what your school's evidence supports, with the exact exercises and doses.</p>
+  let h = `<section class="hero wrap"><h1 class="disp">Active<br>Treatment Plan</h1><div class="eyebrow">Backed by Parker University's evidence</div>
+  <p>You have the diagnosis. See what Parker University's evidence supports, with the exact exercises and doses.</p>
   <button class="bigsearch" data-search type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Search injury, e.g. rolled ankle<kbd>Ctrl K</kbd></button></section>`;
   h += `<section class="sect wrap"><div class="eyebrow">Regions</div><div class="tilegrid">${REGIONS.map(([name, short, fill]) => `<button class="rtile" style="background:${fill}" data-region="${esc(name)}" type="button"><span class="n"></span><span class="t">${esc(short)}</span></button>`).join("")}</div></section>`;
   h += `<section class="sect wrap"><div class="eyebrow">From your classes</div><div class="feature">
@@ -167,7 +167,7 @@ function renderHome() {
   </div></section>`;
   h += `<section class="sect wrap" style="padding-bottom:96px"><div class="eyebrow">How it works</div><div class="steps">
     <div class="step"><b>1</b><h3>Find the diagnosis</h3><p>Search by name, alias or ICD-10. Set left or right and the full code fills in.</p></div>
-    <div class="step"><b>2</b><h3>Open a treatment</h3><p>Options are sorted by your school's guideline sheet. Click any one to see the specifics.</p></div>
+    <div class="step"><b>2</b><h3>Open a treatment</h3><p>Options are sorted by Parker University's guideline sheet. Click any one to see the specifics.</p></div>
     <div class="step"><b>3</b><h3>Copy what you need</h3><p>Copy an exercise with its sets and reps, or copy an article citation.</p></div>
   </div></section>`;
   $("#view").innerHTML = h;
@@ -194,7 +194,7 @@ function renderPlan() {
 
   const t = timelineStat(p);
   let h = `<section class="chero"><div class="wrap"><div class="eyebrow">${esc(short)}${p.kind === "refer" ? " · Refer out" : ""}</div><h1 class="disp">${esc(p.name)}</h1>`;
-  if (icd) h += `<div class="icdline"><span class="k">ICD-10</span><span class="code disp">${esc(icdCode(icd))}</span><span class="nm">${esc(icd.name)}</span>${icd.school ? `<span class="schooltag">School reference</span>` : ""}</div>`;
+  if (icd) h += `<div class="icdline"><span class="k">ICD-10</span><span class="code disp">${esc(icdCode(icd))}</span><span class="nm">${esc(icd.name)}</span>${icd.school ? `<span class="schooltag">Parker University</span>` : ""}</div>`;
   else h += `<div class="icdline"><span class="k">ICD-10</span><span class="nocode">No confirmed code. Look it up in VO.</span></div>`;
   h += `<div class="stats">`;
   if (p.kind !== "refer") h += `<div><span>Levels</span><b>${p.phases.length}</b></div><div><span>${t[0]}</span><b>${esc(t[1])}</b></div><div><span>Sources</span><b>${p.sources.length}</b></div>`;
@@ -208,7 +208,7 @@ function renderPlan() {
   } else {
     h += `<h2 class="disp">Treatment plan</h2><p>Click any option to see exactly what it is.</p></div>`;
     const opts = options(p);
-    const tiers = [["S", "Recommended by your school", (o) => o.v.code === "S"], ["M", "Mixed evidence", (o) => o.v.code === "M"], ["N", "Not rated by your school", (o) => !o.v.code], ["X", "Not recommended", (o) => o.v.code === "X"]];
+    const tiers = [["S", "Recommended by Parker University", (o) => o.v.code === "S"], ["M", "Mixed evidence", (o) => o.v.code === "M"], ["N", "Not rated by Parker University", (o) => !o.v.code], ["X", "Not recommended", (o) => o.v.code === "X"]];
     for (const [k, title, f] of tiers) {
       const list = opts.filter(f);
       if (!list.length) continue;
@@ -223,14 +223,14 @@ function optHTML(p, o) {
   const open = S.open.has(o.key);
   const cpt = billing(o.col).replace("*", "");
   const [k, st] = statusOf(o);
-  let h = `<div class="opt ${open ? "open" : ""}"><div class="opt-main" data-open="${o.key}"><span><div class="t">${esc(o.title)}</div><div class="s">${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}<span>${esc(o.detail)}</span>${o.v.summary ? `<span>School: ${esc(o.v.summary)}</span>` : ""}${billing(o.col).endsWith("*") ? "<span>Billable Items</span>" : ""}</div></span><span class="status ${k}">${st}</span><button class="caret" type="button" aria-label="${open ? "Hide" : "Show"} details" aria-expanded="${open}">›</button></div>`;
+  let h = `<div class="opt ${open ? "open" : ""}"><div class="opt-main" data-open="${o.key}"><span><div class="t">${esc(o.title)}</div><div class="s">${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}<span>${esc(o.detail)}</span>${o.v.summary ? `<span>Parker: ${esc(o.v.summary)}</span>` : ""}${billing(o.col).endsWith("*") ? "<span>Billable Items</span>" : ""}</div></span><span class="status ${k}">${st}</span><button class="caret" type="button" aria-label="${open ? "Hide" : "Show"} details" aria-expanded="${open}">›</button></div>`;
   if (!open) return h + `</div>`;
   h += `<div class="detail">`;
   if (o.key === "exercise") {
     const ph = p.phases[S.level];
     h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div>`;
     ph.exercises.forEach((ex) => {
-      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div><div class="cue">${esc(ex.cue)}</div></span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
+      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}<div class="cue">${esc(ex.cue)}</div></span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
     });
     h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
   } else if (o.key === "education") {
@@ -241,9 +241,9 @@ function optHTML(p, o) {
       const code = itemCode(p, it);
       h += `<div class="item ${code === "X" ? "x" : ""}"><span><div class="nm">${esc(it.name)}</div><div class="cue">${esc(it.detail)}${it.ref ? ` [${it.ref}]` : ""}</div></span><span class="mini ${code}">${TAGTEXT[code] || code}</span></div>`;
     });
-  } else h += `<div class="note" style="margin-top:0">No specific technique listed for this condition. See your school's guidance below.</div>`;
+  } else h += `<div class="note" style="margin-top:0">No specific technique listed for this condition. See Parker University's guidance below.</div>`;
   const refs = o.col ? schoolRows(p.id).filter((r) => r.marks[o.col]) : [];
-  if (refs.length) h += `<div class="refs">${refs.map((r) => { const m = r.marks[o.col]; return `<div class="ref"><span class="schooltag">School reference</span><span class="mini ${m === "rec" ? "S" : m === "not" ? "X" : "M"}">${m === "rec" ? "Recommended" : m === "not" ? "Not recommended" : "Unclear"}</span>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.reference)} ↗</a>` : `<span>${esc(r.reference)}</span>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>`; }).join("")}</div>`;
+  if (refs.length) h += `<div class="refs">${refs.map((r) => { const m = r.marks[o.col]; return `<div class="ref"><span class="schooltag">Parker University</span><span class="mini ${m === "rec" ? "S" : m === "not" ? "X" : "M"}">${m === "rec" ? "Recommended" : m === "not" ? "Not recommended" : "Unclear"}</span>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.reference)} ↗</a>` : `<span>${esc(r.reference)}</span>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>`; }).join("")}</div>`;
   return h + `</div></div>`;
 }
 
@@ -261,9 +261,9 @@ function infosHTML(p) {
   if (p.flags && p.flags.length && p.kind !== "refer") h += `<details class="info"><summary><span class="lamp X"></span>Red flags: refer out if</summary><div class="body"><ul>${p.flags.map((f) => `<li>${esc(f)}</li>`).join("")}</ul></div></details>`;
   const rows = schoolRows(p.id);
   h += `<span id="evidence"></span>`;
-  if (rows.length) h += `<details class="info" open><summary><span class="schooltag">School reference</span>From your school's sheet</summary><div class="body">${rows.map((r) => `<div class="src"><div class="src-h">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener"><b>${esc(r.reference)}</b> ↗</a>` : `<b>${esc(r.reference)}</b>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>${r.notes.map((n) => `<div class="n">${esc(n)}</div>`).join("")}</div>`).join("")}</div></details>`;
+  if (rows.length) h += `<details class="info" open><summary><span class="schooltag">Parker University</span>From Parker University's sheet</summary><div class="body">${rows.map((r) => `<div class="src"><div class="src-h">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener"><b>${esc(r.reference)}</b> ↗</a>` : `<b>${esc(r.reference)}</b>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>${r.notes.map((n) => `<div class="n">${esc(n)}</div>`).join("")}</div>`).join("")}</div></details>`;
   const schoolLinks = new Set(D.school.map((r) => r.link).filter(Boolean));
-  h += `<details class="info"><summary>Other sources</summary><div class="body">${p.sources.map((s, i) => `<div class="src"><div class="src-h"><span>${schoolLinks.has(s.url) ? `<span class="schooltag">School reference</span> ` : ""}${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${i + 1}. ${esc(s.cite)} ↗</a>` : `${i + 1}. ${esc(s.cite)}`}</span>${copyBtn(cite(s.cite, s.url), "reference")}</div></div>`).join("")}</div></details>`;
+  h += `<details class="info"><summary>Other sources</summary><div class="body">${p.sources.map((s, i) => `<div class="src"><div class="src-h"><span>${schoolLinks.has(s.url) ? `<span class="schooltag">Parker University</span> ` : ""}${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${i + 1}. ${esc(s.cite)} ↗</a>` : `${i + 1}. ${esc(s.cite)}`}</span>${copyBtn(cite(s.cite, s.url), "reference")}</div></div>`).join("")}</div></details>`;
   return h + `</div>`;
 }
 
@@ -288,7 +288,7 @@ function renderScreening() {
   setRegion(null);
   const list = D.move.assessments.filter((a) => !S.filter || a.region === S.filter);
   const regs = MOVE_REGIONS.filter((r) => D.move.assessments.some((a) => a.region === r));
-  let h = `<section class="libhero wrap"><h1 class="disp">Screening</h1><p>Every functional assessment from your FAP class. Mark pass or fail. Each one shows what a fail means and the exercises the guide points to.</p><div class="srcline"><span class="schooltag">School reference</span>${esc(D.move.sources.fap)}</div>
+  let h = `<section class="libhero wrap"><h1 class="disp">Screening</h1><p>Every functional assessment from your FAP class. Mark pass or fail. Each one shows what a fail means and the exercises the guide points to.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(D.move.sources.fap)}</div>
   <div class="chips" role="group" aria-label="Filter by region"><button class="chip" data-filter="" aria-pressed="${!S.filter}" type="button">All</button>${regs.map((r) => `<button class="chip" data-filter="${esc(r)}" aria-pressed="${S.filter === r}" type="button">${esc(regionOf(r)[1])}</button>`).join("")}</div></section>`;
   h += `<div class="wrap libwork"><div class="cards">${list.map(assessHTML).join("")}</div></div>`;
   $("#view").innerHTML = h;
@@ -311,7 +311,7 @@ function renderExercises() {
   setRegion(null);
   const weeks = [...new Set(D.move.exercises.map((e) => e.week))];
   const list = D.move.exercises.filter((e) => !S.filter || e.week === S.filter);
-  let h = `<section class="libhero wrap"><h1 class="disp">Exercise library</h1><p>Every exercise from your PT lab guide: what it's for, who it's for, the dose, how to cue it and what to watch for. Copy any exercise with its dose.</p><div class="srcline"><span class="schooltag">School reference</span>${esc(D.move.sources.pt2)}</div>
+  let h = `<section class="libhero wrap"><h1 class="disp">Exercise library</h1><p>Every exercise from your PT lab guide: what it's for, who it's for, the dose, how to cue it and what to watch for. Copy any exercise with its dose.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(D.move.sources.pt2)}</div>
   <div class="chips" role="group" aria-label="Filter by section"><button class="chip" data-filter="" aria-pressed="${!S.filter}" type="button">All</button>${weeks.map((w) => `<button class="chip" data-filter="${esc(w)}" aria-pressed="${S.filter === w}" type="button">${esc(w)}</button>`).join("")}</div></section>`;
   h += `<div class="wrap libwork"><div class="cards">${list.map(exHTML).join("")}</div></div>`;
   $("#view").innerHTML = h;
@@ -334,7 +334,7 @@ function exHTML(e) {
 function renderCodes() {
   setRegion(null);
   const c = D.codes;
-  let h = `<section class="libhero wrap"><h1 class="disp">Codes</h1><p>ICD-10 and CPT codes from your school's handout. Not an exhaustive list.</p><div class="srcline"><span class="schooltag">School reference</span>Common spinal ICD-10 and CPT codes handout</div></section><div class="wrap codes" style="padding-bottom:90px">`;
+  let h = `<section class="libhero wrap"><h1 class="disp">Codes</h1><p>ICD-10 and CPT codes from the Parker University handout. Not an exhaustive list.</p><div class="srcline"><span class="schooltag">Parker University</span>Common spinal ICD-10 and CPT codes handout</div></section><div class="wrap codes" style="padding-bottom:90px">`;
   h += `<section class="sect" style="padding-top:30px"><div class="eyebrow">Rules</div><div class="group">${c.rules.map((r) => `<div class="rule">${esc(r)}</div>`).join("")}</div></section>`;
   h += `<section class="sect"><div class="eyebrow">Therapy codes (CPT) · * goes in Billable Items, not Procedure</div><div class="group">${c.cpt.map((x) => `<div class="coderow"><b>${esc(x.code + (x.billable ? "*" : ""))}</b><span>${esc(x.name)}</span></div>`).join("")}</div></section>`;
   for (const g of c.icd) h += `<section class="sect"><div class="eyebrow">ICD-10 · ${esc(g.group)}${g.note ? " · " + esc(g.note) : ""}</div><div class="group">${g.codes.map((x) => `<div class="coderow"><b>${esc(x.code)}</b><span>${esc(x.name)}</span></div>`).join("")}</div></section>`;

@@ -63,12 +63,13 @@
       "why": "Jaw exercise improves pain and opening."
      },
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, nod gently",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 2,
-      "why": "Neck exercise improved jaw pain and function."
+      "why": "Neck exercise improved jaw pain and function.",
+      "pt": "cxretraction"
      },
      {
       "name": "Diaphragmatic breathing",
@@ -528,12 +529,13 @@
       "why": "SNAGs reduced dizziness for up to 12 months in the Reid trial."
      },
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, nod gently",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 3,
-      "why": "Deep neck flexor work is part of neck care."
+      "why": "Deep neck flexor work is part of neck care.",
+      "pt": "cxretraction"
      },
      {
       "name": "Active neck range of motion",
@@ -730,12 +732,13 @@
     "goal": "Reduce muscle tension and headache intensity.",
     "exercises": [
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, nod gently",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 1,
-      "why": "Neck exercise is part of chiropractic guideline care for tension type headache."
+      "why": "Neck exercise is part of chiropractic guideline care for tension type headache.",
+      "pt": "cxretraction"
      },
      {
       "name": "Upper trapezius stretch",
@@ -989,12 +992,13 @@
       "why": "This dose reduced migraine days in the meta-analysis."
      },
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 2,
-      "why": "Neck exercise when neck pain goes with the migraine."
+      "why": "Neck exercise when neck pain goes with the migraine.",
+      "pt": "cxretraction"
      },
      {
       "name": "Relaxation or breathing practice",
@@ -1694,12 +1698,13 @@
     "goal": "Reduce tension, restore comfortable motion.",
     "exercises": [
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, nod gently",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 1,
-      "why": "Deep neck flexor training is a core exercise in the neck pain guideline and reduces pain."
+      "why": "Deep neck flexor training is a core exercise in the neck pain guideline and reduces pain.",
+      "pt": "cxretraction"
      },
      {
       "name": "Upper trapezius stretch",
@@ -1718,12 +1723,13 @@
       "why": "Stretching combined with strengthening is recommended for neck pain with mobility deficits."
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Support the head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 1,
-      "why": "Thoracic mobility work is recommended alongside neck care to ease pain and restore motion."
+      "why": "Thoracic mobility work is recommended alongside neck care to ease pain and restore motion.",
+      "pt": "foamroller"
      },
      {
       "name": "Walking",
@@ -1804,12 +1810,13 @@
       "why": "Upper back and shoulder strengthening is effective for chronic neck pain."
      },
      {
-      "name": "One arm row",
+      "name": "Single arm bent over row",
       "dose": "3 x 10 each",
-      "cue": "Neutral neck",
+      "cue": "Same-side leg further back as the pulling arm",
       "video": "",
       "ref": 2,
-      "why": "Scapular strengthening is part of the effective exercise programs for neck pain."
+      "why": "Scapular strengthening is part of the effective exercise programs for neck pain.",
+      "pt": "sabor"
      },
      {
       "name": "Farmer carry",
@@ -1820,12 +1827,13 @@
       "why": "Graded functional loading helps return to normal work and activity."
      },
      {
-      "name": "Landmine press",
+      "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Brace trunk",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 2,
-      "why": "Progressive upper limb strengthening builds tolerance for daily and sport tasks."
+      "why": "Progressive upper limb strengthening builds tolerance for daily and sport tasks.",
+      "pt": "landmine"
      }
     ],
     "progressWhen": "Full work and training without symptom flare ups."
@@ -1963,12 +1971,13 @@
       "why": "Deep neck flexor training is part of the recommended exercise for radiating neck pain."
      },
      {
-      "name": "Median nerve slider",
+      "name": "Nerve flossing (median nerve)",
       "dose": "2 x 10",
-      "cue": "Tilt head toward the arm as the wrist bends back, then reverse. No building tingling",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 1,
-      "why": "Neural mobilization is included in guideline care for neck pain with radiating pain."
+      "why": "Neural mobilization is included in guideline care for neck pain with radiating pain.",
+      "pt": "uefloss"
      },
      {
       "name": "Scapular retraction",
@@ -2057,12 +2066,13 @@
       "why": "Progressive upper back strengthening rebuilds capacity once arm symptoms settle."
      },
      {
-      "name": "One arm row",
+      "name": "Single arm bent over row",
       "dose": "3 x 10 each",
-      "cue": "Neutral neck",
+      "cue": "Same-side leg further back as the pulling arm",
       "video": "",
       "ref": 1,
-      "why": "Scapular strengthening is part of the recommended combined program."
+      "why": "Scapular strengthening is part of the recommended combined program.",
+      "pt": "sabor"
      },
      {
       "name": "Farmer carry",
@@ -2073,12 +2083,13 @@
       "why": "Return to normal activity is the goal of nonoperative care for degenerative radiculopathy."
      },
      {
-      "name": "Landmine press",
+      "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Brace trunk",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 1,
-      "why": "Progressive upper limb loading rebuilds strength for work and sport."
+      "why": "Progressive upper limb loading rebuilds strength for work and sport.",
+      "pt": "landmine"
      },
      {
       "name": "Push up",
@@ -2204,12 +2215,13 @@
     "goal": "Restore upper neck rotation and reduce muscle tension.",
     "exercises": [
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, gentle nod",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 2,
-      "why": "Deep neck flexor training reduced headache frequency in the Jull trial."
+      "why": "Deep neck flexor training reduced headache frequency in the Jull trial.",
+      "pt": "cxretraction"
      },
      {
       "name": "Self SNAG for upper neck rotation",
@@ -2314,12 +2326,13 @@
       "why": "Progressive neck and upper back strengthening is recommended for persistent neck related headache."
      },
      {
-      "name": "One arm row",
+      "name": "Single arm bent over row",
       "dose": "3 x 10 each",
-      "cue": "Neutral neck",
+      "cue": "Same-side leg further back as the pulling arm",
       "video": "",
       "ref": 4,
-      "why": "Scapular strengthening supports long term headache control."
+      "why": "Scapular strengthening supports long term headache control.",
+      "pt": "sabor"
      },
      {
       "name": "Banded neck isometrics, 4 directions",
@@ -2460,12 +2473,13 @@
       "why": "Early active movement is recommended over rest or a collar."
      },
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 1,
-      "why": "Deep neck flexor training is part of guideline care for whiplash."
+      "why": "Deep neck flexor training is part of guideline care for whiplash.",
+      "pt": "cxretraction"
      },
      {
       "name": "Scapular retraction",
@@ -2476,12 +2490,13 @@
       "why": "Scapular exercise is part of the recommended exercise program."
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Support the head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 1,
-      "why": "Thoracic mobility helps restore comfortable neck motion."
+      "why": "Thoracic mobility helps restore comfortable neck motion.",
+      "pt": "foamroller"
      },
      {
       "name": "Walking",
@@ -2562,12 +2577,13 @@
       "why": "Progressive strengthening helps return to full activity."
      },
      {
-      "name": "One arm row",
+      "name": "Single arm bent over row",
       "dose": "3 x 10 each",
-      "cue": "Neutral neck",
+      "cue": "Same-side leg further back as the pulling arm",
       "video": "",
       "ref": 3,
-      "why": "Scapular strengthening supports return to work and sport."
+      "why": "Scapular strengthening supports return to work and sport.",
+      "pt": "sabor"
      },
      {
       "name": "Farmer carry",
@@ -2578,12 +2594,13 @@
       "why": "Graded return to normal activity is the main recommendation."
      },
      {
-      "name": "Landmine press",
+      "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Brace trunk",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 3,
-      "why": "Progressive upper limb loading rebuilds capacity."
+      "why": "Progressive upper limb loading rebuilds capacity.",
+      "pt": "landmine"
      }
     ],
     "progressWhen": "Driving, work and training without symptom flare ups."
@@ -2700,20 +2717,22 @@
       "why": "Movement based care is reasonable for thoracic pain, though the evidence is sparse."
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Hands behind head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 1,
-      "why": "Mobility exercise is one of the few options studied for thoracic pain."
+      "why": "Mobility exercise is one of the few options studied for thoracic pain.",
+      "pt": "foamroller"
      },
      {
-      "name": "Cat camel",
+      "name": "Cat-camel",
       "dose": "2 x 10",
-      "cue": "Slow, full range",
+      "cue": "Hands under shoulders, knees under hips; find end range and relax, smoothly",
       "video": "",
       "ref": 1,
-      "why": "Gentle spinal mobility keeps the area moving while pain settles."
+      "why": "Gentle spinal mobility keeps the area moving while pain settles.",
+      "pt": "catcamel"
      },
      {
       "name": "Diaphragmatic breathing with rib expansion",
@@ -2794,20 +2813,22 @@
     "goal": "Return to full training.",
     "exercises": [
      {
-      "name": "One arm row",
+      "name": "Single arm bent over row",
       "dose": "3 x 10 each",
-      "cue": "Pull to hip",
+      "cue": "Same-side leg further back as the pulling arm",
       "video": "",
       "ref": 2,
-      "why": "Progressive upper back strengthening."
+      "why": "Progressive upper back strengthening.",
+      "pt": "sabor"
      },
      {
-      "name": "Landmine press",
+      "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Brace trunk",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 2,
-      "why": "Progressive upper limb loading for return to activity."
+      "why": "Progressive upper limb loading for return to activity.",
+      "pt": "landmine"
      },
      {
       "name": "Farmer carry",
@@ -2953,12 +2974,13 @@
       "why": "Pain free active motion is first line care for neck pain with mobility deficits."
      },
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, nod gently",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 1,
-      "why": "Deep neck flexor work reduces pain and is part of guideline exercise."
+      "why": "Deep neck flexor work reduces pain and is part of guideline exercise.",
+      "pt": "cxretraction"
      },
      {
       "name": "Scapular retraction",
@@ -3012,12 +3034,13 @@
       "why": "Progressive deep neck flexor strengthening."
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Support the head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 1,
-      "why": "Thoracic mobility supports neck motion."
+      "why": "Thoracic mobility supports neck motion.",
+      "pt": "foamroller"
      }
     ],
     "progressWhen": "Full pain free range of motion."
@@ -3185,20 +3208,22 @@
       "why": "Stretching the shortened muscles is part of effective corrective programs."
      },
      {
-      "name": "Chin tuck",
+      "name": "Cervical retraction (chin tuck)",
       "dose": "3 x 10, 5 sec hold",
-      "cue": "Long neck, nod gently",
+      "cue": "Seated with hips stacked",
       "video": "",
       "ref": 1,
-      "why": "Therapeutic exercise improves forward head posture."
+      "why": "Therapeutic exercise improves forward head posture.",
+      "pt": "cxretraction"
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Support the head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 2,
-      "why": "Thoracic mobility reduces hyperkyphosis."
+      "why": "Thoracic mobility reduces hyperkyphosis.",
+      "pt": "foamroller"
      },
      {
       "name": "Bruegger posture break",
@@ -3271,12 +3296,13 @@
       "why": "Progressive upper back strengthening."
      },
      {
-      "name": "One arm row",
+      "name": "Single arm bent over row",
       "dose": "3 x 10 each",
-      "cue": "Flat back",
+      "cue": "Same-side leg further back as the pulling arm",
       "video": "",
       "ref": 3,
-      "why": "Scapular strengthening for neck pain."
+      "why": "Scapular strengthening for neck pain.",
+      "pt": "sabor"
      },
      {
       "name": "Farmer carry",
@@ -3674,18 +3700,20 @@
      {
       "name": "Serratus wall slide",
       "dose": "3 x 10",
-      "cue": "Push the wall away as you slide up",
+      "cue": "Humerus at 90, foam roller at eye level, roll it up the wall",
       "video": "",
       "ref": 1,
-      "why": "Serratus control lifts the shoulder girdle."
+      "why": "Serratus control lifts the shoulder girdle.",
+      "pt": "serratus"
      },
      {
-      "name": "Ulnar nerve slider",
+      "name": "Nerve flossing (ulnar nerve)",
       "dose": "2 x 10",
-      "cue": "Gentle, no strong pull",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 3,
-      "why": "Gentle neural mobilization is part of the program's rehab plan."
+      "why": "Gentle neural mobilization is part of the program's rehab plan.",
+      "pt": "uefloss"
      }
     ],
     "progressWhen": "Arms overhead for 1 minute without symptoms."
@@ -3699,12 +3727,13 @@
     "goal": "Graded overhead loading.",
     "exercises": [
      {
-      "name": "Landmine press",
+      "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Ribs down",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 1,
-      "why": "Graded overhead strengthening."
+      "why": "Graded overhead strengthening.",
+      "pt": "landmine"
      },
      {
       "name": "Farmer carry",
@@ -3839,12 +3868,13 @@
     "goal": "Posture awareness and gentle extension.",
     "exercises": [
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Support the head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 3,
-      "why": "Gentle spinal extension is the starting exercise."
+      "why": "Gentle spinal extension is the starting exercise.",
+      "pt": "foamroller"
      },
      {
       "name": "Prone press up on elbows",
@@ -3898,12 +3928,13 @@
       "why": "Scapular stabilizer strengthening."
      },
      {
-      "name": "Plank",
+      "name": "Front plank",
       "dose": "3 x 30 sec",
-      "cue": "Straight line",
+      "cue": "Elbows under shoulders, palms down, toes tucked; Crush the grape: press through the thenar and hypothenar",
       "video": "",
       "ref": 3,
-      "why": "Core strengthening."
+      "why": "Core strengthening.",
+      "pt": "frontplank"
      },
      {
       "name": "Hip flexor and pec stretch",
@@ -4085,20 +4116,22 @@
     "goal": "Endurance in the corrected position.",
     "exercises": [
      {
-      "name": "Side plank on the convex side",
+      "name": "Side bridge on the convex side",
       "dose": "3 x 20 sec",
-      "cue": "Hold the corrected posture",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 2,
-      "why": "Schroth type exercise added to care improves Cobb angle and trunk rotation."
+      "why": "Schroth type exercise added to care improves Cobb angle and trunk rotation.",
+      "pt": "sidebridge"
      },
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side",
-      "cue": "Keep the correction",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 1,
-      "why": "Trunk stabilization."
+      "why": "Trunk stabilization.",
+      "pt": "birddog"
      },
      {
       "name": "Prone Y and T",
@@ -4299,12 +4332,13 @@
       "why": "Stretching exercises improved pain in costochondritis."
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Support the head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 2,
-      "why": "Thoracic mobility reduces load on the front of the ribs."
+      "why": "Thoracic mobility reduces load on the front of the ribs.",
+      "pt": "foamroller"
      },
      {
       "name": "Open book rotation",
@@ -4503,12 +4537,13 @@
       "why": "Thoracic and rib mobility."
      },
      {
-      "name": "Cat camel",
+      "name": "Cat-camel",
       "dose": "2 x 10",
-      "cue": "Slow",
+      "cue": "Hands under shoulders, knees under hips; find end range and relax, smoothly",
       "video": "",
       "ref": 1,
-      "why": "Gentle trunk mobility."
+      "why": "Gentle trunk mobility.",
+      "pt": "catcamel"
      }
     ],
     "progressWhen": "Twisting and reaching pain free."
@@ -4530,12 +4565,13 @@
       "why": "Progressing stretch into loaded movement."
      },
      {
-      "name": "Side plank",
+      "name": "Side bridge",
       "dose": "3 x 20 sec each",
-      "cue": "Straight line",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 1,
-      "why": "Trunk strength."
+      "why": "Trunk strength.",
+      "pt": "sidebridge"
      },
      {
       "name": "Sport specific rotation",
@@ -5059,12 +5095,13 @@
       "why": "Staying active and walking are recommended over bed rest."
      },
      {
-      "name": "Cat camel",
+      "name": "Cat-camel",
       "dose": "2 x 10",
-      "cue": "Slow, pain free range",
+      "cue": "Hands under shoulders, knees under hips; find end range and relax, smoothly",
       "video": "",
       "ref": 1,
-      "why": "Gentle mobility exercise helps acute low back pain."
+      "why": "Gentle mobility exercise helps acute low back pain.",
+      "pt": "catcamel"
      },
      {
       "name": "Supine pelvic tilt",
@@ -5104,26 +5141,29 @@
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side, 5 sec hold",
-      "cue": "Keep hips level, no sway",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 4,
-      "why": "Exercise therapy, including core and motor control work, reduces chronic low back pain."
+      "why": "Exercise therapy, including core and motor control work, reduces chronic low back pain.",
+      "pt": "birddog"
      },
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back stays flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 4,
-      "why": "Trunk control exercise reduces pain and improves function in chronic low back pain."
+      "why": "Trunk control exercise reduces pain and improves function in chronic low back pain.",
+      "pt": "deadbug"
      },
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Straight line shoulder to knee",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 1,
-      "why": "Trunk muscle endurance training is recommended for low back pain."
+      "why": "Trunk muscle endurance training is recommended for low back pain.",
+      "pt": "sidebridge"
      },
      {
       "name": "Glute bridge",
@@ -5134,12 +5174,13 @@
       "why": "Hip and trunk strengthening is part of recommended exercise."
      },
      {
-      "name": "McGill curl up",
+      "name": "McGill curl-up",
       "dose": "3 x 5, 8 sec hold",
-      "cue": "One knee bent, hands under low back",
+      "cue": "Supine, hands under the low back, one knee bent; do not flatten the lumbar spine; Imagine a rod through the head; small lift of the head and shoulder blades",
       "video": "",
       "ref": 1,
-      "why": "Trunk endurance training is recommended for low back pain."
+      "why": "Trunk endurance training is recommended for low back pain.",
+      "pt": "mcgill"
      }
     ],
     "progressWhen": "Can hold side plank 30 sec and bird dog 10 reps each side with control."
@@ -5155,10 +5196,11 @@
      {
       "name": "Goblet squat",
       "dose": "3 x 10",
-      "cue": "Chest tall, full depth you control",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 2,
-      "why": "Group or individual exercise, including strengthening, is recommended."
+      "why": "Group or individual exercise, including strengthening, is recommended.",
+      "pt": "goblet"
      },
      {
       "name": "Romanian deadlift",
@@ -5179,10 +5221,11 @@
      {
       "name": "Pallof press",
       "dose": "3 x 10 each side",
-      "cue": "Resist rotation",
+      "cue": "Pull the handle to the chest, step away, press out in an athletic stance",
       "video": "",
       "ref": 1,
-      "why": "Anti rotation trunk control is part of core training."
+      "why": "Anti rotation trunk control is part of core training.",
+      "pt": "pallof"
      },
      {
       "name": "Split squat",
@@ -5330,12 +5373,13 @@
       "why": "Repeated extension positions can centralize symptoms in some patients."
      },
      {
-      "name": "Prone press up",
+      "name": "McKenzie press-up",
       "dose": "2 x 10, every 2 to 3 hours",
-      "cue": "Hips stay down. Only keep doing it if leg symptoms ease or centralize",
+      "cue": "Prone, progress gradually: fists, elbows, then press up; Keep the belt buckle on the ground",
       "video": "",
       "ref": 1,
-      "why": "Directional preference exercise is supported for low back pain with leg symptoms."
+      "why": "Directional preference exercise is supported for low back pain with leg symptoms.",
+      "pt": "mckenzie"
      },
      {
       "name": "Seated sciatic nerve slider",
@@ -5367,18 +5411,20 @@
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side, 5 sec hold",
-      "cue": "Hips level, no sway",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 2,
-      "why": "Group exercise programs, including core work, are recommended for sciatica."
+      "why": "Group exercise programs, including core work, are recommended for sciatica.",
+      "pt": "birddog"
      },
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back stays flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 2,
-      "why": "Trunk control exercise is part of recommended care."
+      "why": "Trunk control exercise is part of recommended care.",
+      "pt": "deadbug"
      },
      {
       "name": "Glute bridge",
@@ -5389,12 +5435,13 @@
       "why": "Hip and trunk strengthening supports return to activity."
      },
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Straight line shoulder to knee",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 1,
-      "why": "Trunk endurance training is part of exercise care."
+      "why": "Trunk endurance training is part of exercise care.",
+      "pt": "sidebridge"
      },
      {
       "name": "Standing sciatic nerve slider",
@@ -5426,10 +5473,11 @@
      {
       "name": "Goblet squat",
       "dose": "3 x 10",
-      "cue": "Chest tall, depth you control",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 2,
-      "why": "Progressive strengthening is part of recommended exercise."
+      "why": "Progressive strengthening is part of recommended exercise.",
+      "pt": "goblet"
      },
      {
       "name": "Romanian deadlift",
@@ -5622,20 +5670,22 @@
     "goal": "Build glute, adductor and trunk strength.",
     "exercises": [
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 2,
-      "why": "Trunk and pelvic stabilization exercise is recommended."
+      "why": "Trunk and pelvic stabilization exercise is recommended.",
+      "pt": "sidebridge"
      },
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side",
-      "cue": "Pelvis stays level",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 1,
-      "why": "Motor control exercise shows benefit for SI joint pain."
+      "why": "Motor control exercise shows benefit for SI joint pain.",
+      "pt": "birddog"
      },
      {
       "name": "Single leg bridge",
@@ -5646,20 +5696,22 @@
       "why": "Strengthening is one of the physiotherapy options studied for SI joint dysfunction."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 3,
-      "why": "Hip abductor strengthening supports pelvic control."
+      "why": "Hip abductor strengthening supports pelvic control.",
+      "pt": "sumo"
      },
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 1,
-      "why": "Trunk motor control exercise."
+      "why": "Trunk motor control exercise.",
+      "pt": "deadbug"
      }
     ],
     "progressWhen": "Single leg stance 30 sec with a level pelvis and stairs pain free."
@@ -5681,20 +5733,22 @@
       "why": "Progressive loading for return to activity."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 2,
-      "why": "Single leg pelvic control under load."
+      "why": "Single leg pelvic control under load.",
+      "pt": "kbsldl"
      },
      {
-      "name": "Copenhagen plank (short lever)",
+      "name": "Copenhagen adductor (short lever)",
       "dose": "3 x 20 sec each",
-      "cue": "Knee on bench",
+      "cue": "0 degrees of top hip flexion; Unweight the bottom leg and hold",
       "video": "",
       "ref": 2,
-      "why": "Adductor and trunk strengthening for pelvic stability."
+      "why": "Adductor and trunk strengthening for pelvic stability.",
+      "pt": "copenhagen"
      },
      {
       "name": "Suitcase carry",
@@ -5865,10 +5919,11 @@
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Keep the low back gently flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 1,
-      "why": "Trunk strengthening is part of the recommended program."
+      "why": "Trunk strengthening is part of the recommended program.",
+      "pt": "deadbug"
      },
      {
       "name": "Glute bridge",
@@ -5932,10 +5987,11 @@
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side",
-      "cue": "Reach long, keep hips level",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 1,
-      "why": "Trunk control."
+      "why": "Trunk control.",
+      "pt": "birddog"
      },
      {
       "name": "Walking or bike program",
@@ -6081,12 +6137,13 @@
       "why": "Flexion mobility opens the facets and eases pain."
      },
      {
-      "name": "Cat camel",
+      "name": "Cat-camel",
       "dose": "2 x 10",
-      "cue": "Slow, full comfortable range",
+      "cue": "Hands under shoulders, knees under hips; find end range and relax, smoothly",
       "video": "",
       "ref": 2,
-      "why": "Mobility exercise for acute low back pain."
+      "why": "Mobility exercise for acute low back pain.",
+      "pt": "catcamel"
      },
      {
       "name": "Supine pelvic tilt",
@@ -6118,26 +6175,29 @@
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side, 5 sec hold",
-      "cue": "No arching",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 4,
-      "why": "Quadruped limb lifts are in the program's stabilization plan."
+      "why": "Quadruped limb lifts are in the program's stabilization plan.",
+      "pt": "birddog"
      },
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back stays flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 2,
-      "why": "Trunk control exercise."
+      "why": "Trunk control exercise.",
+      "pt": "deadbug"
      },
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 2,
-      "why": "Trunk endurance."
+      "why": "Trunk endurance.",
+      "pt": "sidebridge"
      },
      {
       "name": "Glute bridge",
@@ -6169,10 +6229,11 @@
      {
       "name": "Goblet squat",
       "dose": "3 x 10",
-      "cue": "Neutral spine",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 4,
-      "why": "Neutral spine squats are in the program's maturation phase."
+      "why": "Neutral spine squats are in the program's maturation phase.",
+      "pt": "goblet"
      },
      {
       "name": "Romanian deadlift",
@@ -6333,10 +6394,11 @@
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back stays flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 2,
-      "why": "Gentle core activation in the acute phase."
+      "why": "Gentle core activation in the acute phase.",
+      "pt": "deadbug"
      },
      {
       "name": "Stationary bike",
@@ -6374,20 +6436,22 @@
       "why": "Reduces lumbar extension load."
      },
      {
-      "name": "Side plank",
+      "name": "Side bridge",
       "dose": "3 x 20 sec each",
-      "cue": "Straight line",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 2,
-      "why": "Core stabilization."
+      "why": "Core stabilization.",
+      "pt": "sidebridge"
      },
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side",
-      "cue": "No arching",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 2,
-      "why": "Core stabilization in neutral."
+      "why": "Core stabilization in neutral.",
+      "pt": "birddog"
      }
     ],
     "progressWhen": "Full pain free motion including extension."
@@ -6411,10 +6475,11 @@
      {
       "name": "Goblet squat",
       "dose": "3 x 10",
-      "cue": "Neutral spine",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 2,
-      "why": "Graded loading."
+      "why": "Graded loading.",
+      "pt": "goblet"
      },
      {
       "name": "Jog progression",
@@ -6580,28 +6645,31 @@
     "goal": "Motor control and endurance.",
     "exercises": [
      {
-      "name": "McGill curl up",
+      "name": "McGill curl-up",
       "dose": "3 x 5, 8 sec hold",
-      "cue": "Hands under the low back",
+      "cue": "Supine, hands under the low back, one knee bent; do not flatten the lumbar spine; Imagine a rod through the head; small lift of the head and shoulder blades",
       "video": "",
       "ref": 3,
-      "why": "The McGill Big 3 are the program's core set."
+      "why": "The McGill Big 3 are the program's core set.",
+      "pt": "mcgill"
      },
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 3,
-      "why": "McGill Big 3."
+      "why": "McGill Big 3.",
+      "pt": "sidebridge"
      },
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side, 5 sec hold",
-      "cue": "No arching",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 3,
-      "why": "McGill Big 3."
+      "why": "McGill Big 3.",
+      "pt": "birddog"
      },
      {
       "name": "Glute bridge",
@@ -6623,12 +6691,13 @@
     "goal": "Strengthen stabilizers.",
     "exercises": [
      {
-      "name": "Plank",
+      "name": "Front plank",
       "dose": "3 x 30 sec",
-      "cue": "Straight line",
+      "cue": "Elbows under shoulders, palms down, toes tucked; Crush the grape: press through the thenar and hypothenar",
       "video": "",
       "ref": 3,
-      "why": "Progressive strengthening of stabilizers."
+      "why": "Progressive strengthening of stabilizers.",
+      "pt": "frontplank"
      },
      {
       "name": "Suitcase carry",
@@ -6774,12 +6843,13 @@
       "why": "Rotation mobility for the thoracolumbar junction."
      },
      {
-      "name": "Cat camel",
+      "name": "Cat-camel",
       "dose": "2 x 10",
-      "cue": "Slow, full range",
+      "cue": "Hands under shoulders, knees under hips; find end range and relax, smoothly",
       "video": "",
       "ref": 4,
-      "why": "Mobility exercise for back pain."
+      "why": "Mobility exercise for back pain.",
+      "pt": "catcamel"
      },
      {
       "name": "Child's pose with side reach",
@@ -6803,18 +6873,20 @@
      {
       "name": "Bird dog",
       "dose": "3 x 8 each side",
-      "cue": "No twisting",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 4,
-      "why": "Trunk control exercise."
+      "why": "Trunk control exercise.",
+      "pt": "birddog"
      },
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 4,
-      "why": "Lateral trunk endurance."
+      "why": "Lateral trunk endurance.",
+      "pt": "sidebridge"
      },
      {
       "name": "Half kneeling thoracic rotation",
@@ -7452,12 +7524,13 @@
       "why": "Scapular focused exercise improves subacromial shoulder pain."
      },
      {
-      "name": "Thoracic extension over foam roller",
+      "name": "Supine thoracic extension on foam roller",
       "dose": "2 x 10",
-      "cue": "Hands behind head",
+      "cue": "Hands cup the head, hard exhale, then paint the ceiling with the elbows; Move the roller to mid back and repeat",
       "video": "",
       "ref": 2,
-      "why": "Thoracic mobility is part of conservative care for shoulder pain."
+      "why": "Thoracic mobility is part of conservative care for shoulder pain.",
+      "pt": "foamroller"
      }
     ],
     "progressWhen": "Resting pain 3/10 or less, sleep not disturbed."
@@ -7495,12 +7568,13 @@
       "why": "Rotator cuff strengthening reduces pain and improves function."
      },
      {
-      "name": "Wall slide with foam roller",
+      "name": "Serratus wall slide",
       "dose": "3 x 10",
-      "cue": "Reach long, no shrug",
+      "cue": "Humerus at 90, foam roller at eye level, roll it up the wall",
       "video": "",
       "ref": 2,
-      "why": "Scapular upward rotation and control work."
+      "why": "Scapular upward rotation and control work.",
+      "pt": "serratus"
      },
      {
       "name": "Serratus wall push up plus",
@@ -7532,10 +7606,11 @@
      {
       "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Brace and press",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 1,
-      "why": "Graded overhead loading as tolerance improves."
+      "why": "Graded overhead loading as tolerance improves.",
+      "pt": "landmine"
      },
      {
       "name": "Prone Y, T, W",
@@ -7589,12 +7664,13 @@
       "why": "Power work for return to sport."
      },
      {
-      "name": "Bottoms up kettlebell carry",
+      "name": "Bottoms-up kettlebell carry",
       "dose": "3 x 20 m",
-      "cue": "Stable wrist and shoulder",
+      "cue": "Bottom up in the rack position, then walk",
       "video": "",
       "ref": 1,
-      "why": "Rotator cuff and scapular stability under load."
+      "why": "Rotator cuff and scapular stability under load.",
+      "pt": "bottomsup"
      },
      {
       "name": "Pull up or lat pulldown",
@@ -8094,12 +8170,13 @@
       "why": "Scapular strengthening."
      },
      {
-      "name": "Bottoms up kettlebell carry",
+      "name": "Bottoms-up kettlebell carry",
       "dose": "3 x 20 m",
-      "cue": "Stable wrist and shoulder",
+      "cue": "Bottom up in the rack position, then walk",
       "video": "",
       "ref": 1,
-      "why": "Dynamic stability under load."
+      "why": "Dynamic stability under load.",
+      "pt": "bottomsup"
      },
      {
       "name": "Ball on wall circles",
@@ -9661,12 +9738,13 @@
       "why": "Scapular strength."
      },
      {
-      "name": "Landmine press",
+      "name": "Half kneeling landmine press",
       "dose": "3 x 8 each",
-      "cue": "Neutral grip",
+      "cue": "Press with the same arm as the down leg; press, pull it down",
       "video": "",
       "ref": 1,
-      "why": "Pressing with less AC joint load."
+      "why": "Pressing with less AC joint load.",
+      "pt": "landmine"
      },
      {
       "name": "Prone Y and T",
@@ -10719,12 +10797,13 @@
       "why": "Tendon gliding is one of the exercise options studied for carpal tunnel syndrome."
      },
      {
-      "name": "Median nerve glide",
+      "name": "Nerve flossing (median nerve)",
       "dose": "2 x 10",
-      "cue": "Gentle, stay symptom free",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 1,
-      "why": "Neural mobilization is included in guideline care."
+      "why": "Neural mobilization is included in guideline care.",
+      "pt": "uefloss"
      },
      {
       "name": "Wrist flexor and extensor stretch",
@@ -11944,12 +12023,13 @@
       "why": "Information on avoiding provoking postures is effective."
      },
      {
-      "name": "Ulnar nerve slider",
+      "name": "Nerve flossing (ulnar nerve)",
       "dose": "2 x 10",
-      "cue": "Gentle, no strong pull",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 2,
-      "why": "Gentle sliders are used. Avoid aggressive tensioning."
+      "why": "Gentle sliders are used. Avoid aggressive tensioning.",
+      "pt": "uefloss"
      }
     ],
     "progressWhen": "Fewer night symptoms."
@@ -12135,12 +12215,13 @@
       "why": "Reduces tension in the extensor mass."
      },
      {
-      "name": "Radial nerve slider",
+      "name": "Nerve flossing (radial nerve)",
       "dose": "2 x 10",
-      "cue": "Gentle, no strong pull",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 2,
-      "why": "Radial nerve mobility is the rehab emphasis."
+      "why": "Radial nerve mobility is the rehab emphasis.",
+      "pt": "uefloss"
      }
     ],
     "progressWhen": "Resting ache reduced."
@@ -12326,12 +12407,13 @@
       "why": "Forearm mobility."
      },
      {
-      "name": "Median nerve slider",
+      "name": "Nerve flossing (median nerve)",
       "dose": "2 x 10",
-      "cue": "Gentle",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 1,
-      "why": "Median sliders are the rehab emphasis."
+      "why": "Median sliders are the rehab emphasis.",
+      "pt": "uefloss"
      }
     ],
     "progressWhen": "Less forearm ache and tingling."
@@ -13040,12 +13122,13 @@
       "why": "Neutral wrist positioning when appropriate."
      },
      {
-      "name": "Ulnar nerve slider",
+      "name": "Nerve flossing (ulnar nerve)",
       "dose": "2 x 10",
-      "cue": "Gentle",
+      "cue": "5 progressions from ipsilateral less to contralateral more",
       "video": "",
       "ref": 1,
-      "why": "Ulnar nerve mobility is the rehab emphasis."
+      "why": "Ulnar nerve mobility is the rehab emphasis.",
+      "pt": "uefloss"
      }
     ],
     "progressWhen": "Numbness fading."
@@ -13837,20 +13920,22 @@
     "goal": "Eccentric strength and early running.",
     "exercises": [
      {
-      "name": "Nordic hamstring curl",
+      "name": "Nordic hamstring",
       "dose": "3 x 5",
-      "cue": "Control as far as you can, catch with hands",
+      "cue": "Rod from head to pubic bone, paint the ceiling as you fall",
       "video": "",
       "ref": 1,
-      "why": "Eccentric strengthening lowers reinjury risk."
+      "why": "Eccentric strengthening lowers reinjury risk.",
+      "pt": "nordic"
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Light to moderate load",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Eccentric lengthening and pelvic control."
+      "why": "Eccentric lengthening and pelvic control.",
+      "pt": "kbsldl"
      },
      {
       "name": "Slider leg curl",
@@ -14069,20 +14154,22 @@
     "goal": "Build glute med and trunk strength.",
     "exercises": [
      {
-      "name": "Side plank",
+      "name": "Side bridge",
       "dose": "3 x 20 sec each",
-      "cue": "Knees bent if needed",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 1,
-      "why": "Progressive abductor and trunk loading."
+      "why": "Progressive abductor and trunk loading.",
+      "pt": "sidebridge"
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Band above knees",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Functional abductor strengthening."
+      "why": "Functional abductor strengthening.",
+      "pt": "sumo"
      },
      {
       "name": "Step up",
@@ -14120,12 +14207,13 @@
     "goal": "Single leg strength for daily and sport demands.",
     "exercises": [
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Single leg pelvic control."
+      "why": "Single leg pelvic control.",
+      "pt": "kbsldl"
      },
      {
       "name": "Split squat",
@@ -14304,12 +14392,13 @@
       "why": "Adductor strengthening was the key part of the program that resolved long standing groin pain."
      },
      {
-      "name": "Copenhagen plank (short lever)",
+      "name": "Copenhagen adductor (short lever)",
       "dose": "3 x 20 sec each",
-      "cue": "Knee on bench",
+      "cue": "0 degrees of top hip flexion; Unweight the bottom leg and hold",
       "video": "",
       "ref": 2,
-      "why": "The Copenhagen adduction exercise improved outcomes in soccer players with groin injury."
+      "why": "The Copenhagen adduction exercise improved outcomes in soccer players with groin injury.",
+      "pt": "copenhagen"
      },
      {
       "name": "Sumo squat",
@@ -14347,12 +14436,13 @@
     "goal": "Long lever strength and running.",
     "exercises": [
      {
-      "name": "Copenhagen plank (long lever)",
+      "name": "Copenhagen adductor (long lever)",
       "dose": "3 x 20 sec each",
-      "cue": "Foot on bench",
+      "cue": "0 degrees of top hip flexion; Unweight the bottom leg and hold",
       "video": "",
       "ref": 2,
-      "why": "Higher load adduction strengthening."
+      "why": "Higher load adduction strengthening.",
+      "pt": "copenhagen"
      },
      {
       "name": "Lateral lunge",
@@ -14363,12 +14453,13 @@
       "why": "Adductor strength in sport positions."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Single leg control."
+      "why": "Single leg control.",
+      "pt": "kbsldl"
      },
      {
       "name": "Side shuffle",
@@ -14593,12 +14684,13 @@
       "why": "Functional strengthening for stairs."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Abductor strengthening."
+      "why": "Abductor strengthening.",
+      "pt": "sumo"
      },
      {
       "name": "Single leg bridge",
@@ -14630,10 +14722,11 @@
      {
       "name": "Goblet squat to box",
       "dose": "3 x 10",
-      "cue": "Pain free depth",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 4,
-      "why": "Strengthening exercise is a core treatment for hip OA."
+      "why": "Strengthening exercise is a core treatment for hip OA.",
+      "pt": "goblet"
      },
      {
       "name": "Split squat",
@@ -14835,28 +14928,31 @@
     "goal": "Build hip and trunk strength and control.",
     "exercises": [
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 3,
-      "why": "Abductor strengthening."
+      "why": "Abductor strengthening.",
+      "pt": "sumo"
      },
      {
-      "name": "Side plank",
+      "name": "Side bridge",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 3,
-      "why": "Trunk and hip strengthening."
+      "why": "Trunk and hip strengthening.",
+      "pt": "sidebridge"
      },
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 3,
-      "why": "Trunk control."
+      "why": "Trunk control.",
+      "pt": "deadbug"
      },
      {
       "name": "Split squat (partial range)",
@@ -14888,10 +14984,11 @@
      {
       "name": "Goblet squat",
       "dose": "3 x 10",
-      "cue": "Pain free depth, toes slightly out",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 1,
-      "why": "Progressive loading; conservative care is a valid alternative to surgery."
+      "why": "Progressive loading; conservative care is a valid alternative to surgery.",
+      "pt": "goblet"
      },
      {
       "name": "Romanian deadlift",
@@ -14902,20 +14999,22 @@
       "why": "Hip hinge strengthening."
      },
      {
-      "name": "Copenhagen plank",
+      "name": "Copenhagen adductor",
       "dose": "3 x 20 sec each",
-      "cue": "Short lever first",
+      "cue": "0 degrees of top hip flexion; Unweight the bottom leg and hold",
       "video": "",
       "ref": 3,
-      "why": "Adductor strengthening."
+      "why": "Adductor strengthening.",
+      "pt": "copenhagen"
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 3,
-      "why": "Single leg control."
+      "why": "Single leg control.",
+      "pt": "kbsldl"
      },
      {
       "name": "Lateral lunge",
@@ -15007,6 +15106,10 @@
    {
     "cite": "Mendiguchia J et al. Rectus femoris muscle injuries in football: a clinically relevant review of mechanisms of injury, risk factors and preventive strategies. Br J Sports Med. 2013",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22864009/"
+   },
+   {
+    "cite": "Alonso-Fernandez D et al. Changes in rectus femoris architecture induced by the reverse nordic hamstring exercises. J Sports Med Phys Fitness. 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30293403/"
    }
   ],
   "review": {
@@ -15086,10 +15189,11 @@
      {
       "name": "Dead bug",
       "dose": "3 x 8 each side",
-      "cue": "Low back flat",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
       "video": "",
       "ref": 2,
-      "why": "Trunk control during hip flexion."
+      "why": "Trunk control during hip flexion.",
+      "pt": "deadbug"
      },
      {
       "name": "Split squat",
@@ -15135,12 +15239,13 @@
       "why": "Running mechanics drills."
      },
      {
-      "name": "Copenhagen plank (short lever)",
+      "name": "Copenhagen adductor (short lever)",
       "dose": "3 x 20 sec each",
-      "cue": "Knee on bench",
+      "cue": "0 degrees of top hip flexion; Unweight the bottom leg and hold",
       "video": "",
       "ref": 3,
-      "why": "Groin and hip strengthening."
+      "why": "Groin and hip strengthening.",
+      "pt": "copenhagen"
      },
      {
       "name": "Jog progression",
@@ -15149,6 +15254,15 @@
       "video": "",
       "ref": 1,
       "why": "Graded return to running."
+     },
+     {
+      "name": "Reverse Nordic",
+      "dose": "2 x 6, building to 3 x 10",
+      "cue": "Rod from knees to head, lean back, hold, come up",
+      "video": "",
+      "ref": 4,
+      "why": "Eight weeks of reverse Nordics lengthened and thickened the rectus femoris in healthy players. No trial has tested it in strain rehab yet, so it sits in the late phase.",
+      "pt": "revnordic"
      }
     ],
     "progressWhen": "Jogging and skipping pain free."
@@ -15320,20 +15434,22 @@
       "why": "Hip rotator strengthening."
      },
      {
-      "name": "Side plank (knees bent)",
+      "name": "Side bridge (knees bent)",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 1,
-      "why": "Abductor and trunk strength."
+      "why": "Abductor and trunk strength.",
+      "pt": "sidebridge"
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Knees over toes",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Functional abductor strength."
+      "why": "Functional abductor strength.",
+      "pt": "sumo"
      },
      {
       "name": "Single leg bridge",
@@ -15355,12 +15471,13 @@
     "goal": "Load the hip for sport and work.",
     "exercises": [
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Hip control under load."
+      "why": "Hip control under load.",
+      "pt": "kbsldl"
      },
      {
       "name": "Split squat",
@@ -15597,12 +15714,13 @@
     "goal": "Return to community and recreation.",
     "exercises": [
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Knees over toes",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Abductor endurance."
+      "why": "Abductor endurance.",
+      "pt": "sumo"
      },
      {
       "name": "Single leg balance",
@@ -16076,12 +16194,13 @@
     "goal": "Progressive strengthening and balance.",
     "exercises": [
      {
-      "name": "Copenhagen plank, short then long lever",
+      "name": "Copenhagen adductor, short then long lever",
       "dose": "3 x 20 sec each",
-      "cue": "Straight line",
+      "cue": "0 degrees of top hip flexion; Unweight the bottom leg and hold",
       "video": "",
       "ref": 3,
-      "why": "Eccentric and isometric adductor loading."
+      "why": "Eccentric and isometric adductor loading.",
+      "pt": "copenhagen"
      },
      {
       "name": "Standing cable or band hip adduction",
@@ -17372,12 +17491,13 @@
       "why": "Functional quad and hip strengthening."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Band above knees",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 2,
-      "why": "Hip strengthening combined with knee exercise."
+      "why": "Hip strengthening combined with knee exercise.",
+      "pt": "sumo"
      },
      {
       "name": "Glute bridge",
@@ -17423,12 +17543,13 @@
       "why": "Functional strengthening."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Hip hinge, soft knee",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 2,
-      "why": "Hip strength and control."
+      "why": "Hip strength and control.",
+      "pt": "kbsldl"
      }
     ],
     "progressWhen": "Single leg squat to a bench for 10 reps pain free."
@@ -17583,12 +17704,13 @@
     "goal": "Pain relief with sustained holds.",
     "exercises": [
      {
-      "name": "Spanish squat hold",
+      "name": "Spanish squat",
       "dose": "5 x 45 sec",
-      "cue": "Band behind the knees, shins vertical",
+      "cue": "Straps behind the knees, slightly narrow stance, sit back and hold",
       "video": "",
       "ref": 4,
-      "why": "Isometric loading can reduce patellar tendon pain."
+      "why": "Isometric loading can reduce patellar tendon pain.",
+      "pt": "spanish"
      },
      {
       "name": "Isometric leg extension",
@@ -17922,12 +18044,13 @@
       "why": "Quadriceps endurance."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Band above knees",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 2,
-      "why": "Hip strengthening helps knee OA."
+      "why": "Hip strengthening helps knee OA.",
+      "pt": "sumo"
      },
      {
       "name": "Glute bridge",
@@ -17951,10 +18074,11 @@
      {
       "name": "Goblet squat to box",
       "dose": "3 x 10",
-      "cue": "Pain free depth",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 4,
-      "why": "Strengthening exercise is a core treatment."
+      "why": "Strengthening exercise is a core treatment.",
+      "pt": "goblet"
      },
      {
       "name": "Split squat",
@@ -18250,12 +18374,13 @@
       "why": "Knee control."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Posterior chain and balance."
+      "why": "Posterior chain and balance.",
+      "pt": "kbsldl"
      },
      {
       "name": "Hamstring curl",
@@ -18577,10 +18702,11 @@
      {
       "name": "Goblet squat to box",
       "dose": "3 x 10",
-      "cue": "Progress depth as tolerated",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
       "video": "",
       "ref": 2,
-      "why": "Progressive loading."
+      "why": "Progressive loading.",
+      "pt": "goblet"
      },
      {
       "name": "Split squat",
@@ -18599,20 +18725,22 @@
       "why": "Knee control."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Hip strength."
+      "why": "Hip strength.",
+      "pt": "sumo"
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Balance and posterior chain."
+      "why": "Balance and posterior chain.",
+      "pt": "kbsldl"
      }
     ],
     "progressWhen": "Strength about 80% of the other side and no swelling after training."
@@ -18866,20 +18994,22 @@
       "why": "Single leg strength."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Balance and posterior chain."
+      "why": "Balance and posterior chain.",
+      "pt": "kbsldl"
      },
      {
-      "name": "Lateral band walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Frontal plane hip control."
+      "why": "Frontal plane hip control.",
+      "pt": "sumo"
      },
      {
       "name": "Jog progression",
@@ -19078,12 +19208,13 @@
     "goal": "Build hip and single leg strength.",
     "exercises": [
      {
-      "name": "Side plank",
+      "name": "Side bridge",
       "dose": "3 x 20 sec each",
-      "cue": "Hips forward",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
       "video": "",
       "ref": 1,
-      "why": "Hip and trunk strengthening."
+      "why": "Hip and trunk strengthening.",
+      "pt": "sidebridge"
      },
      {
       "name": "Single leg bridge",
@@ -19094,12 +19225,13 @@
       "why": "Unilateral hip strength."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 1,
-      "why": "Functional abductor strengthening."
+      "why": "Functional abductor strengthening.",
+      "pt": "sumo"
      },
      {
       "name": "Lateral step down",
@@ -19129,12 +19261,13 @@
     "goal": "Graded return to running.",
     "exercises": [
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8 each",
-      "cue": "Hips square",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Hip control under load."
+      "why": "Hip control under load.",
+      "pt": "kbsldl"
      },
      {
       "name": "Split squat",
@@ -19614,12 +19747,13 @@
       "why": "Control."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Knees out",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 4,
-      "why": "Hip control."
+      "why": "Hip control.",
+      "pt": "sumo"
      },
      {
       "name": "Leg press and hamstring curl",
@@ -20091,12 +20225,13 @@
       "why": "Neuromuscular training."
      },
      {
-      "name": "Banded lateral walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Knees out",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 2,
-      "why": "Frontal plane control."
+      "why": "Frontal plane control.",
+      "pt": "sumo"
      },
      {
       "name": "Lateral shuffle and cutting drills",
@@ -20307,12 +20442,13 @@
       "why": "Movement control."
      },
      {
-      "name": "Lateral band walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Knees out",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 3,
-      "why": "Hip control."
+      "why": "Hip control.",
+      "pt": "sumo"
      },
      {
       "name": "Jump and land, then cutting",
@@ -21408,20 +21544,22 @@
       "why": "Progressive strengthening."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Neutral spine, foot tripod",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 2,
-      "why": "Single leg control."
+      "why": "Single leg control.",
+      "pt": "kbsldl"
      },
      {
-      "name": "Lateral band walk",
+      "name": "Sumo walk (banded lateral walk)",
       "dose": "3 x 12 steps each way",
-      "cue": "Stay low, knees track over toes",
+      "cue": "Band around the ball of the feet; Hinge at the hips, back pockets back",
       "video": "",
       "ref": 2,
-      "why": "Hip strength."
+      "why": "Hip strength.",
+      "pt": "sumo"
      },
      {
       "name": "Hop to stick landing",
@@ -21691,12 +21829,13 @@
       "why": "High load strengthening."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Tripod foot",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Single leg control."
+      "why": "Single leg control.",
+      "pt": "kbsldl"
      },
      {
       "name": "Walking lunge",
@@ -21918,12 +22057,13 @@
       "why": "Heavy slow resistance was as effective as eccentric training."
      },
      {
-      "name": "Single leg Romanian deadlift",
+      "name": "Raised kettlebell single leg deadlift",
       "dose": "3 x 8",
-      "cue": "Hip hinge control",
+      "cue": "Stand directly over the kettlebell; Dorsiflexed foot and fist for tension, back leg straight",
       "video": "",
       "ref": 1,
-      "why": "Single leg control."
+      "why": "Single leg control.",
+      "pt": "kbsldl"
      },
      {
       "name": "Leg press calf raise",

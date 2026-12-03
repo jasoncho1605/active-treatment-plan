@@ -62,7 +62,7 @@ a { color: inherit; }
 
 /* ---------- home ---------- */
 .hero { text-align: center; padding: 96px 0 56px; }
-.hero h1 { font-size: clamp(64px, 11vw, 148px); margin: 0; }
+.hero h1 { font-size: clamp(56px, 9vw, 124px); line-height: .92; margin: 0; }
 .hero .eyebrow { margin-top: 18px; }
 .hero p { font-size: 22px; line-height: 1.4; color: var(--muted); max-width: 640px; margin: 22px auto 0; letter-spacing: -.015em; }
 .bigsearch { margin: 40px auto 0; width: min(640px, 100%); display: flex; align-items: center; gap: 14px; padding: 18px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 19px; text-align: left; transition: border-color .2s; }
@@ -294,6 +294,9 @@ a { color: inherit; }
   .feature, .steps, .acols, .exgrid { grid-template-columns: 1fr; }
   .subnav .sn-links { display: none; }
 }
+.ptlink { display: inline-flex; align-items: center; gap: 8px; margin: 6px 0 2px; padding: 0; border: 0; background: none; font-size: 13px; font-weight: 600; color: var(--ink); }
+.ptlink:hover { text-decoration: underline; }
+
 /* ---------- page changes ---------- */
 .globalnav { view-transition-name: gnav; }
 ::view-transition-group(gnav) { animation: none; }

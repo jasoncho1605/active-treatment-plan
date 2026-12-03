@@ -1,7 +1,7 @@
 {
  "sources": {
-  "fap": "FAP all assessments (school functional assessment class)",
-  "pt2": "PT2 lab guide (school physiotherapy exercise class)"
+  "fap": "FAP all assessments (Parker University functional assessment class)",
+  "pt2": "PT2 lab guide (Parker University physiotherapy exercise class)"
  },
  "note": "Transcribed only from the two school PDFs in source-material/school. Nothing added. Fields left empty when the PDF does not say.",
  "assessments": [
