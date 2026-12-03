@@ -17,7 +17,7 @@ const ORDER = ["97110", "97140", "9894_", "E-Stim", "Shockwave", "Decompression"
   "Taping", "US", "Needling", "BAFAA", "Education", "Nutrition", "Orthotics", "Orthosis", "Brace", "Mobility assist",
   "Walking aid", "NSAID", "b(PS)"];
 const LABEL = { "97110": "Therapeutic exercise", "97140": "Manual therapy", "9894_": "Chiropractic manipulation",
-  "E-Stim": "E-stim", "US": "Ultrasound", "BAFAA": "Vibratory massage", "b(PS)": "Biopsychosocial care" };
+  "E-Stim": "E-stim", "US": "Ultrasound", "BAFAA": "Vibratory massage", "b(PS)": "Biopsychosocial model" };
 const label = (c) => LABEL[c] || c;
 const MODALITY_COLS = ["E-Stim", "Shockwave", "Decompression", "Traction", "Laser", "Heat", "Ice", "Taping", "US",
   "Needling", "BAFAA", "Brace", "Orthotics", "Orthosis", "Walking aid", "Mobility assist"];
