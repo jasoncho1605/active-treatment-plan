@@ -93,12 +93,12 @@ function options(p) {
     const items = all.filter((it) => columnsFor(it.name).includes(col) && (c.modalities.includes(it) || col === "Needling"));
     const v = verdict([col], p.id);
     if (v.empty && !items.length) continue;
-    out.push({ key: "mod-" + col, title: label(col), col, v, items, detail: items.length ? names(items) : "Parker University guidance" });
+    out.push({ key: "mod-" + col, title: label(col), col, v, items, detail: items.length ? names(items) : "" });
   }
   const other = c.modalities.filter((it) => !columnsFor(it.name).length);
   if (other.length) out.push({ key: "other", title: "Referral and other options", col: null, v: verdict([], p.id), items: other, detail: names(other) });
   out.push({ key: "education", title: "Patient education", col: "Education", v: verdict(["Education"], p.id), items: [], detail: "What to tell the patient" });
-  for (const col of INFO_COLS) { const v = verdict([col], p.id); if (!v.empty) out.push({ key: "info-" + col, title: label(col), col, v, items: [], detail: "Parker University guidance" }); }
+  for (const col of INFO_COLS) { const v = verdict([col], p.id); if (!v.empty) out.push({ key: "info-" + col, title: label(col), col, v, items: [], detail: "" }); }
   return out;
 }
 function itemCode(p, it) { const v = verdict(columnsFor(it.name), p.id); return v.empty ? it.evidence : v.code; }
