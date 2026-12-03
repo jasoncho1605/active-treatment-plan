@@ -1,0 +1,1332 @@
+{
+ "source": "EBP Clinic guideline references CPTs.xlsx",
+ "labels": {
+  "97110": "97110 Therapeutic exercise",
+  "97140": "97140 Manual therapy",
+  "9894_": "9894_ Chiropractic manipulation",
+  "E-Stim": "E-stim",
+  "US": "Ultrasound",
+  "BAFAA": "BAFAA Vibratory massage",
+  "b(PS)": "b(PS)"
+ },
+ "rows": [
+  {
+   "id": "c-sp-2",
+   "sheet": "C-sp",
+   "row": 2,
+   "condition": "Neck Pain",
+   "reference": "2019 Best-Practice Recommendations for Chiropractic Management of Patients With Neck Pain",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "rec",
+    "Traction": "rec",
+    "Laser": "rec",
+    "Heat": "rec",
+    "Ice": "rec",
+    "US": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Recommendations for recent/persistent Whiplash associated disorders are similar to those for acute/subacute/chronic neck pain associated disorder. Emphasis on education, advice, reassurance, activity, and encouragement. SMT of Csp and Tsp. Supervised graded TE (w/at home ex., ~2xwk/6wks), supervised group exercises, supervised yoga. E-stim= TENS and IF."
+   ],
+   "frequency": "Acute/subacute (mod-sev)= initial 6-12 visits/2-4 wks; additional 6 visit trials w/demonstration of clinically meaningful improvements in pn/fx. Complicating factors may influence freq/dur. Chronic (episodic-mild)=2-6 visits/1-4 wks/ Chronic (ongoing, mod-sev and/or deterioration of fx in absence of care)= 1-2xmo/up to 6-12 months, reeval every 6-12 visits to determine improvement/need",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/31870638/",
+   "protocols": [
+    "neck",
+    "whiplash",
+    "ucs"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-3",
+   "sheet": "C-sp",
+   "row": 3,
+   "condition": "Neck Pain",
+   "reference": "2017 Clinical Practice Guidelines APTA",
+   "marks": {
+    "97110": "rec",
+    "9894_": "rec",
+    "E-Stim": "rec",
+    "Traction": "rec",
+    "Laser": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "For acute neck pain w/mobility deficits: thoracic SMT, neck ROM TE, scapulothoracic/UE strengthening has higher evidence than cervical SMT and/or mobilization. For subacute: should provide neck/shoulder girdle endurance TE, may provide Tsp SMT and Csp SMT/mobilization. Chronic: Tsp and Csp SMT/mobilization, TE, dry needling, laser, mechanical/manual traction"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28666405/",
+   "protocols": [
+    "neck",
+    "ucs"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-4",
+   "sheet": "C-sp",
+   "row": 4,
+   "condition": "Neck Pain",
+   "reference": "2024 CCGI Neck pain care pathway",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Education": "rec",
+    "NSAID": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "heavy emphasis on education, multimodal BPS care and OATs, short-term use of NSAIDS/analgesics could be considered for pn relief in consultation w/medical provider"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "neck",
+    "whiplash",
+    "ucs"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-5",
+   "sheet": "C-sp",
+   "row": 5,
+   "condition": "Cervical Joint (facet) pain",
+   "reference": "2021 consensus practice guidelines on intervenions for cervical spine (facet) joint pain from a multidispecialty international working group",
+   "marks": {
+    "97110": "rec"
+   },
+   "notes": [
+    "great article to consider reading for options/alternative and their risks/benefits to our care and its evidence for shared decision making"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/34788462/",
+   "protocols": [
+    "wryneck"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-6",
+   "sheet": "C-sp",
+   "row": 6,
+   "condition": "Cervicogenic HA",
+   "reference": "2021 Expert panel’s guideline on cervicogenic headache: The Chinese Association for the Study of Pain recommendation",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Traction": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33850922/",
+   "protocols": [
+    "cgh"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-7",
+   "sheet": "C-sp",
+   "row": 7,
+   "condition": "Cervicogenic HA",
+   "reference": "2022 NIH StatPearls Cervicogenic HA",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [
+    "cgh"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-8",
+   "sheet": "C-sp",
+   "row": 8,
+   "condition": "Degenerative Cervical Myelopathy",
+   "reference": "Understanding degenerative cervical myelopathy in musculoskeletal practice",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40035695/",
+   "protocols": [
+    "myelopathy"
+   ],
+   "hasMarks": false
+  },
+  {
+   "id": "c-sp-9",
+   "sheet": "C-sp",
+   "row": 9,
+   "condition": "Cervical Radiculopathy",
+   "reference": "Effectiveness of Articular and Neural Mobilization for Managing Cervical Radicular Pain: A Systematic Review With Network Meta-Analysis",
+   "marks": {
+    "97140": "rec"
+   },
+   "notes": [
+    "specific for neural and articular mobilization- short term relief for pain and disability"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40576779/",
+   "protocols": [
+    "cervrad"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "c-sp-10",
+   "sheet": "C-sp",
+   "row": 10,
+   "condition": "Cervical Radiculopathy",
+   "reference": "National clinical guidelines for non-surgical treatment of patients with recent onset neck pain or cervical radiculopathy",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Traction": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "NSAID": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "acupuncture for neck pain but not C. Radic.; traction for C. Radic"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28523381/",
+   "protocols": [
+    "cervrad"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "t-sp-2",
+   "sheet": "T-sp",
+   "row": 2,
+   "condition": "Non-specific Thoracic Spine Pain",
+   "reference": "2023 Management of non-specific thoracic spine pain: a cross-sectional study among physiotherapists",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Passive therapies in addition to patient education designed to reassure and instill optimal strategies for independent management, not to be used in isolation."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/37202740/",
+   "protocols": [
+    "thoracic",
+    "intercostal"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "t-sp-3",
+   "sheet": "T-sp",
+   "row": 3,
+   "condition": "Costochondritis",
+   "reference": "2024 Stat Pearls NIH Costcochondritis",
+   "marks": {
+    "97110": "rec",
+    "US": "rec",
+    "Education": "rec",
+    "Orthotics": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Primary preventive measures for costochondritis involve promoting habits that reduce chest wall strain. Educating individuals about maintaining proper posture and avoiding activities that exacerbate symptoms, such as heavy lifting or repetitive movements, can help prevent costochondral junction inflammation. Additionally, stress management and regular, low-impact exercises that strengthen the chest muscles while minimizing strain can contribute to overall symptom control and reduce the likelihood of recurrent episodes. Addressing underlying conditions like rheumatological disorders or respiratory infections may also prevent costochondritis.",
+    "For secondary prevention, patients must be educated on the factors that can exacerbate the pain, including sneezing, coughing, and overuse activities. Patients must be reassured that costochondritis is benign and often resolves on its own.",
+    "Ensure other more serious causes of chest wall pain has been r/o: pneumothorax, pericarditis, acute coronary syndrome, pneumonia, aortic dissection, pulmonary embolism, esophageal perforation, GERD. See article for full list of ddx to consider/rule out as costochondritis is dx of exclusion."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [
+    "costo"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "t-sp-4",
+   "sheet": "T-sp",
+   "row": 4,
+   "condition": "Thoracic Outlet Syndrome",
+   "reference": "Thoracic Outlet Syndrome: A Comprehensive Review of Pathophysiology, Diagnosis, and Treatment 2019",
+   "marks": {
+    "97110": "rec",
+    "Education": "rec",
+    "NSAID": "rec"
+   },
+   "notes": [
+    "Despite advances, substantial controversy regarding the diagnosis remains. This is evidenced by the lack of objective findings surrounding nTOS, the most common and widely disputed form of TOS. The challenges associated with diagnosis complicate the selection of the appropriate treatment option. In some cases, e.g., acute vascular insufficiency or progressive neurologic dysfunction, surgical decompression is clearly indicated."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/31037504/",
+   "protocols": [
+    "tos"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "t-sp-5",
+   "sheet": "T-sp",
+   "row": 5,
+   "condition": "Thoracic Outlet Syndrome",
+   "reference": "Systematic review: The effectiveness of physical treatments on thoracic outlet syndrome in reducing clinical symptoms 2011",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "rec",
+    "Ice": "rec",
+    "Education": "rec",
+    "Brace": "rec",
+    "NSAID": "rec"
+   },
+   "notes": [
+    "Patients with TOS and carpal tunnel did not show significant difference in clinical outcomes. Rehab should be considered for longer periods of time to ensure the effect of the treatment as its use tends to only provide short term relief unless maintaned for ~6 mo.",
+    "Manual therapy in the context of this study is in reference to mobilization.",
+    "Brace is in reference to a strapping device to raise the shoulder and was worn at all times except bathing/sleeping for anywhere between 6mo to 5 yrs within the study referenced"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [
+    "tos"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-2",
+   "sheet": "Lumbopelvic",
+   "row": 2,
+   "condition": "Low Back Pain",
+   "reference": "2016 CPG Chiro & LBP (incl link/QR)",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Passive therapies in addition to patient education designed to reassure and instill optimal strategies for independent management, not to be used in isolation."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/26804581/",
+   "protocols": [
+    "lbp",
+    "lfacet"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-3",
+   "sheet": "Lumbopelvic",
+   "row": 3,
+   "condition": "Chronic Primary Low Back Pain (aka Non-specific Low Back Pain)",
+   "reference": "2023 WHO Guidelines",
+   "marks": {
+    "97110": "rec",
+    "97140": "not",
+    "9894_": "rec",
+    "E-Stim": "not",
+    "Decompression": "not",
+    "Traction": "not",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "edcuation on being physically active, how to self-manage, reassurance about positive px and self-llimiting nature, pn mgmt education incl pain neuroscience (explain pain)",
+    "for fear avoidance, consider short trial of Kinesiotaping (sham taping showed placebo benefit)",
+    "to include things like referral/ancillary/CBT/etc"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.who.int/publications/i/item/9789240081789",
+   "protocols": [
+    "lbp"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-4",
+   "sheet": "Lumbopelvic",
+   "row": 4,
+   "condition": "Low Back Pain",
+   "reference": "2022 Best Practices for Chiropractic Management of Adult Patients With Mechanical Low Back Pain",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "rec",
+    "Laser": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Passive: Only when used as part of a multimodal approach, at the beginning of treatment to assist the patient in becoming or remaining active."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/37341675/",
+   "protocols": [
+    "lbp",
+    "lfacet"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-5",
+   "sheet": "Lumbopelvic",
+   "row": 5,
+   "condition": "Low Back Pain",
+   "reference": "2024 CCGI Low back pain care pathway",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Education": "rec",
+    "NSAID": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "heavy emphasis on education, multimodal BPS care and OATs, short-term use of NSAIDS/analgesics could be considered for pn relief in consultation w/medical provider, long-term opiods are discouraged"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "lbp",
+    "lfacet"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-6",
+   "sheet": "Lumbopelvic",
+   "row": 6,
+   "condition": "Acute & Chronic Low Back Pain",
+   "reference": "Interventions for the Management of Acute and Chronic Low back Pain: Revision 2021",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Traction": "not",
+    "Needling": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Manual therapy (97140) in this study is in reference to traditional mobilization techniques opposed to soft tissue work, whereas traditional soft tissue work should be done only for short-term pain relief.",
+    "mechanical traction is not recommended for chronic LBP w/leg pain",
+    "Active education strategies (vs passive, just providing material) include one-on-one education on the BPS contributers to pain and self-management techniques such as remaining active, pacing strategies, and back-protection techniques. Favorable natural history of aLBP should also be incorporated. Pain Neuroscience education should be used in conjunction with TE and SMT."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/34719942/",
+   "protocols": [
+    "lbp",
+    "lfacet",
+    "sciatica"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-7",
+   "sheet": "Lumbopelvic",
+   "row": 7,
+   "condition": "Lumbar Stenosis",
+   "reference": "2021 Non-Surgical Interventions for Lumbar Spinal Stenosis Leading To Neurogenic Claudication: A Clinical Practice Guideline",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "NSAID": "not",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "combination of education and advice, manual therapy and home-based exercise for improvement in walking capacity and sx/physical function in short&long term",
+    "Multimodal rehabilitation intervention was delivered twice weekly over 6 wk. It included individualized instruction on exercise and self-management strategies using a cognitive behavioral approach.At the end of the program, daily home exercise (30 min cycling plus 30 min of structured exercises) and self-care strategies should be maintained",
+    "traditional acupuncture, trial basis, short term",
+    "post-operative (spinal fusion) rehabilitation with CBT to reduce pain and improvefunction at 1 month and 12 mo postsurgery.",
+    "Post-operative rehabilitation was defined as a supervised program of exercises and/or educational materials encouraging activity 12 wk after surgery. Supervised exercise may include active spinal mobilization, strengthening of spinal deep muscles, stretching of lower limb and low back, functional exercise, walking, and ergonomic advice."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33857615/",
+   "protocols": [
+    "stenosis"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-8",
+   "sheet": "Lumbopelvic",
+   "row": 8,
+   "condition": "Lumbar Stenosis",
+   "reference": "2024 Lumbar Spinal Stenosis Care Pathway CCGI: central or lateral stenosis",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Education": "rec",
+    "Mobility assist": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Core: education/reassurance, yellow flags, TE, medical referral/surgical consult, engage in social/work activities, self-care"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "stenosis"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-9",
+   "sheet": "Lumbopelvic",
+   "row": 9,
+   "condition": "LBP + Sciatica",
+   "reference": "2020 LBP & sciatica Nice Guidelines",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "not",
+    "Traction": "not",
+    "US": "not",
+    "Needling": "not",
+    "Education": "rec",
+    "Orthotics": "not",
+    "Brace": "not",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "MT should be considered alongside TE, with or w/o psychological therapy"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.nice.org.uk/guidance/ng59",
+   "protocols": [
+    "lbp",
+    "sciatica"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lumbopelvic-10",
+   "sheet": "Lumbopelvic",
+   "row": 10,
+   "condition": "LBP w/wo Sciatica",
+   "reference": "2025 Royal College of Chiropractors Chiropractic Quality Standard Low Back Pain with and without sciatica",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [
+    "lbp",
+    "sciatica"
+   ],
+   "hasMarks": false
+  },
+  {
+   "id": "lumbopelvic-12",
+   "sheet": "Lumbopelvic",
+   "row": 12,
+   "condition": "Spondylolisthesis",
+   "reference": "Degenerative Lumbar Spondylolisthesis: Definition, Natural History, Conservative Management, and Surgical Treatment",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/31078230/",
+   "protocols": [
+    "dspondy"
+   ],
+   "hasMarks": false
+  },
+  {
+   "id": "lumbopelvic-13",
+   "sheet": "Lumbopelvic",
+   "row": 13,
+   "condition": "Spondylolisthesis",
+   "reference": "Conservative management of spondylolysis and spondylolisthesis",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [
+    "spondy",
+    "dspondy"
+   ],
+   "hasMarks": false
+  },
+  {
+   "id": "lumbopelvic-14",
+   "sheet": "Lumbopelvic",
+   "row": 14,
+   "condition": "Sacroiliac Joint Dysfunction",
+   "reference": "See MISC for additional Chronic LBP, OA, Neuropathy",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [],
+   "hasMarks": false
+  },
+  {
+   "id": "upperext-2",
+   "sheet": "Upper Ext",
+   "row": 2,
+   "condition": "Soft Tissue Shoulder Disorders",
+   "reference": "2024 Soft tissue shoulder disorder CCGI: rotator cuff conditions (e.g., tendinopathies, partial tears), impingement syndrome, bursitis, calcific tendinitis, biceps tendon conditions, shoulder instability, AC joint conditions, labral tears and SLAP lesions, adhesive capsulitis, myofascial pain syndrome, osteoarthritis",
+   "marks": {
+    "97110": "rec",
+    "Shockwave": "rec",
+    "Laser": "rec",
+    "Heat": "rec",
+    "Ice": "rec",
+    "US": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Shockwave/US for calcific tendinitis, laser if conventional treatments have not provided adequate relief"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "shoulder",
+    "frozen",
+    "biceps",
+    "slap",
+    "calcific",
+    "acjoint",
+    "instab",
+    "rctear"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-3",
+   "sheet": "Upper Ext",
+   "row": 3,
+   "condition": "Epicondylitis",
+   "reference": "Epicondylitis CCGI",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "not",
+    "Education": "rec",
+    "Brace": "rec"
+   },
+   "notes": [
+    "Education + either brace during the daytime for 6 weeks (for LE) OR multimodal care (manipulation, mobilization, soft tissue, TE)"
+   ],
+   "frequency": "",
+   "warning": "The sheet has more marks than columns on this row. Codes after E-stim may be shifted; confirm with the sheet.",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "tennis",
+    "golfer"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-4",
+   "sheet": "Upper Ext",
+   "row": 4,
+   "condition": "De Quervain's",
+   "reference": "2014 Consensus on a Multidisciplinary Treatment Guideline for de Quervain Disease: Results From the European HANDGUIDE Study",
+   "marks": {
+    "97110": "rec",
+    "Taping": "rec",
+    "US": "rec",
+    "Education": "rec",
+    "NSAID": "rec",
+    "Brace": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Education should include instruction over all of the following for the best effect: activity, force, ROM, repetitive movements, coping strategies (please see table 5 for more details). Taping, exercise, and US should be in addition to instructions in Tbl 5, splinting, and NSAIDs, depending on pt preference and situation.",
+    "brace details: long-based splint (ie, incorporating the wrist) when treating patients with de Quervain disease. To decrease the amount of mechanical friction of the APL and EPB tendons, the joints that are being crossed by these tendons have to be immobilized (ie, only the wrist and the metacarpophangeal joint). A long lower arm–based (wrist immobilized) splint including the interphalangeal (IP) joint of the thumb (L-IPin) or a long lower arm-based splint excluding the IP joint of the thumb (L-IPex) is preferred. Although immobilization of the IP joint does not affect movement of the APL and EPB tendons, it was considered to decrease the functionality and, therefore, the activity of the hand and the APL and EPB tendons as wrist and thumb stabilizers. The experts agreed that the splint should be worn for 3 to 8 weeks, 24 hours a day, excluding grooming and except for brief periods of pain-free range of movement."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/24700135/",
+   "protocols": [
+    "dequervain"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-5",
+   "sheet": "Upper Ext",
+   "row": 5,
+   "condition": "Shoulder Pain",
+   "reference": "2019 Systematic Review of Nondrug, Nonsurgial TX of Shoulder Conditions",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [],
+   "hasMarks": false
+  },
+  {
+   "id": "upperext-6",
+   "sheet": "Upper Ext",
+   "row": 6,
+   "condition": "Shoulder Pain",
+   "reference": "2019 Systematic Review of Nondrug, Nonsurgial TX of Shoulder Conditions: A. Noncalcific Rotator Cuff-Assoc conditions",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "unclear",
+    "Shockwave": "not",
+    "Laser": "rec",
+    "Needling": "rec",
+    "Taping": "unclear",
+    "US": "rec",
+    "Nutrition": "rec"
+   },
+   "notes": [
+    "MT included mobilization and manipulation, beneficial on pn, unclear fx. Alone or combined w/TE and modalities was effective. Surgery found to be superior to TE in mid-long term for small/med tears with regards to pn and ADLs. LLLT was used in combination with heat/US/TENS/TE. Microwave diathermy=CSI w/sig improvement in pn and fx at 4, 12, and 24 weeks."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28554433/",
+   "protocols": [
+    "shoulder",
+    "rctear"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-7",
+   "sheet": "Upper Ext",
+   "row": 7,
+   "condition": "Shoulder Pain",
+   "reference": "2019 Systematic Review of Nondrug, Nonsurgial TX of Shoulder Conditions: B. Rotator Cuff Calcific Tendinitis",
+   "marks": {
+    "Shockwave": "rec"
+   },
+   "notes": [
+    "high-energy ESWT produced > fx outcomes vs low-energy at 3 and 6 mo. ESWT w/IR positioning of GH joint plus exerise had greater resorptio of calcium deposits."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28554433/",
+   "protocols": [
+    "calcific"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-8",
+   "sheet": "Upper Ext",
+   "row": 8,
+   "condition": "Shoulder Pain",
+   "reference": "2019 Systematic Review of Nondrug, Nonsurgial TX of Shoulder Conditions: C. Adhesive Capsulitis",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Laser": "rec",
+    "Needling": "rec"
+   },
+   "notes": [
+    "moderate evidence for LLLT and TE for 8 wks improve pn for up to 4 wks and fx up to 4 mo longer than placebo + TE. LLLT strongly recc for pn relief and fx. Mobilization techniques seem to be most beneficial in reducing pain, specifically the Maitland technique and spine mobilization combined w/GH stretching and angular/translation mobilization. TE and mobilization most effective for pain/fx with stg 2 and 3. When studied following arthrographic joint distension w/glucocorticoid and saline-MT was done with TE and was found effective. Mulligan's mobilization superior to passive stretching at 3 wks and 3 mo. Electroacupuncture and warming needles > filiform needles, electroacupuncture>warming needles."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28554433/",
+   "protocols": [
+    "frozen"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-9",
+   "sheet": "Upper Ext",
+   "row": 9,
+   "condition": "Shoulder Pain",
+   "reference": "2019 Systematic Review of Nondrug, Nonsurgial TX of Shoulder Conditions: D. Nonspecific Sh-pn",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "not",
+    "Laser": "rec",
+    "US": "not"
+   },
+   "notes": [
+    "Thoracic manual therapy helped accelerate recovery & reduced pain outcomes and disability measures immediately and for up to 52 wks compared w/usual care. Mobilization and/or HVLA w/soft tissue and TE. Suprascapular nerve block (SSNB) provided better pn relief and improvement in fx when compared w/placebo injections & PT. LLLT was 3 sessions/wk for 10 treatments."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28554433/",
+   "protocols": [
+    "shoulder"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "upperext-10",
+   "sheet": "Upper Ext",
+   "row": 10,
+   "condition": "Shoulder Pain",
+   "reference": "2019 Systematic Review of Nondrug, Nonsurgial TX of Shoulder Conditions: E. Shoulder Impingement",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "unclear",
+    "E-Stim": "rec",
+    "Shockwave": "unclear",
+    "Laser": "rec",
+    "Taping": "rec",
+    "US": "rec",
+    "Education": "rec"
+   },
+   "notes": [
+    "pretensioned tape and shockwave are not more effective than placebo. No additional benefit from combining cervical SMT w/MT compared to MT alone. Single application of Thoracic SMT no better than placebo for pn/fx. MT mobilization with movement had statistically significant differences for pain intensity. TE vs TE + MT found no added benefit from MT. Taping plus exercise only showed significance for night pain, otherwise no significant differences between tape and sham tape. LLLT was combined with TE for improvements in pain and function, no difference between groups when done with US and TE. Estim microcurrent was low quality but had significant improvement in pain and disability. ESWT with supervised and home exercise were significant at 1-year. TENS group had significant VAS improvement (one TX)."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/28554433/",
+   "protocols": [
+    "shoulder"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-2",
+   "sheet": "Lower Ext",
+   "row": 2,
+   "condition": "Non-traumatic Ant Knee Pn",
+   "reference": "2024 Non-traumatic Anterior Knee Pain Care Pathway CCGI : PFPS, Bursitis, Osgood-Schlatter, Hoffa's syndrome, OA",
+   "marks": {
+    "97110": "rec",
+    "Heat": "rec",
+    "Ice": "rec",
+    "Taping": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "Orthosis": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Heat for stiffness, cold for inflammation- both only when combined with TE."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "pfps",
+    "osgood",
+    "hoffa",
+    "kneebursitis",
+    "kneeoa"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-3",
+   "sheet": "Lower Ext",
+   "row": 3,
+   "condition": "Planter Heel pain",
+   "reference": "Plantar Heel Pain CCGI",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "Shockwave": "rec",
+    "Needling": "rec",
+    "Taping": "rec",
+    "Education": "rec",
+    "Orthosis": "rec"
+   },
+   "notes": [
+    "Core: stretching, taping, individualized education (load mgmt, pn education, address related comorbidities like type 2 diabetes, footwear advice w/rearfoot to forefoot drop). Consider: dry needling as adjunct to core. ECSW for people w/persistent sx at 4 wks, custom foot orthoses if no response to core and ECSW at 12 weeks."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "pf",
+    "heelfatpad"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-4",
+   "sheet": "Lower Ext",
+   "row": 4,
+   "condition": "Ankle Sprain",
+   "reference": "2022 Management and treatment of ankle sprain according to clinical practice guidelines: A PRISMA systematic review",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "E-Stim": "not",
+    "Heat": "not",
+    "Ice": "rec",
+    "Needling": "rec",
+    "US": "not",
+    "Education": "rec",
+    "NSAID": "rec",
+    "Brace": "rec"
+   },
+   "notes": [
+    "Ottawa rules should be reviewed/considered. NSAIDs are recommended for short-term use, as needed. Needling (acupuncture and electroacupunture) have less evidence but what is there is high quality and while more research is needed, can proceed with its use."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/36281183/",
+   "protocols": [
+    "ankle"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-5",
+   "sheet": "Lower Ext",
+   "row": 5,
+   "condition": "Ankle Sprain",
+   "reference": "Ankle Sprain CCGI",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [],
+   "hasMarks": false
+  },
+  {
+   "id": "lowerext-6",
+   "sheet": "Lower Ext",
+   "row": 6,
+   "condition": "Ankle Sprain",
+   "reference": "Ankle Sprain CCGI: a. recent onset (3 months or less sx duration)",
+   "marks": {
+    "97110": "not",
+    "97140": "rec",
+    "Laser": "not",
+    "Education": "rec",
+    "Brace": "rec"
+   },
+   "notes": [
+    "Core: structured pt education over advice to stay active, reassurance, promoting/facilitating return-to-work/ADLs, self-care such as home based home-based exercise and/or cryotherapy for grade 1/2 sprains. Either mobilization (listed under 97140 here) of the distal and proximal tibiofibular joints, talocrural, and subtalar joints OR if a grade 2/3 sprain: semi-rigid brace, semi-rigid boot, or below-knee immobilization walking cast",
+    "for the brace, should be used during the daytime for 4 weeks. If using below-knee immobilization walking cast, 10 days is the recommendation.",
+    "home-exercise program should include therapeutic exercises with cryotherapy adapted from a standard protocol that includes: active circumduction mobility (20 repetitions), active plantar flexion/dorsiflexion mobility (20 repetitions); static muscle strengthening: eversion, inversion, plantar flexion, dorsiflexion (5 repetitions each); functional movement pattern (lower limb triple flexion/extension; 30 repetitions); and triceps surae stretch (3 repetitions) 4 times per week for 4 weeks"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "ankle"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-7",
+   "sheet": "Lower Ext",
+   "row": 7,
+   "condition": "Ankle Sprain",
+   "reference": "Ankle Sprain CCGI: b. persistent >3 mo sx duration",
+   "marks": {
+    "97140": "rec",
+    "Education": "rec"
+   },
+   "notes": [
+    "Mobilization of the distal/proximal tibiofibular joints, talocrural, and subtalar joints should include 5 reps of 30 secs for grade I-IV mobilizaion the provider's discretion, 2xwk for 4 wks."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.ccgi-research.com",
+   "protocols": [
+    "ankle"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-8",
+   "sheet": "Lower Ext",
+   "row": 8,
+   "condition": "Achilles Tendinopathy",
+   "reference": "2020 Current Clinical Concepts: Conservative Management of Achilles Tendinopathy",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "Shockwave": "rec",
+    "Laser": "rec",
+    "Taping": "unclear",
+    "Education": "rec",
+    "Orthosis": "unclear",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "for TE: (review document for comprehensive loading protocol) To improve tendon strength and size, exercise with higher loads and slower contractions seems to be of the greatest benefit. Nonetheless, the load on the tendon is also increased by increasing the speed of movement; therefore, the tolerance to fast speeds should also be addressed during the later phases of rehabilitation. In summary, any type of muscle contraction can be used to mechanically load the tendon. The choice of exercise should be progressive and based on the individual patient's response.",
+    "Soft tissue mobilization effective IF ankle joint ROM is decreased. Shockwave is effective for pain relief and healing in short term; eccentric loading + ECSW more beneficial than eccentric loading alone. Taping may alter foot postue and reduce strain but limited evidence shown in reducing pain.",
+    "Injections alone or in combination with TE has no evidence to support its use."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/32267723/",
+   "protocols": [
+    "achilles"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "lowerext-9",
+   "sheet": "Lower Ext",
+   "row": 9,
+   "condition": "Achilles Tendinopathy",
+   "reference": "Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision – 2024",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Laser": "not",
+    "Needling": "rec",
+    "US": "not",
+    "Taping": "rec",
+    "Education": "rec",
+    "Orthosis": "unclear",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "Clinicians should not use therapeutic ultrasound alone to treat Achilles tendinopathy.",
+    "Clinicians may use heel lifts as a therapeutic tool to temporarily reduce ankle dorsiflexion during activity for individuals with midportion Achilles tendinopathy. Because contradictory evidence exists, no recommendation can be made for the use of orthoses in individuals with midportion Achilles tendinopathy."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/39611662/",
+   "protocols": [
+    "achilles"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-2",
+   "sheet": "MISC",
+   "row": 2,
+   "condition": "Soft Tissue injury",
+   "reference": "2019 BJSM Soft-tissue injuries simply need PEACE and LOVE",
+   "marks": {
+    "97110": "rec",
+    "Education": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/31377722/",
+   "protocols": [
+    "hamstring",
+    "groin",
+    "quad",
+    "hipflexor",
+    "calf",
+    "mcl",
+    "lcl",
+    "intercostal"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-3",
+   "sheet": "MISC",
+   "row": 3,
+   "condition": "Osteoarthritis",
+   "reference": "2025 Lancet OA",
+   "marks": {},
+   "notes": [
+    "Good review of alternatives/risks/efficacy of care outside of our office for SDM/Informed consent"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [],
+   "hasMarks": false
+  },
+  {
+   "id": "misc-4",
+   "sheet": "MISC",
+   "row": 4,
+   "condition": "Osteoarthritis",
+   "reference": "2025 Lancet OA: a. hand",
+   "marks": {
+    "97110": "rec",
+    "Needling": "rec",
+    "Orthosis": "rec"
+   },
+   "notes": [
+    "Splinting may be considered for base-of-thumb OA"
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/39755397/",
+   "protocols": [],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-5",
+   "sheet": "MISC",
+   "row": 5,
+   "condition": "Osteoarthritis",
+   "reference": "2025 Lancet OA: b. knee",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "Brace": "rec",
+    "Orthosis": "not",
+    "Walking aid": "rec"
+   },
+   "notes": [
+    "need to review if their definition of MT includes SMT. Adaptive footwear/wedged insoles were not effective for knee and hip pain. Knee bracing can used for sx control."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/39755397/",
+   "protocols": [
+    "kneeoa"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-6",
+   "sheet": "MISC",
+   "row": 6,
+   "condition": "Osteoarthritis",
+   "reference": "2025 Lancet OA: c. hip",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "Needling": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "Orthosis": "not",
+    "Walking aid": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [
+    "5-10% weight loss has modest effet on pain, 10%+ is needed for a considerable effect. Repeated lack of success can negatively affect pts and needs to be done through shared decision making, as most are aware that weight contributes to OA and jhave tried to unsuccessfully lose weight and the stigma/blame contrinbutes to maladaptive coping mechanisms that exacerbate obesity."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/39755397/",
+   "protocols": [
+    "hipoa"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-7",
+   "sheet": "MISC",
+   "row": 7,
+   "condition": "Osteoarthritis",
+   "reference": "2022 NICE OA",
+   "marks": {
+    "97110": "rec",
+    "97140": "rec",
+    "9894_": "rec",
+    "E-Stim": "not",
+    "Shockwave": "not",
+    "Laser": "not",
+    "Needling": "not",
+    "US": "not",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "Brace": "not",
+    "Orthosis": "not",
+    "Walking aid": "rec"
+   },
+   "notes": [
+    "MT (soft tissue, mobilization, manipulation) only alongside TE, not alone as there is not enough evidence to support its use alone for managing OA."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.nice.org.uk/guidance/ng226",
+   "protocols": [
+    "kneeoa",
+    "hipoa"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-8",
+   "sheet": "MISC",
+   "row": 8,
+   "condition": "Ankylosing Spondylitis",
+   "reference": "2025 Lancet Axial Spondylitis Seminar",
+   "marks": {
+    "97110": "rec",
+    "Education": "rec",
+    "Nutrition": "rec",
+    "NSAID": "rec"
+   },
+   "notes": [
+    "First line therapies: Education should include more information on the condition, exercising on daily basis, smoking cessation, and NSAIDs."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/39798984/",
+   "protocols": [
+    "as"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-10",
+   "sheet": "MISC",
+   "row": 10,
+   "condition": "Shared Decision Making",
+   "reference": "2021 NICE guideline",
+   "marks": {},
+   "notes": [
+    "Please review this document to learn more about SDM and how to apply it in practice."
+   ],
+   "frequency": "",
+   "warning": "",
+   "link": "https://www.nice.org.uk/guidance/ng197",
+   "protocols": [],
+   "hasMarks": false
+  },
+  {
+   "id": "misc-11",
+   "sheet": "MISC",
+   "row": 11,
+   "condition": "Chronic Pain (low back, OA, neuropathic)",
+   "reference": "2022 PEER Simplified Chronic Pain Guideline: Management of chronic low back, osteoarthritic, and neuropathic pain in primary care",
+   "marks": {},
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "",
+   "protocols": [],
+   "hasMarks": false
+  },
+  {
+   "id": "misc-12",
+   "sheet": "MISC",
+   "row": 12,
+   "condition": "Chronic Pain (low back, OA, neuropathic)",
+   "reference": "2022 PEER Simplified Chronic Pain Guideline: Management of chronic low back, osteoarthritic, and neuropathic pain in primary care: Low Back",
+   "marks": {
+    "97110": "rec",
+    "Needling": "unclear",
+    "NSAID": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/35292455/",
+   "protocols": [
+    "lbp",
+    "sij"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-13",
+   "sheet": "MISC",
+   "row": 13,
+   "condition": "Chronic Pain (low back, OA, neuropathic)",
+   "reference": "2022 PEER Simplified Chronic Pain Guideline: Management of chronic low back, osteoarthritic, and neuropathic pain in primary care: OA",
+   "marks": {
+    "97110": "rec",
+    "NSAID": "rec",
+    "b(PS)": "rec"
+   },
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/35292455/",
+   "protocols": [
+    "kneeoa",
+    "hipoa"
+   ],
+   "hasMarks": true
+  },
+  {
+   "id": "misc-14",
+   "sheet": "MISC",
+   "row": 14,
+   "condition": "Chronic Pain (low back, OA, neuropathic)",
+   "reference": "2022 PEER Simplified Chronic Pain Guideline: Management of chronic low back, osteoarthritic, and neuropathic pain in primary care: Neuropathic",
+   "marks": {
+    "Needling": "not",
+    "b(PS)": "rec"
+   },
+   "notes": [],
+   "frequency": "",
+   "warning": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/35292455/",
+   "protocols": [
+    "sciatica",
+    "cervrad"
+   ],
+   "hasMarks": true
+  }
+ ]
+}

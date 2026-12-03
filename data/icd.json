@@ -1,0 +1,1510 @@
+{
+ "tmd": {
+  "code": "M26.60-",
+  "name": "Temporomandibular joint disorder, unspecified",
+  "right": "M26.601",
+  "left": "M26.602",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M26.62-",
+    "name": "Arthralgia of TMJ"
+   }
+  ],
+  "note": "Bilateral: M26.603"
+ },
+ "concussion": {
+  "code": "S06.0X0A",
+  "name": "Concussion without loss of consciousness, initial",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "S06.0X1A",
+    "name": "With LOC of 30 min or less"
+   }
+  ],
+  "note": ""
+ },
+ "cgd": {
+  "code": "R42",
+  "name": "Dizziness and giddiness",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M54.2",
+    "name": "Cervicalgia"
+   }
+  ],
+  "note": ""
+ },
+ "tth": {
+  "code": "G44.209",
+  "name": "Tension-type headache, unspecified, not intractable",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "migraine": {
+  "code": "G43.909",
+  "name": "Migraine, unspecified, not intractable, without status migrainosus",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "bppv": {
+  "code": "H81.1-",
+  "name": "Benign paroxysmal vertigo",
+  "right": "H81.11",
+  "left": "H81.12",
+  "school": false,
+  "alternates": [],
+  "note": "Bilateral: H81.13"
+ },
+ "sah": {
+  "code": "I60.9",
+  "name": "Nontraumatic subarachnoid hemorrhage, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "meningitis": {
+  "code": "G03.9",
+  "name": "Meningitis, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "gca": {
+  "code": "M31.6",
+  "name": "Other giant cell arteritis",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M31.5",
+    "name": "Giant cell arteritis with polymyalgia rheumatica"
+   }
+  ],
+  "note": ""
+ },
+ "cluster": {
+  "code": "G44.009",
+  "name": "Cluster headache syndrome, unspecified, not intractable",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "trigeminal": {
+  "code": "G50.0",
+  "name": "Trigeminal neuralgia",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "sinusitis": {
+  "code": "J01.90",
+  "name": "Acute sinusitis, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "J32.9",
+    "name": "Chronic sinusitis, unspecified"
+   }
+  ],
+  "note": ""
+ },
+ "neck": {
+  "code": "M54.2",
+  "name": "Cervicalgia",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "S16.1XXA",
+    "name": "Cervical muscle strain"
+   },
+   {
+    "code": "S13.4XXA",
+    "name": "Cervical ligament sprain"
+   },
+   {
+    "code": "M99.01",
+    "name": "Segmental dysfunction, cervical"
+   }
+  ],
+  "note": ""
+ },
+ "cervrad": {
+  "code": "M54.12",
+  "name": "Radiculopathy, cervical region",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "M50.20",
+    "name": "Cervical disc herniation, unspecified level (needs imaging)"
+   }
+  ],
+  "note": ""
+ },
+ "cgh": {
+  "code": "G44.86",
+  "name": "Cervicogenic headache",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M54.2",
+    "name": "Cervicalgia"
+   }
+  ],
+  "note": ""
+ },
+ "whiplash": {
+  "code": "S13.4XXA",
+  "name": "Sprain of ligaments of cervical spine, initial",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "S16.1XXA",
+    "name": "Cervical muscle strain"
+   }
+  ],
+  "note": ""
+ },
+ "thoracic": {
+  "code": "M54.6",
+  "name": "Pain in thoracic spine",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "S29.012A",
+    "name": "Thoracic muscle strain"
+   },
+   {
+    "code": "S23.3XXA",
+    "name": "Thoracic ligament sprain"
+   },
+   {
+    "code": "M99.02",
+    "name": "Segmental dysfunction, thoracic"
+   }
+  ],
+  "note": ""
+ },
+ "wryneck": {
+  "code": "M43.6",
+  "name": "Torticollis",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M54.2",
+    "name": "Cervicalgia"
+   },
+   {
+    "code": "M47.812",
+    "name": "Cervical spondylosis (needs imaging)"
+   }
+  ],
+  "note": ""
+ },
+ "stinger": {
+  "code": "S14.3XXA",
+  "name": "Injury of brachial plexus, initial",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "tos": {
+  "code": "G54.0",
+  "name": "Brachial plexus disorders (thoracic outlet syndrome)",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [],
+  "note": ""
+ },
+ "scheuermann": {
+  "code": "M42.04",
+  "name": "Juvenile osteochondrosis of spine, thoracic region",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M40.04",
+    "name": "Postural kyphosis, thoracic region"
+   }
+  ],
+  "note": ""
+ },
+ "scoliosis": {
+  "code": "M41.12-",
+  "name": "Adolescent idiopathic scoliosis",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M41.124",
+    "name": "Thoracic"
+   },
+   {
+    "code": "M41.125",
+    "name": "Thoracolumbar"
+   },
+   {
+    "code": "M41.126",
+    "name": "Lumbar"
+   }
+  ],
+  "note": "Last digit is the region"
+ },
+ "costo": {
+  "code": "M94.0",
+  "name": "Chondrocostal junction syndrome (costochondritis)",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [],
+  "note": ""
+ },
+ "intercostal": {
+  "code": "S29.011A",
+  "name": "Strain of muscle of front wall of thorax, initial",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "S29.012A",
+    "name": "Thoracic muscle strain, back wall"
+   }
+  ],
+  "note": ""
+ },
+ "cad": {
+  "code": "I77.74",
+  "name": "Dissection of vertebral artery",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "I77.71",
+    "name": "Dissection of carotid artery"
+   }
+  ],
+  "note": "Emergency referral"
+ },
+ "myelopathy": {
+  "code": "M47.12",
+  "name": "Other spondylosis with myelopathy, cervical region",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "cfracture": {
+  "code": "S12.9XXA",
+  "name": "Fracture of neck, unspecified, initial",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "syrinx": {
+  "code": "G95.0",
+  "name": "Syringomyelia and syringobulbia",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "neuritis": {
+  "code": "G54.5",
+  "name": "Neuralgic amyotrophy",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "shingles": {
+  "code": "B02.9",
+  "name": "Zoster without complications",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "ribfx": {
+  "code": "S22.3-",
+  "name": "Fracture of one rib",
+  "right": "S22.31XA",
+  "left": "S22.32XA",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "lbp": {
+  "code": "M54.50",
+  "name": "Low back pain, unspecified",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "S39.012A",
+    "name": "Lumbar muscle strain"
+   },
+   {
+    "code": "S33.5XXA",
+    "name": "Lumbar ligament sprain"
+   },
+   {
+    "code": "M99.03",
+    "name": "Segmental dysfunction, lumbar"
+   },
+   {
+    "code": "M62.830",
+    "name": "Muscle spasm of back (associated only)"
+   }
+  ],
+  "note": ""
+ },
+ "sciatica": {
+  "code": "M54.16",
+  "name": "Radiculopathy, lumbar region",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "M54.31",
+    "name": "Sciatica, right side"
+   },
+   {
+    "code": "M54.32",
+    "name": "Sciatica, left side"
+   },
+   {
+    "code": "M51.26",
+    "name": "Lumbar disc herniation, unspecified level (needs imaging)"
+   }
+  ],
+  "note": ""
+ },
+ "sij": {
+  "code": "M53.3",
+  "name": "Sacrococcygeal disorders (SI joint dysfunction)",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "S33.6XXA",
+    "name": "SI joint ligament sprain"
+   },
+   {
+    "code": "M54.59",
+    "name": "Lumbopelvic pain"
+   },
+   {
+    "code": "M99.04",
+    "name": "Segmental dysfunction, sacral"
+   }
+  ],
+  "note": ""
+ },
+ "stenosis": {
+  "code": "M48.062",
+  "name": "Spinal stenosis, lumbar region, with neurogenic claudication",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M47.816",
+    "name": "Lumbar spondylosis (needs imaging)"
+   }
+  ],
+  "note": ""
+ },
+ "lfacet": {
+  "code": "M47.816",
+  "name": "Spondylosis without myelopathy or radiculopathy, lumbar region",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [
+   {
+    "code": "M54.50",
+    "name": "Low back pain, unspecified"
+   },
+   {
+    "code": "M99.03",
+    "name": "Segmental dysfunction, lumbar"
+   }
+  ],
+  "note": "Needs imaging; without it use M54.50"
+ },
+ "spondy": {
+  "code": "M43.16",
+  "name": "Spondylolisthesis, lumbar region",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M43.06",
+    "name": "Spondylolysis, lumbar region"
+   }
+  ],
+  "note": ""
+ },
+ "dspondy": {
+  "code": "M43.16",
+  "name": "Spondylolisthesis, lumbar region",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M53.2X6",
+    "name": "Spinal instabilities, lumbar region"
+   }
+  ],
+  "note": ""
+ },
+ "maigne": {
+  "code": "M54.89",
+  "name": "Other dorsalgia (Maigne syndrome)",
+  "right": "",
+  "left": "",
+  "school": true,
+  "alternates": [],
+  "note": ""
+ },
+ "compfx": {
+  "code": "S32.009A",
+  "name": "Unspecified fracture of unspecified lumbar vertebra, initial",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M80.08XA",
+    "name": "Osteoporotic fracture of vertebra, initial"
+   }
+  ],
+  "note": ""
+ },
+ "cauda": {
+  "code": "G83.4",
+  "name": "Cauda equina syndrome",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "aaa": {
+  "code": "I71.40",
+  "name": "Abdominal aortic aneurysm, without rupture, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral if symptomatic"
+ },
+ "spinfx": {
+  "code": "M46.46",
+  "name": "Discitis, unspecified, lumbar region",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M46.26",
+    "name": "Osteomyelitis of vertebra, lumbar region"
+   }
+  ],
+  "note": ""
+ },
+ "as": {
+  "code": "M45.9",
+  "name": "Ankylosing spondylitis of unspecified sites in spine",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "reactive": {
+  "code": "M02.9",
+  "name": "Reactive arthropathy, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "oci": {
+  "code": "M85.38",
+  "name": "Osteitis condensans, other site",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "lld": {
+  "code": "M21.70",
+  "name": "Unequal limb length (acquired), unspecified site",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "shoulder": {
+  "code": "M75.4-",
+  "name": "Impingement syndrome of shoulder",
+  "right": "M75.41",
+  "left": "M75.42",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "frozen": {
+  "code": "M75.0-",
+  "name": "Adhesive capsulitis of shoulder",
+  "right": "M75.01",
+  "left": "M75.02",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "instab": {
+  "code": "M25.31-",
+  "name": "Other instability, shoulder",
+  "right": "M25.311",
+  "left": "M25.312",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M24.41-",
+    "name": "Recurrent dislocation, shoulder"
+   }
+  ],
+  "note": ""
+ },
+ "acjoint": {
+  "code": "S43.51-",
+  "name": "Sprain of acromioclavicular joint",
+  "right": "S43.511A",
+  "left": "S43.512A",
+  "school": false,
+  "alternates": [
+   {
+    "code": "S43.1-",
+    "name": "Subluxation or dislocation of AC joint (grade III)"
+   }
+  ],
+  "note": ""
+ },
+ "rcrepair": {
+  "code": "Z47.89",
+  "name": "Encounter for other orthopedic aftercare",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M75.1-",
+    "name": "Rotator cuff tear (the repaired condition)"
+   }
+  ],
+  "note": ""
+ },
+ "rctear": {
+  "code": "M75.10-",
+  "name": "Unspecified rotator cuff tear, not traumatic",
+  "right": "M75.101",
+  "left": "M75.102",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M75.11-",
+    "name": "Incomplete tear"
+   },
+   {
+    "code": "M75.12-",
+    "name": "Complete tear"
+   }
+  ],
+  "note": ""
+ },
+ "biceps": {
+  "code": "M75.2-",
+  "name": "Bicipital tendinitis",
+  "right": "M75.21",
+  "left": "M75.22",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "slap": {
+  "code": "S43.43-",
+  "name": "Superior glenoid labrum lesion",
+  "right": "S43.431A",
+  "left": "S43.432A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "calcific": {
+  "code": "M75.3-",
+  "name": "Calcific tendinitis of shoulder",
+  "right": "M75.31",
+  "left": "M75.32",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "dco": {
+  "code": "M89.51-",
+  "name": "Osteolysis, shoulder",
+  "right": "M89.511",
+  "left": "M89.512",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "dsn": {
+  "code": "G56.8-",
+  "name": "Other specified mononeuropathies of upper limb",
+  "right": "G56.81",
+  "left": "G56.82",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "shdisloc": {
+  "code": "S43.01-",
+  "name": "Anterior dislocation of humerus",
+  "right": "S43.014A",
+  "left": "S43.015A",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "tennis": {
+  "code": "M77.1-",
+  "name": "Lateral epicondylitis",
+  "right": "M77.11",
+  "left": "M77.12",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "golfer": {
+  "code": "M77.0-",
+  "name": "Medial epicondylitis",
+  "right": "M77.01",
+  "left": "M77.02",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "cts": {
+  "code": "G56.0-",
+  "name": "Carpal tunnel syndrome",
+  "right": "G56.01",
+  "left": "G56.02",
+  "school": false,
+  "alternates": [],
+  "note": "Bilateral: G56.03"
+ },
+ "dequervain": {
+  "code": "M65.4",
+  "name": "Radial styloid tenosynovitis (de Quervain)",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "veo": {
+  "code": "S53.44-",
+  "name": "Ulnar collateral ligament sprain of elbow",
+  "right": "S53.441A",
+  "left": "S53.442A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "olecranon": {
+  "code": "M70.2-",
+  "name": "Olecranon bursitis",
+  "right": "M70.21",
+  "left": "M70.22",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "cubital": {
+  "code": "G56.2-",
+  "name": "Lesion of ulnar nerve",
+  "right": "G56.21",
+  "left": "G56.22",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "radialtunnel": {
+  "code": "G56.3-",
+  "name": "Lesion of radial nerve",
+  "right": "G56.31",
+  "left": "G56.32",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "pronator": {
+  "code": "G56.1-",
+  "name": "Other lesions of median nerve",
+  "right": "G56.11",
+  "left": "G56.12",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "trigger": {
+  "code": "M65.3-",
+  "name": "Trigger finger",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M65.311",
+    "name": "Trigger thumb, right"
+   },
+   {
+    "code": "M65.312",
+    "name": "Trigger thumb, left"
+   }
+  ],
+  "note": "Finger codes M65.32- to M65.35- by finger"
+ },
+ "skier": {
+  "code": "S63.64-",
+  "name": "Sprain of metacarpophalangeal joint of thumb",
+  "right": "S63.641A",
+  "left": "S63.642A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "guyon": {
+  "code": "G56.2-",
+  "name": "Lesion of ulnar nerve",
+  "right": "G56.21",
+  "left": "G56.22",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "nursemaid": {
+  "code": "S53.03-",
+  "name": "Nursemaid's elbow",
+  "right": "S53.031A",
+  "left": "S53.032A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "elbowfx": {
+  "code": "S42.41-",
+  "name": "Simple supracondylar fracture of humerus without intercondylar fracture",
+  "right": "S42.411A",
+  "left": "S42.412A",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "scaphoid": {
+  "code": "S62.00-",
+  "name": "Unspecified fracture of navicular (scaphoid) bone of wrist",
+  "right": "S62.001A",
+  "left": "S62.002A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "hamate": {
+  "code": "S62.15-",
+  "name": "Fracture of hook process of hamate bone",
+  "right": "S62.151A",
+  "left": "S62.152A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "kienbock": {
+  "code": "M93.1",
+  "name": "Kienböck's disease of adults",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "dupuytren": {
+  "code": "M72.0",
+  "name": "Palmar fascial fibromatosis (Dupuytren)",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "ganglion": {
+  "code": "M67.43-",
+  "name": "Ganglion, wrist",
+  "right": "M67.431",
+  "left": "M67.432",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "ra": {
+  "code": "M06.9",
+  "name": "Rheumatoid arthritis, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "psa": {
+  "code": "L40.50",
+  "name": "Arthropathic psoriasis, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "hamstring": {
+  "code": "S76.31-",
+  "name": "Strain of posterior muscle group of thigh",
+  "right": "S76.311A",
+  "left": "S76.312A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "gtps": {
+  "code": "M70.6-",
+  "name": "Trochanteric bursitis",
+  "right": "M70.61",
+  "left": "M70.62",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M76.0-",
+    "name": "Gluteal tendinitis"
+   }
+  ],
+  "note": ""
+ },
+ "groin": {
+  "code": "S76.21-",
+  "name": "Strain of adductor muscle of thigh",
+  "right": "S76.211A",
+  "left": "S76.212A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "hipoa": {
+  "code": "M16.1-",
+  "name": "Unilateral primary osteoarthritis of hip",
+  "right": "M16.11",
+  "left": "M16.12",
+  "school": false,
+  "alternates": [],
+  "note": "Bilateral: M16.0"
+ },
+ "hipflexor": {
+  "code": "S76.01-",
+  "name": "Strain of muscle of hip",
+  "right": "S76.011A",
+  "left": "S76.012A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "dgs": {
+  "code": "G57.0-",
+  "name": "Lesion of sciatic nerve (deep gluteal / piriformis)",
+  "right": "G57.01",
+  "left": "G57.02",
+  "school": true,
+  "alternates": [],
+  "note": ""
+ },
+ "tha": {
+  "code": "Z47.1",
+  "name": "Aftercare following joint replacement surgery",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "Z96.641",
+    "name": "Presence of right artificial hip joint"
+   },
+   {
+    "code": "Z96.642",
+    "name": "Presence of left artificial hip joint"
+   }
+  ],
+  "note": ""
+ },
+ "quad": {
+  "code": "S76.11-",
+  "name": "Strain of quadriceps muscle",
+  "right": "S76.111A",
+  "left": "S76.112A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "iliopsoas": {
+  "code": "M70.7-",
+  "name": "Other bursitis of hip",
+  "right": "M70.71",
+  "left": "M70.72",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "ischial": {
+  "code": "M70.7-",
+  "name": "Other bursitis of hip (ischial)",
+  "right": "M70.71",
+  "left": "M70.72",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "meralgia": {
+  "code": "G57.10",
+  "name": "Meralgia paresthetica, unspecified side",
+  "right": "G57.11",
+  "left": "G57.12",
+  "school": true,
+  "alternates": [],
+  "note": ""
+ },
+ "hipfx": {
+  "code": "S72.00-",
+  "name": "Fracture of unspecified part of neck of femur",
+  "right": "S72.001A",
+  "left": "S72.002A",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "fnsf": {
+  "code": "M84.35-",
+  "name": "Stress fracture, femur",
+  "right": "M84.351A",
+  "left": "M84.352A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "scfe": {
+  "code": "M93.00-",
+  "name": "Unspecified slipped upper femoral epiphysis (nontraumatic)",
+  "right": "M93.001",
+  "left": "M93.002",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "perthes": {
+  "code": "M91.1-",
+  "name": "Juvenile osteochondrosis of head of femur (Legg-Calvé-Perthes)",
+  "right": "M91.11",
+  "left": "M91.12",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "synovitis": {
+  "code": "M67.35-",
+  "name": "Transient synovitis, hip",
+  "right": "M67.351",
+  "left": "M67.352",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M00.9",
+    "name": "Pyogenic arthritis, unspecified (septic)"
+   }
+  ],
+  "note": ""
+ },
+ "ddh": {
+  "code": "Q65.9",
+  "name": "Congenital deformity of hip, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "hipdisloc": {
+  "code": "S73.00-",
+  "name": "Unspecified dislocation of hip",
+  "right": "S73.004A",
+  "left": "S73.005A",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "paget": {
+  "code": "M88.9",
+  "name": "Osteitis deformans of unspecified bone",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "myositisoss": {
+  "code": "M61.05-",
+  "name": "Myositis ossificans traumatica, thigh",
+  "right": "M61.051",
+  "left": "M61.052",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "pfps": {
+  "code": "M22.2X-",
+  "name": "Patellofemoral disorders",
+  "right": "M22.2X1",
+  "left": "M22.2X2",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "patellar": {
+  "code": "M76.5-",
+  "name": "Patellar tendinitis",
+  "right": "M76.51",
+  "left": "M76.52",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "kneeoa": {
+  "code": "M17.1-",
+  "name": "Unilateral primary osteoarthritis of knee",
+  "right": "M17.11",
+  "left": "M17.12",
+  "school": false,
+  "alternates": [],
+  "note": "Bilateral: M17.0"
+ },
+ "aclr": {
+  "code": "Z47.89",
+  "name": "Encounter for other orthopedic aftercare",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "S83.511A",
+    "name": "ACL sprain, right knee (the repaired injury)"
+   },
+   {
+    "code": "S83.512A",
+    "name": "ACL sprain, left knee"
+   }
+  ],
+  "note": ""
+ },
+ "meniscus": {
+  "code": "S83.24-",
+  "name": "Other tear of medial meniscus, current injury",
+  "right": "S83.241A",
+  "left": "S83.242A",
+  "school": false,
+  "alternates": [
+   {
+    "code": "S83.28-",
+    "name": "Other tear of lateral meniscus"
+   }
+  ],
+  "note": ""
+ },
+ "mcl": {
+  "code": "S83.41-",
+  "name": "Sprain of medial collateral ligament of knee",
+  "right": "S83.411A",
+  "left": "S83.412A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "itbs": {
+  "code": "M76.3-",
+  "name": "Iliotibial band syndrome",
+  "right": "M76.31",
+  "left": "M76.32",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "tka": {
+  "code": "Z47.1",
+  "name": "Aftercare following joint replacement surgery",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [
+   {
+    "code": "Z96.651",
+    "name": "Presence of right artificial knee joint"
+   },
+   {
+    "code": "Z96.652",
+    "name": "Presence of left artificial knee joint"
+   }
+  ],
+  "note": ""
+ },
+ "aclnonop": {
+  "code": "S83.51-",
+  "name": "Sprain of anterior cruciate ligament of knee",
+  "right": "S83.511A",
+  "left": "S83.512A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "pcl": {
+  "code": "S83.52-",
+  "name": "Sprain of posterior cruciate ligament of knee",
+  "right": "S83.521A",
+  "left": "S83.522A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "lcl": {
+  "code": "S83.42-",
+  "name": "Sprain of lateral collateral ligament of knee",
+  "right": "S83.421A",
+  "left": "S83.422A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "patdisloc": {
+  "code": "S83.01-",
+  "name": "Lateral subluxation and dislocation of patella",
+  "right": "S83.014A",
+  "left": "S83.015A",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M22.0-",
+    "name": "Recurrent dislocation of patella"
+   }
+  ],
+  "note": ""
+ },
+ "hoffa": {
+  "code": "M79.4",
+  "name": "Hypertrophy of (infrapatellar) fat pad",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "kneebursitis": {
+  "code": "M70.4-",
+  "name": "Prepatellar bursitis",
+  "right": "M70.41",
+  "left": "M70.42",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M70.5-",
+    "name": "Other bursitis of knee (pes anserine)"
+   }
+  ],
+  "note": ""
+ },
+ "ocd": {
+  "code": "M93.26-",
+  "name": "Osteochondritis dissecans, knee",
+  "right": "M93.261",
+  "left": "M93.262",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "kneeeffusion": {
+  "code": "M25.46-",
+  "name": "Effusion, knee",
+  "right": "M25.461",
+  "left": "M25.462",
+  "school": false,
+  "alternates": [
+   {
+    "code": "M00.9",
+    "name": "Pyogenic arthritis, unspecified (septic)"
+   }
+  ],
+  "note": ""
+ },
+ "ankle": {
+  "code": "S93.40-",
+  "name": "Sprain of unspecified ligament of ankle",
+  "right": "S93.401A",
+  "left": "S93.402A",
+  "school": false,
+  "alternates": [
+   {
+    "code": "S93.49-",
+    "name": "Sprain of other ligament of ankle (ATFL)"
+   }
+  ],
+  "note": ""
+ },
+ "pf": {
+  "code": "M72.2",
+  "name": "Plantar fascial fibromatosis (plantar fasciitis)",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "achilles": {
+  "code": "M76.6-",
+  "name": "Achilles tendinitis",
+  "right": "M76.61",
+  "left": "M76.62",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "calf": {
+  "code": "S86.11-",
+  "name": "Strain of other muscle at posterior group of lower leg",
+  "right": "S86.111A",
+  "left": "S86.112A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "highankle": {
+  "code": "S93.43-",
+  "name": "Sprain of tibiofibular ligament of ankle",
+  "right": "S93.431A",
+  "left": "S93.432A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "tibialbsi": {
+  "code": "M84.36-",
+  "name": "Stress fracture, tibia",
+  "right": "M84.361A",
+  "left": "M84.362A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "cecs": {
+  "code": "M79.A2-",
+  "name": "Nontraumatic compartment syndrome of lower extremity",
+  "right": "M79.A21",
+  "left": "M79.A22",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "achrupture": {
+  "code": "S86.01-",
+  "name": "Strain of Achilles tendon (rupture)",
+  "right": "S86.011A",
+  "left": "S86.012A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "tarsaltunnel": {
+  "code": "G57.5-",
+  "name": "Tarsal tunnel syndrome",
+  "right": "G57.51",
+  "left": "G57.52",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "halluxvalgus": {
+  "code": "M20.1-",
+  "name": "Hallux valgus (acquired)",
+  "right": "M20.11",
+  "left": "M20.12",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "halluxrigidus": {
+  "code": "M20.2-",
+  "name": "Hallux rigidus",
+  "right": "M20.21",
+  "left": "M20.22",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "turftoe": {
+  "code": "S93.52-",
+  "name": "Sprain of metatarsophalangeal joint of great toe",
+  "right": "S93.521A",
+  "left": "S93.522A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "morton": {
+  "code": "G57.6-",
+  "name": "Lesion of plantar nerve (Morton's neuroma)",
+  "right": "G57.61",
+  "left": "G57.62",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "mtstress": {
+  "code": "M84.37-",
+  "name": "Stress fracture, ankle and foot",
+  "right": "M84.374A",
+  "left": "M84.375A",
+  "school": false,
+  "alternates": [],
+  "note": "These digits are for the foot"
+ },
+ "dvt": {
+  "code": "I82.40-",
+  "name": "Acute embolism and thrombosis of unspecified deep veins of lower extremity",
+  "right": "I82.401",
+  "left": "I82.402",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "acs": {
+  "code": "T79.A2XA",
+  "name": "Traumatic compartment syndrome of lower extremity, initial",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "pad": {
+  "code": "I73.9",
+  "name": "Peripheral vascular disease, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "gbs": {
+  "code": "G61.0",
+  "name": "Guillain-Barré syndrome",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": "Emergency referral"
+ },
+ "gout": {
+  "code": "M10.9",
+  "name": "Gout, unspecified",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "rls": {
+  "code": "G25.81",
+  "name": "Restless legs syndrome",
+  "right": "",
+  "left": "",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "jones": {
+  "code": "S92.35-",
+  "name": "Displaced fracture of fifth metatarsal bone",
+  "right": "S92.351A",
+  "left": "S92.352A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "source": "Common Spinal ICD-10 Codes and CPT Codes (school handout). Not an exhaustive list.",
+ "rules": [
+  "Pain codes (M54.2, M54.6, M54.50, M54.59): on exam day, only use as the primary diagnosis on the treatment plan if more testing is needed for a suspected working diagnosis. List the suspected working diagnosis in the text box with the primary diagnosis on VO. If a better code fits the exam evidence, do not use these as the primary diagnosis.",
+  "Internal structural diagnoses (spondylosis, disc herniation) need objective evidence (imaging).",
+  "Associated diagnoses are not for use as the primary diagnosis.",
+  "Codes marked * are found in the BILLABLE ITEMS search, not PROCEDURE.",
+  "You are expected to know segmental dysfunction codes, trigger point codes, and the therapeutic exercise, manual therapy and CMT codes."
+ ],
+ "icd": [
+  {"group": "Pain", "note": "Only as primary diagnosis when more testing is needed for a suspected working diagnosis.", "codes": [
+   {"code": "M54.2", "name": "Cervical pain", "protocols": ["neck", "wryneck", "ucs", "cgh", "whiplash"]},
+   {"code": "M54.6", "name": "Thoracic pain", "protocols": ["thoracic", "intercostal", "scheuermann"]},
+   {"code": "M54.50", "name": "Nonspecific low back pain / unspecified low back pain", "protocols": ["lbp", "lfacet"]},
+   {"code": "M54.59", "name": "Lumbopelvic pain", "protocols": ["lbp", "sij"]}]},
+  {"group": "Spondylosis", "note": "Age-related wear, facet arthrosis. Needs imaging.", "codes": [
+   {"code": "M47.812", "name": "Cervical spondylosis", "protocols": ["neck", "wryneck"]},
+   {"code": "M47.813", "name": "Cervicothoracic spondylosis", "protocols": []},
+   {"code": "M47.814", "name": "Thoracic spondylosis", "protocols": ["thoracic"]},
+   {"code": "M47.815", "name": "Thoracolumbar spondylosis", "protocols": ["maigne"]},
+   {"code": "M47.816", "name": "Lumbar spondylosis", "protocols": ["lbp", "lfacet", "stenosis"]},
+   {"code": "M47.817", "name": "Lumbosacral spondylosis", "protocols": []}]},
+  {"group": "Muscle strain", "note": "", "codes": [
+   {"code": "S16.1XXA", "name": "Cervical muscle strain", "protocols": ["neck", "whiplash", "wryneck"]},
+   {"code": "S29.012A", "name": "Thoracic muscle strain", "protocols": ["thoracic", "intercostal"]},
+   {"code": "S39.012A", "name": "Lumbar muscle strain", "protocols": ["lbp"]},
+   {"code": "S39.013A", "name": "Pelvic muscle strain", "protocols": []}]},
+  {"group": "Sprain", "note": "", "codes": [
+   {"code": "S13.4XXA", "name": "Cervical ligament sprain", "protocols": ["neck", "whiplash"]},
+   {"code": "S23.3XXA", "name": "Thoracic ligament sprain", "protocols": ["thoracic"]},
+   {"code": "S33.5XXA", "name": "Lumbar ligament sprain", "protocols": ["lbp"]},
+   {"code": "S33.6XXA", "name": "SI joint ligament sprain", "protocols": ["sij"]}]},
+  {"group": "Other", "note": "", "codes": [
+   {"code": "M53.3", "name": "SI joint dysfunction", "protocols": ["sij"]},
+   {"code": "G54.0", "name": "Thoracic outlet syndrome", "protocols": ["tos"]},
+   {"code": "M94.0", "name": "Costochondritis", "protocols": ["costo"]},
+   {"code": "M54.89", "name": "Maigne syndrome", "protocols": ["maigne"]},
+   {"code": "G57.10", "name": "Meralgia paresthetica", "protocols": ["meralgia"]},
+   {"code": "G57.0X", "name": "Lesion of sciatic nerve (deep gluteal / piriformis syndrome). G57.01 right, G57.02 left", "protocols": ["dgs"]},
+   {"code": "M54.3X", "name": "Sciatica. M54.31 right, M54.32 left", "protocols": ["sciatica"]}]},
+  {"group": "Disc herniation", "note": "Needs imaging.", "codes": [
+   {"code": "M50.20", "name": "Cervical disc herniation, unspecified level", "protocols": ["cervrad"]},
+   {"code": "M51.24", "name": "Thoracic disc herniation, unspecified level", "protocols": []},
+   {"code": "M51.26", "name": "Lumbar disc herniation, unspecified level", "protocols": ["sciatica"]}]},
+  {"group": "Radiculopathy", "note": "", "codes": [
+   {"code": "M54.12", "name": "Cervical radiculopathy", "protocols": ["cervrad"]},
+   {"code": "M54.14", "name": "Thoracic radiculopathy", "protocols": []},
+   {"code": "M54.16", "name": "Lumbar radiculopathy", "protocols": ["sciatica"]}]},
+  {"group": "Associated diagnoses", "note": "Not for use as the primary diagnosis.", "codes": [
+   {"code": "M62.830", "name": "Muscle spasm of the back", "protocols": ["lbp", "thoracic", "lfacet"]},
+   {"code": "M62.838", "name": "Muscle spasm, other regions", "protocols": ["neck", "wryneck"]},
+   {"code": "M62.81", "name": "Generalized muscle weakness", "protocols": []},
+   {"code": "M25.60", "name": "Generalized joint stiffness", "protocols": []}]}
+ ],
+ "cpt": [
+  {"code": "97110", "name": "Therapeutic exercise", "billable": false, "column": "97110"},
+  {"code": "97035", "name": "Ultrasound", "billable": false, "column": "US"},
+  {"code": "97124", "name": "Massage", "billable": false, "column": ""},
+  {"code": "97014", "name": "E-stim / interferential", "billable": false, "column": "E-Stim"},
+  {"code": "97024", "name": "Diathermy", "billable": false, "column": ""},
+  {"code": "97810", "name": "Acupuncture", "billable": false, "column": "Needling"},
+  {"code": "S9090", "name": "Decompression", "billable": true, "column": "Decompression"},
+  {"code": "CACAB", "name": "Cupping therapy", "billable": true, "column": ""},
+  {"code": "0101T", "name": "Shockwave therapy", "billable": true, "column": "Shockwave"},
+  {"code": "BAFAA", "name": "Vibratory massage", "billable": true, "column": "BAFAA"},
+  {"code": "S8948", "name": "Laser", "billable": true, "column": "Laser"}
+ ],
+ "expected": [
+  {"code": "97140", "name": "Manual therapy", "column": "97140", "note": "Listed as expected knowledge on the handout. Standard CPT code."},
+  {"code": "98940 to 98942", "name": "Chiropractic manipulative therapy (CMT): 98940 spinal 1 to 2 regions, 98941 spinal 3 to 4 regions, 98942 spinal 5 regions", "column": "9894_", "note": "Listed as expected knowledge on the handout. Standard CPT codes; confirm with your clinic."},
+  {"code": "M99.0_", "name": "Segmental dysfunction (M99.01 cervical, M99.02 thoracic, M99.03 lumbar, M99.04 sacral, M99.05 pelvic)", "column": "", "note": "Listed as expected knowledge on the handout. Standard ICD-10 codes; confirm with your clinic."}
+ ]
+}

@@ -1,0 +1,1546 @@
+{
+ "sources": {
+  "fap": "FAP all assessments (school functional assessment class)",
+  "pt2": "PT2 lab guide (school physiotherapy exercise class)"
+ },
+ "note": "Transcribed only from the two school PDFs in source-material/school. Nothing added. Fields left empty when the PDF does not say.",
+ "assessments": [
+  {
+   "id": "flexion",
+   "name": "Flexion assessment",
+   "region": "Low back",
+   "video": "https://www.youtube.com/watch?v=83YasmCIYz0",
+   "how": [
+    "Patient stands with shoes and socks off, feet together",
+    "Cue: stand with your feet together and touch your toes while keeping your knees straight",
+    "View from the side, then turn the patient 90 degrees (or stand behind) and repeat"
+   ],
+   "pass": [
+    "Touches the toes without flexing the knees",
+    "Posterior weight shift",
+    "Even distribution of movement throughout the spine",
+    "Does not shift weight side to side"
+   ],
+   "ifFail": "If the patient can't touch their toes it could be hamstring tightness: perform SLR active and passive (70 to 90 degrees is functionally normal).",
+   "exercises": [],
+   "lookFor": [
+    "View from the side first, then from the front or behind",
+    "Knees bending to reach the toes",
+    "Weight shifting back, not forward or to one side",
+    "Movement spread evenly through the spine"
+   ]
+  },
+  {
+   "id": "extension",
+   "name": "Extension assessment",
+   "region": "Low back",
+   "video": "https://www.youtube.com/watch?v=ZuiU_LEeYy4",
+   "how": [
+    "Patient stands feet together, shoes and socks off",
+    "Cue: arms overhead and reach back as far as you can",
+    "Repeat with at least 2 views"
+   ],
+   "pass": [
+    "Pelvis moves anteriorly (ASIS in front of toes)",
+    "Upper back shifts posteriorly (scapulae behind heels)",
+    "Even distribution of movement throughout the spine",
+    "Does not shift weight side to side"
+   ],
+   "ifFail": "",
+   "exercises": [],
+   "lookFor": [
+    "View from at least 2 angles: front and side",
+    "Pelvis moving forward (ASIS past the toes)",
+    "Upper back moving back (shoulder blades past the heels)",
+    "Weight shifting to one side"
+   ]
+  },
+  {
+   "id": "rotation",
+   "name": "Rotation assessment",
+   "region": "Low back",
+   "video": "https://www.youtube.com/watch?v=M-MR4W0mQtY",
+   "how": [
+    "May need to demonstrate",
+    "Feet together, arms at sides, palms forward",
+    "Cue: turn your whole body to look over your shoulder to the opposite side of the room",
+    "Watch from behind, both directions"
+   ],
+   "pass": [
+    "Shoulders rotate 90 degrees from start (see the opposite shoulder from behind)",
+    "Hips/pelvis contribute about 45 degrees",
+    "Even distribution of movement throughout the spine",
+    "Symmetrical side to side"
+   ],
+   "ifFail": "",
+   "exercises": [],
+   "lookFor": [
+    "View from behind: you should see the opposite shoulder",
+    "About 45 degrees of the turn comes from the shoulders and about 45 from the hips and pelvis",
+    "Movement spread evenly through the spine",
+    "Same amount each direction"
+   ]
+  },
+  {
+   "id": "ohs",
+   "name": "Overhead squat assessment",
+   "region": "Hip and thigh",
+   "video": "https://www.youtube.com/watch?v=teqAhIQQyM0",
+   "how": [
+    "Comfortable squat stance, shoes and socks off",
+    "Thumbs to shoulders, then arms overhead",
+    "Drop back and down like sitting into a chair, as deep as they can",
+    "Repeat from front and side"
+   ],
+   "pass": [
+    "Front: maintains sagittal position of knees and feet",
+    "Side: femurs reach parallel to the floor",
+    "Keeps heel contact",
+    "Neutral spine",
+    "Arms stay in line with the head",
+    "Appropriate weight shift"
+   ],
+   "ifFail": "",
+   "exercises": [
+    "rfess"
+   ],
+   "lookFor": [
+    "The key thing: femurs get to horizontal without the low back compensating",
+    "Front view: knees and feet stay in line",
+    "Side view: depth, heels down, neutral spine, arms in line with the head, weight shift"
+   ]
+  },
+  {
+   "id": "breathing",
+   "name": "Breathing assessment",
+   "region": "Low back",
+   "video": "https://www.youtube.com/watch?v=3bhOV5ZUT6A",
+   "how": [
+    "Position 1: supine, knees bent, feet flat; observe, then hands on chest and belly, then doctor's hands around the abdomen (360 degrees)",
+    "Position 2: tabletop (knees above hips), repeat the checkpoints",
+    "Position 3: tap one heel at a time bending at the hip, repeat the checkpoints"
+   ],
+   "pass": [
+    "Initiates breathing at the abdomen",
+    "Breathes mostly at the abdomen",
+    "No cephalad ribcage movement",
+    "Creates movement in all 360 degrees of the abdomen"
+   ],
+   "ifFail": "",
+   "exercises": [
+    "ribdepression"
+   ],
+   "lookFor": [
+    "Where breathing starts and where most of it happens: belly or chest",
+    "Ribcage moving up toward the head (it can move forward, not up)",
+    "Movement all the way around the abdomen: front, sides and back",
+    "Low back staying arched when lying down: cue it to neutral so the diaphragm and pelvic floor are parallel",
+    "Heel taps: bending at the knee instead of the hip brings in rectus femoris"
+   ]
+  },
+  {
+   "id": "sideplank",
+   "name": "Side plank endurance test",
+   "region": "Low back",
+   "video": "https://www.youtube.com/watch?v=gf7Ix9Zx0OQ",
+   "how": [
+    "On the side, elbow down, feet apart (top foot in front), hips behind the elbow-foot line",
+    "Drive up and out and hold",
+    "First hip dip: verbal cue. Second dip: test ends, record the time",
+    "Repeat the other side"
+   ],
+   "pass": [
+    "Holds each side at least 45 seconds",
+    "No asymmetry over 5% side to side",
+    "Maintains breathing pattern",
+    "No excessive compensation"
+   ],
+   "ifFail": "Lack of anti-lateral flexion stability.",
+   "exercises": [
+    "sidebridge"
+   ],
+   "lookFor": [
+    "Hip dipping: cue once, the second dip ends the test",
+    "Breathing held during the hold",
+    "Excessive compensation",
+    "Hold time each side, and whether the sides differ by more than 5%"
+   ]
+  },
+  {
+   "id": "shear",
+   "name": "Prone stability shear test",
+   "region": "Low back",
+   "video": "https://www.youtube.com/watch?v=jxW9lRF1euc",
+   "how": [
+    "ASIS at the table edge, prone, feet on the floor",
+    "Palpate each lumbar and sacral segment, ask about pain",
+    "Patient lifts the legs (braces the core); retest each segment"
+   ],
+   "pass": [
+    "No sensitivity to shear"
+   ],
+   "ifFail": "Lifting the legs reduces the sensitivity: isometric core exercises are indicated at the start of the plan (McGill curl-up). Lifting the legs does not change or worsens it: further investigation is warranted.",
+   "exercises": [
+    "mcgill"
+   ],
+   "lookFor": [
+    "Pain or tenderness at each segment, legs down and then legs lifted",
+    "Any compensation as they lift the legs",
+    "Whether lifting the legs makes it better, worse or the same"
+   ]
+  },
+  {
+   "id": "jandaabd",
+   "name": "Janda's hip abduction",
+   "region": "Hip and thigh",
+   "video": "https://www.youtube.com/watch?v=O2BhG6lbWuQ",
+   "how": [
+    "Side lying, head supported, top arm on the side, bottom leg bent, top leg straight",
+    "Patient lifts the top leg to the ceiling and back a few times; view from top, behind, foot",
+    "Strength: pelvis stacked, hip neutral, stabilize the pelvis, hand above the knee, push down and grade",
+    "Repeat the other side"
+   ],
+   "pass": [
+    "Abducts directly without compensation (no femur external rotation or hip flexion)",
+    "No external rotation of the hip or opening of the pelvis",
+    "Holds against resistance without compensation",
+    "Holds position on the table without support"
+   ],
+   "ifFail": "Weak hip abductors (glute med).",
+   "exercises": [
+    "sumo",
+    "monster",
+    "lowdiagfac"
+   ],
+   "lookFor": [
+    "View from the top, from behind and from the foot",
+    "Femur rolling out (external rotation) or drifting into hip flexion",
+    "Pelvis opening toward the ceiling",
+    "Whether they can hold the position without support",
+    "This shows how well the abductors work together; it does not isolate glute med"
+   ]
+  },
+  {
+   "id": "jandaext",
+   "name": "Janda's hip extension",
+   "region": "Hip and thigh",
+   "video": "",
+   "how": [
+    "Prone; patient lifts the leg about 10 inches",
+    "Watch where the movement starts: the first 10 degrees should be pure hip extension",
+    "Strength: long lever, grade force increased slowly"
+   ],
+   "pass": [
+    "Lifts the femur into 10 degrees or more of extension",
+    "Uses the glute first: first 10 degrees at the hip without lumbar extension",
+    "Leg stays straight",
+    "Torso stays without excessive compensation (all 4 corners on the table)",
+    "5/5 strength"
+   ],
+   "ifFail": "Lumbar spine extension first is dysfunctional. Weak glute max.",
+   "exercises": [
+    "kbsldl",
+    "cookhip",
+    "cablesldl"
+   ],
+   "lookFor": [
+    "Where the movement starts and what contributes most: hip or low back",
+    "The first 10 degrees should be pure hip extension; some low back after that is normal",
+    "The low back can tense first but should not move first",
+    "Leg staying straight, all 4 corners of the torso on the table",
+    "This tests a pattern, not one muscle"
+   ]
+  },
+  {
+   "id": "slb",
+   "name": "Single leg balance",
+   "region": "Lower leg, ankle and foot",
+   "video": "https://www.youtube.com/watch?v=s0sGwXH5vRA",
+   "how": [
+    "Barefoot; march in place to get comfortable",
+    "Stand on one leg, focus on a point on the wall, count the hold",
+    "Repeat with eyes closed; both sides (4 trials)",
+    "View from the front"
+   ],
+   "pass": [
+    "Eyes open: at least 10 seconds",
+    "Eyes closed: at least 5 seconds",
+    "No loss of pelvic leveling",
+    "No excessive compensation through the stance foot",
+    "Symmetrical"
+   ],
+   "ifFail": "",
+   "exercises": [
+    "latwall"
+   ],
+   "lookFor": [
+    "View from the front",
+    "Pelvis dropping on one side",
+    "Compensation through the stance foot",
+    "Hold time each side, eyes open and eyes closed"
+   ]
+  },
+  {
+   "id": "sls",
+   "name": "Single leg squat",
+   "region": "Knee",
+   "video": "https://www.youtube.com/watch?v=pLILsVpJVzs",
+   "how": [
+    "Step onto a box or riser to one side",
+    "Cue: bring your heel down to the ground and raise it back up",
+    "Repeat each side, front and side views"
+   ],
+   "pass": [
+    "Side: lowers and raises using a hip and knee hinge without excessive anterior shift",
+    "No excessive torso lean or spinal hinge",
+    "Front: pelvic leveling maintained",
+    "Sagittal knee position maintained",
+    "Whole-foot contact on the riser maintained"
+   ],
+   "ifFail": "",
+   "exercises": [
+    "rfess"
+   ],
+   "lookFor": [
+    "Side view: knee shifting too far forward, torso leaning or spine bending",
+    "Front view: pelvis level, knee staying in line, whole foot on the box",
+    "Let the arms do what they do and see what happens"
+   ]
+  },
+  {
+   "id": "jandalunge",
+   "name": "Janda's lunge",
+   "region": "Lower leg, ankle and foot",
+   "video": "https://www.youtube.com/watch?v=wlBn0Yeehsk",
+   "how": [
+    "Feet a comfortable distance apart, body straight",
+    "Lean forward until about to fall, step out to catch yourself",
+    "Don't come up off the back foot; repeat each side"
+   ],
+   "pass": [
+    "Initiates and mainly moves from the ankles",
+    "Transfers weight evenly to the front of the foot",
+    "Grips the floor without significant toe or foot dysfunction"
+   ],
+   "ifFail": "Lateral knee positioning and loss of 1st MTP contact are foot compensations.",
+   "exercises": [],
+   "lookFor": [
+    "Movement starting at the ankles",
+    "Weight moving evenly onto the front of the foot",
+    "Toe or foot gripping problems",
+    "Knee drifting out or the big toe joint losing contact: foot compensation"
+   ]
+  },
+  {
+   "id": "dorsiflexion",
+   "name": "Ankle dorsiflexion",
+   "region": "Lower leg, ankle and foot",
+   "video": "https://www.youtube.com/watch?v=5vFyLmxDhTU",
+   "how": [
+    "Feet in line heel to toe; testing the back ankle",
+    "Bend down as far as possible keeping both heels down",
+    "Compare where the back knee is to the front medial malleolus",
+    "Repeat both sides"
+   ],
+   "pass": [
+    "Back patella passes the front medial malleolus with both heels down",
+    "Symmetrical"
+   ],
+   "ifFail": "",
+   "exercises": [],
+   "lookFor": [
+    "Where the back knee ends up compared with the front leg's medial malleolus: in front, at or behind",
+    "Make sure your view lets you see the medial malleolus",
+    "Both heels staying down",
+    "Compare both sides"
+   ]
+  },
+  {
+   "id": "vele",
+   "name": "Vele's forward lean",
+   "region": "Lower leg, ankle and foot",
+   "video": "https://www.youtube.com/watch?v=N-Ym4JWYJg4",
+   "how": [
+    "Comfortable stance; lean forward as far as possible keeping the body straight and heels down",
+    "Side view: where movement starts. Front view: the toes"
+   ],
+   "pass": [
+    "Initiates and mainly moves from the ankles",
+    "Even weight transfer to the front of the foot",
+    "Grips the floor without significant foot or toe dysfunction",
+    "Blanching is normal; asymmetrical blanching is not"
+   ],
+   "ifFail": "Visible extensor activity (tendons, MTP extension) is worth investigating. Good test for tendinopathies.",
+   "exercises": [],
+   "lookFor": [
+    "Side view: where the movement starts",
+    "Front view: the toes, side to side",
+    "Flexors should do the work; visible extensor tendons or toe extension at the MTP are worth following up (could also just be low body fat)",
+    "Blanching and toe gripping are normal; uneven blanching is not",
+    "This reflects the mid-stance part of gait"
+   ]
+  },
+  {
+   "id": "jacks",
+   "name": "Jack's test",
+   "region": "Lower leg, ankle and foot",
+   "video": "https://www.youtube.com/watch?v=z-VEugDvOLA",
+   "how": [
+    "Seated, feet flat: stabilize at the 1st MTP and passively dorsiflex the great toe, both sides",
+    "Repeat standing (loaded)"
+   ],
+   "pass": [
+    "Seated: 70 degrees",
+    "Standing: 40 degrees",
+    "30 degrees or less change seated to standing",
+    "Symmetrical ROM and symmetrical change"
+   ],
+   "ifFail": "Failed non-weighted Jack's test.",
+   "exercises": [
+    "toesit"
+   ],
+   "lookFor": [
+    "Difference in great toe extension seated (unloaded) versus standing (loaded)",
+    "Contact on the first phalanx so you are moving the 1st MTP joint",
+    "Compare both sides"
+   ]
+  },
+  {
+   "id": "wallangle",
+   "name": "Wall angle",
+   "region": "Neck and upper back",
+   "video": "https://www.youtube.com/watch?v=kNP0kDd9KbI",
+   "how": [
+    "Feet close to (not against) the wall; sacrum, thoracic spine and skull touch the wall",
+    "Arms in field-goal position, all 10 fingers to the wall",
+    "Hand behind the lower ribs: flatten the lower ribs to the wall"
+   ],
+   "pass": [
+    "Sacrum, thoracic spine and skull contact the wall",
+    "All 10 fingers touch",
+    "Wrists about 1 cm from the wall",
+    "Can bring the lower ribcage to the wall without losing the setup"
+   ],
+   "ifFail": "Fingers not touching or wrists more than 1 cm off: lack of thoracic extension. Head losing contact: check shoulder ER and chin poke.",
+   "exercises": [
+    "catcamel",
+    "jerzy",
+    "foamroller"
+   ],
+   "lookFor": [
+    "Wrist distance from the wall shows shoulder external rotation",
+    "Ribcage to the wall: segmental extension through the thoracic spine",
+    "Can they drop the ribs on their own, or do they draw the navel in, tuck the pelvis, or not move at all",
+    "Did moving the ribs break the setup: fingers, shoulders, skull, thoracic spine or sacrum losing contact"
+   ]
+  },
+  {
+   "id": "dnf",
+   "name": "Deep neck flexor endurance",
+   "region": "Neck and upper back",
+   "video": "https://www.youtube.com/watch?v=qBjdRpVR4T4",
+   "how": [
+    "Patient packs the chin",
+    "Lifts the head 1 to 2 inches off the table",
+    "Time how long they hold without losing position"
+   ],
+   "pass": [
+    "Gets to the start position without significant compensation",
+    "No strain or shaking",
+    "Holds about 30 seconds"
+   ],
+   "ifFail": "Weak deep neck flexors.",
+   "exercises": [
+    "cxretraction"
+   ],
+   "lookFor": [
+    "Getting into position without significant compensation",
+    "Straining or shaking",
+    "How long they hold before losing position"
+   ]
+  },
+  {
+   "id": "cxrot",
+   "name": "Cervical flexion and rotation",
+   "region": "Neck and upper back",
+   "video": "https://www.youtube.com/watch?v=z0mag_fSAww",
+   "how": [
+    "Baseline active and passive rotation and flexion",
+    "Lower cervical spine: passively flex the head, patient actively rotates",
+    "Upper cervical spine: rotate the head, patient flexes chin to clavicle"
+   ],
+   "pass": [],
+   "ifFail": "",
+   "exercises": [],
+   "lookFor": [
+    "Flex first, then rotate: isolates the lower cervical spine",
+    "Rotate first, then flex chin to clavicle: isolates the upper cervical spine",
+    "Compare active and passive range"
+   ]
+  },
+  {
+   "id": "apley",
+   "name": "Apley's scratch (pattern)",
+   "region": "Shoulder",
+   "video": "https://www.youtube.com/watch?v=Ow9QKdV8oX0",
+   "how": [
+    "Standing, viewed from behind",
+    "Part 1: reach up and over to the opposite shoulder blade, several times each side",
+    "Part 2: reach under and back to the shoulder blade"
+   ],
+   "pass": [],
+   "ifFail": "Common compensations: cervical flexion and shrugging (part 1), TL junction extension and radial deviation (part 2).",
+   "exercises": [
+    "serratus",
+    "sabor",
+    "hkohp",
+    "landmine"
+   ],
+   "lookFor": [
+    "View from behind and compare sides",
+    "Part 1: neck bending forward (most common) or shoulder shrugging",
+    "Part 2: extension at the thoracolumbar junction, or radial deviation at the wrist to cheat",
+    "0 to 60 degrees: prime movers. 60 to 120: rotator cuff. 120 to 180: thoracic spine and scapula"
+   ]
+  },
+  {
+   "id": "tsrot",
+   "name": "Active vs passive thoracic rotation",
+   "region": "Neck and upper back",
+   "video": "https://www.youtube.com/watch?v=pSasXGzybto",
+   "how": [
+    "Quadruped, sit back on heels (lumbar lock), elbows together near the knees",
+    "Doctor on the opposite side; testing arm behind the back",
+    "Active: shoulder to the ceiling. Passive: stabilize hip to hip and the down shoulder, take them as far as they go; don't let them lean"
+   ],
+   "pass": [
+    "About 50 degrees of rotation, active and passive",
+    "Symmetrical",
+    "Moves through the thoracic spine, not the shoulder"
+   ],
+   "ifFail": "Stability or motor control issue.",
+   "exercises": [
+    "lktsrot",
+    "hktsrot"
+   ],
+   "lookFor": [
+    "Movement coming from the thoracic spine, not the shoulder",
+    "Patient leaning (don't let them)",
+    "Reaching 50 degrees but still feeling blocky: probably still restricted",
+    "Difference side to side"
+   ]
+  },
+  {
+   "id": "armlift",
+   "name": "Arm lifting test",
+   "region": "Shoulder",
+   "video": "https://www.youtube.com/watch?v=PumbQj3SmTI",
+   "how": [
+    "Part 1: supine, arms lift all the way overhead; watch when the ribcage starts to move",
+    "Part 2: arms mid-range, doctor presses down on the lower ribcage, check if full ROM remains"
+   ],
+   "pass": [
+    "Ribcage starts moving at 120 degrees of flexion or more"
+   ],
+   "ifFail": "Early ribcage inclusion. Possible causes: decreased T-spine extension (adjust, pattern, load), overactive TL erectors (IASTM, soft tissue), decreased core integrity (front plank).",
+   "exercises": [
+    "frontplank"
+   ],
+   "lookFor": [
+    "Shoulder range of motion, side to side",
+    "When the ribcage starts moving: should be 120 degrees or later",
+    "Part 2: if they keep full range with the ribs held down, the ribcage is coming along from patterning"
+   ]
+  },
+  {
+   "id": "lowbear",
+   "name": "Low bear / high bear rotation stability",
+   "region": "Low back",
+   "video": "",
+   "how": [
+    "Hands and knees, knees 2 mm off the ground (low bear), or knees higher (high bear)",
+    "Lift one limb at a time, 5 count hold each",
+    "Look from multiple views"
+   ],
+   "pass": [
+    "Creates torso stiffness when a base of support is removed",
+    "No separation of ribcage and pelvis"
+   ],
+   "ifFail": "Lack of rotational stability.",
+   "exercises": [
+    "wallbug",
+    "torsional",
+    "pallof"
+   ],
+   "lookFor": [
+    "Look from multiple views",
+    "Do they shift when a support is lifted",
+    "Separation of the ribcage and pelvis, in the frontal or transverse plane",
+    "Moving side to side in a stacked position may be a pure strength issue rather than rotational stability"
+   ]
+  },
+  {
+   "id": "compression",
+   "name": "Compression and lateral shear sensitivity",
+   "region": "Low back",
+   "video": "",
+   "how": [
+    "Test without a brace, then with a brace",
+    "Compression: does it recreate pain? Does bracing improve it?",
+    "Lateral shear: traditional, flexed (forward = lower lumbar, stacked = upper lumbar) and extended"
+   ],
+   "pass": [],
+   "ifFail": "If bracing doesn't improve it, strengthening the abdominals might not be beneficial. With compression sensitivity, front plank should not be used.",
+   "exercises": [],
+   "lookFor": [
+    "Does it recreate pain without a brace",
+    "Does bracing improve it",
+    "If pain gets worse, wait to see if it calms down; suspect endplate fracture, disc or bone",
+    "Lateral shear: flexed and leaned forward targets the lower lumbar spine, flexed and stacked the upper lumbar spine"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "rkbdl",
+   "name": "Raised kettlebell deadlift",
+   "week": "Deadlift",
+   "goal": "",
+   "tissue": "",
+   "indication": "Good option if the patient has PA shear sensitivity",
+   "dose": "15 to 25 total reps",
+   "cues": [],
+   "faults": []
+  },
+  {
+   "id": "goblet",
+   "name": "Goblet squat",
+   "week": "Deadlift",
+   "goal": "Lower extremity strength (quad dominant, sagittal plane)",
+   "tissue": "Quadriceps",
+   "indication": "Progression to other squat patterns",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Grab the bell by the horns, bring it to the chest and squat",
+    "Femur tracks in line with the 2nd and 3rd toes"
+   ],
+   "faults": [
+    "Painful lumbar flexion (butt wink)",
+    "Extreme knee valgus or varus (losing 1st MTP)",
+    "Heel contact lost",
+    "Lumbar hyperextension, cervical protraction"
+   ]
+  },
+  {
+   "id": "wedge",
+   "name": "Isometric lifter's wedge",
+   "week": "Deadlift",
+   "goal": "Full body tension to progress into a barbell deadlift",
+   "tissue": "Quads, glutes, back (full body)",
+   "indication": "Patient not creating a good lifter's wedge in the deadlift",
+   "dose": "Hold 2 to 3 seconds max, 3 to 5 reps",
+   "cues": [
+    "Stand on either side of the strap near the ball of the feet, pull to create tension and try to stand up"
+   ],
+   "faults": [
+    "Starting too early (lumbar flexion)",
+    "Not breaking the bar (shoulder external rotation)",
+    "Strap not at the ball of the foot"
+   ]
+  },
+  {
+   "id": "bbdl",
+   "name": "Barbell deadlift",
+   "week": "Deadlift",
+   "goal": "Bilateral lower extremity strength, sagittal plane",
+   "tissue": "Glute max or quads (depends on stance)",
+   "indication": "",
+   "dose": "10 total reps",
+   "cues": [
+    "Back pockets to back wall",
+    "Break the bar",
+    "Push the floor away as you come up",
+    "Double overhand grip to teach lat tension"
+   ],
+   "faults": [
+    "Lumbar flexion (especially if painful)",
+    "Lumbar hyperextension",
+    "Cervical protraction",
+    "Loss of lat tension",
+    "Bar drifting away"
+   ]
+  },
+  {
+   "id": "mcgill",
+   "name": "McGill curl-up",
+   "week": "Lumbar",
+   "goal": "Anti-extension stability",
+   "tissue": "Rectus abdominis",
+   "indication": "Assessment shows the patient lacks extension stability (cannot control extension); sensitivity reduced by bracing in the prone shear test",
+   "dose": "Hold 10 s, 2 s off, until 80% RPE",
+   "cues": [
+    "Supine, hands under the low back, one knee bent; do not flatten the lumbar spine",
+    "Imagine a rod through the head; small lift of the head and shoulder blades",
+    "Anterior neck tension: press the tongue to the roof of the mouth"
+   ],
+   "faults": [
+    "Lumbar flexion (flattening the curve)",
+    "Turning it into a crunch",
+    "Cervical protraction, extension or chin to chest"
+   ]
+  },
+  {
+   "id": "sidebridge",
+   "name": "Side bridge",
+   "week": "Lumbar",
+   "goal": "Anti-lateral flexion stability",
+   "tissue": "Quadratus lumborum, internal/external oblique",
+   "indication": "Lack of anti-lateral flexion stability in the side plank endurance test",
+   "dose": "Hold 10 s, 2 s off, until 80% RPE",
+   "cues": [
+    "Side lying, ribcage stacked with the pelvis",
+    "Belt buckle up and out toward a target",
+    "$100 bill under the knee, don't let me pull it"
+   ],
+   "faults": [
+    "Lumbar or TL hyperextension",
+    "Losing ribcage and pelvis stacking",
+    "Dumping on the way down"
+   ]
+  },
+  {
+   "id": "birddog",
+   "name": "Bird dog",
+   "week": "Lumbar",
+   "goal": "Anti-flexion stability",
+   "tissue": "Lumbar erector spinae",
+   "indication": "Lack of anti-flexion stability; may benefit from posterior chain tension",
+   "dose": "Hold 10 s, 2 s off, until 80% RPE",
+   "cues": [
+    "Hands under shoulders, knees under hips; rock solid pillar",
+    "Punch the front wall, kick the back wall with a dorsiflexed foot",
+    "Sweep the floor on return"
+   ],
+   "faults": [
+    "Lumbar extension with hip extension",
+    "Pelvis dropping (frontal or transverse plane)"
+   ]
+  },
+  {
+   "id": "frontplank",
+   "name": "Front plank",
+   "week": "Lumbar",
+   "goal": "Anti-extension stability",
+   "tissue": "Rectus abdominis",
+   "indication": "Patient needs anti-extension stability. Not if compression sensitive; use McGill curl-up instead for extension directional preference",
+   "dose": "Hold 10 s, 2 s off, until 80% RPE",
+   "cues": [
+    "Elbows under shoulders, palms down, toes tucked",
+    "Crush the grape: press through the thenar and hypothenar"
+   ],
+   "faults": [
+    "Hips piking",
+    "Lumbar hyperextension or flexion"
+   ]
+  },
+  {
+   "id": "wallbug",
+   "name": "Wall bug",
+   "week": "Lumbar",
+   "goal": "Anti-rotation stability (anterior oblique sling)",
+   "tissue": "Internal/external oblique, rectus abdominis",
+   "indication": "Lack of rotational stability on low bear / high bear",
+   "dose": "Hold 10 s, 2 s off, until 80% RPE",
+   "cues": [
+    "Fist length from the wall, hands on the wall, hips knees ankles at 90",
+    "Tap one heel at a time, push the wall away",
+    "Rib flare: blow a hole through the wall"
+   ],
+   "faults": [
+    "Knees extending (losing hip flexion)",
+    "Losing tension against the wall",
+    "Rib flare",
+    "Tempo too fast"
+   ]
+  },
+  {
+   "id": "torsional",
+   "name": "Torsional buttress",
+   "week": "Lumbar",
+   "goal": "Anti-rotation stability",
+   "tissue": "Internal/external oblique, rectus abdominis",
+   "indication": "Lack of rotational stability on low bear / high bear",
+   "dose": "5 s hold at each shoulder tap, until 80% RPE",
+   "cues": [
+    "Knee push-up position, wide knee base",
+    "One hand to the opposite shoulder",
+    "Ice-cold drink on your back, don't spill it"
+   ],
+   "faults": [
+    "Hip flexion",
+    "Ribcage and pelvis separation",
+    "Too much weight shift"
+   ]
+  },
+  {
+   "id": "deadbug",
+   "name": "Dead bug",
+   "week": "Lumbar",
+   "goal": "Anti-rotation stability",
+   "tissue": "Internal/external oblique, rectus abdominis",
+   "indication": "",
+   "dose": "10 s reps until 80% RPE",
+   "cues": [
+    "Depress the ribs and keep them down during opposite arm and leg"
+   ],
+   "faults": [
+    "Extension at the TL junction"
+   ]
+  },
+  {
+   "id": "ribdepression",
+   "name": "Supine 90/90 active rib depression",
+   "week": "Lumbar",
+   "goal": "",
+   "tissue": "Diaphragm, rectus abdominis",
+   "indication": "",
+   "dose": "Work up to 10 reps over a few weeks",
+   "cues": [
+    "Feet elevated (tabletop), hands on chest and stomach",
+    "In through the nose, blow out through pursed lips"
+   ],
+   "faults": [
+    "Cervical movement on exhale",
+    "Hamstring contraction (posterior pelvic tilt)"
+   ]
+  },
+  {
+   "id": "mckenzie",
+   "name": "McKenzie press-up (extension bias)",
+   "week": "Lumbar",
+   "goal": "Centralize radicular symptoms",
+   "tissue": "Lumbar disc",
+   "indication": "Extension directional preference",
+   "dose": "Acute with 0/10 pain during: 30 reps every waking hour (depends on patient)",
+   "cues": [
+    "Prone, progress gradually: fists, elbows, then press up",
+    "Keep the belt buckle on the ground"
+   ],
+   "faults": [
+    "Squeezing the glutes",
+    "Chin out at the top"
+   ]
+  },
+  {
+   "id": "pallof",
+   "name": "Pallof press",
+   "week": "Lagniappe",
+   "goal": "Anti-rotation stability",
+   "tissue": "Internal/external obliques, rectus abdominis",
+   "indication": "Low bear / high bear lack of rotary stability with a negative lateral shear sensitivity test",
+   "dose": "10 s on, 2 s off, until 80% RPE",
+   "cues": [
+    "Pull the handle to the chest, step away, press out in an athletic stance"
+   ],
+   "faults": [
+    "Handle drifting off the midline",
+    "Ribcage and pelvis instability"
+   ]
+  },
+  {
+   "id": "lowdiagmob",
+   "name": "Low diagonal sit with glute raise (mobility)",
+   "week": "Hip",
+   "goal": "Increase hip internal rotation",
+   "tissue": "Posterior capsule",
+   "indication": "Limited hip internal rotation in the hip assessment",
+   "dose": "Minimal effective dose",
+   "cues": [],
+   "faults": [
+    "Ribs and pelvis not stacked",
+    "Rib flare",
+    "Back knee lifting off the table"
+   ]
+  },
+  {
+   "id": "lowdiagfac",
+   "name": "Low diagonal sit with glute raise (facilitation)",
+   "week": "Hip",
+   "goal": "Facilitate glute max",
+   "tissue": "Glute max and glute medius",
+   "indication": "Weak hip abductors on Janda's hip abduction",
+   "dose": "30 s under tension, rest, repeat for 3 rounds",
+   "cues": [
+    "Roll your pocket down to your shoe",
+    "$100 bill under the bottom knee"
+   ],
+   "faults": [
+    "Back knee lifting",
+    "Rotation driven by the chest"
+   ]
+  },
+  {
+   "id": "sumo",
+   "name": "Sumo walk",
+   "week": "Hip",
+   "goal": "Facilitate glute max",
+   "tissue": "Glute max",
+   "indication": "Glute max weakness or lack of facilitation (Janda's hip abduction)",
+   "dose": "Back and forth until 100% RPE, short break, repeat",
+   "cues": [
+    "Band around the ball of the feet",
+    "Hinge at the hips, back pockets back",
+    "1 inch steps"
+   ],
+   "faults": [
+    "Squat or knee dominant pattern",
+    "Side to side translation",
+    "Steps too big",
+    "Losing band tension"
+   ]
+  },
+  {
+   "id": "monster",
+   "name": "Monster walk",
+   "week": "Hip",
+   "goal": "Facilitate glute max",
+   "tissue": "Glute max",
+   "indication": "Same as sumo walk",
+   "dose": "Back and forth until 100% RPE, short break, repeat",
+   "cues": [
+    "Same setup as sumo walk, forward and back"
+   ],
+   "faults": [
+    "Cross-crawl",
+    "Feet turning out"
+   ]
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen adductor",
+   "week": "Hip",
+   "goal": "Eccentric capacity of the adductors",
+   "tissue": "Adductors",
+   "indication": "Adductor or groin strain rehab",
+   "dose": "Isometric 10 to 30 s holds, rest 20 s; then eccentric loading",
+   "cues": [
+    "0 degrees of top hip flexion",
+    "Unweight the bottom leg and hold"
+   ],
+   "faults": [
+    "Top hip flexed",
+    "Lateral flexion of the torso"
+   ]
+  },
+  {
+   "id": "rfess",
+   "name": "Rear-foot elevated split squat",
+   "week": "Hip / Knee",
+   "goal": "Unilateral lower extremity strength, sagittal plane",
+   "tissue": "Quadriceps",
+   "indication": "Single leg strength for knee or hip; hip impingement; quad weakness on the overhead squat or single leg squat",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Back toes down; 95% of weight on the front leg",
+    "Hip, knee and ankle stacked",
+    "The bench is thin ice, don't break it"
+   ],
+   "faults": [
+    "Gross knee valgus",
+    "Split too big",
+    "Torso flexion or extension"
+   ]
+  },
+  {
+   "id": "cablesldl",
+   "name": "Cable single leg deadlift",
+   "week": "Hip",
+   "goal": "Unilateral hip dominant strength",
+   "tissue": "Glute max",
+   "indication": "Weak hip extensors on Janda's hip extension",
+   "dose": "15 to 25 total reps per limb",
+   "cues": [
+    "Keep tension on the cable and the opposite hand",
+    "Hinge back with a vertical tibia"
+   ],
+   "faults": [
+    "Losing cable tension",
+    "Pelvis opening",
+    "Back leg bending"
+   ]
+  },
+  {
+   "id": "landminesldl",
+   "name": "Landmine single leg deadlift",
+   "week": "Hip",
+   "goal": "Unilateral hip dominant strength",
+   "tissue": "Glute max",
+   "indication": "Weak hip extensors",
+   "dose": "15 to 25 total reps per limb",
+   "cues": [
+    "Pull the barbell toward the edge of your shoe",
+    "Tibia vertical: hip dominant"
+   ],
+   "faults": [
+    "Bar moving forward",
+    "Squatting instead of hinging",
+    "Lumbar flexion"
+   ]
+  },
+  {
+   "id": "kbsldl",
+   "name": "Raised kettlebell single leg deadlift",
+   "week": "Hip",
+   "goal": "Unilateral hip dominant strength",
+   "tissue": "Glute max",
+   "indication": "Weak glute max on Janda's hip extension",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Stand directly over the kettlebell",
+    "Dorsiflexed foot and fist for tension, back leg straight"
+   ],
+   "faults": [
+    "Lumbar flexion",
+    "Kettlebell too far from center of mass",
+    "Back leg bent",
+    "Tibia not vertical"
+   ]
+  },
+  {
+   "id": "nordic",
+   "name": "Nordic hamstring",
+   "week": "Hip",
+   "goal": "Rehab or facilitation of hamstring weakness",
+   "tissue": "Hamstring",
+   "indication": "Post hamstring injury; weak or inhibited hamstrings",
+   "dose": "Same as Copenhagen",
+   "cues": [
+    "Rod from head to pubic bone, paint the ceiling as you fall"
+   ],
+   "faults": [
+    "Hip flexion",
+    "Thoracolumbar extension"
+   ]
+  },
+  {
+   "id": "toesit",
+   "name": "Toe sit progressions (toe, flat foot, cowboy)",
+   "week": "Knee, ankle, foot",
+   "goal": "Increase 1st MTP extension",
+   "tissue": "1st MTP",
+   "indication": "Failed non-weighted Jack's test",
+   "dose": "Cycle between positions for 1 to 2 minutes",
+   "cues": [
+    "Discomfort is okay, pain is not"
+   ],
+   "faults": [
+    "Not loading through the 1st MTP",
+    "Ankle inverting or everting when sitting back"
+   ]
+  },
+  {
+   "id": "toethread",
+   "name": "Toe threading (accordion, twist, wave)",
+   "week": "Knee, ankle, foot",
+   "goal": "Increase intrinsic foot muscle activity",
+   "tissue": "Distal transverse metatarsal ligament",
+   "indication": "Inactive intrinsic foot muscles",
+   "dose": "A couple of reps of each motion, about once a day",
+   "cues": [
+    "Interlace fingers with toes, stabilize the calcaneus"
+   ],
+   "faults": [
+    "Excessive plantar flexion"
+   ]
+  },
+  {
+   "id": "pronekne",
+   "name": "Prone resisted knee extension and flexion",
+   "week": "Knee, ankle, foot",
+   "goal": "Perceived knee stiffness",
+   "tissue": "Rectus femoris, hamstrings",
+   "indication": "Perceived stiffness with full ROM; painless stiffness; osteoarthritis",
+   "dose": "Each knee angle: hold 10 s, release, 2 to 3 times",
+   "cues": [
+    "Push me away / pull me toward you, then ramp down slowly"
+   ],
+   "faults": [
+    "Hip flexion during load",
+    "Ramping up too fast"
+   ]
+  },
+  {
+   "id": "hkknee",
+   "name": "Half kneeling active assisted knee flexion",
+   "week": "Knee, ankle, foot",
+   "goal": "Increase knee flexion ROM",
+   "tissue": "Hamstrings",
+   "indication": "Follow-up after prone knee flexion/extension",
+   "dose": "Each angle: hold 10 s, 2 to 3 times",
+   "cues": [
+    "Warn the patient they may cramp"
+   ],
+   "faults": [
+    "Hip flexion as the knee flexes",
+    "Losing tension into the table",
+    "TL hyperextension",
+    "Arms locked out"
+   ]
+  },
+  {
+   "id": "revnordic",
+   "name": "Reverse Nordic",
+   "week": "Knee, ankle, foot",
+   "goal": "Load the rectus femoris dynamically",
+   "tissue": "Rectus femoris",
+   "indication": "Hip flexor (rectus femoris) strain or to control knee flexion",
+   "dose": "2 to 3 sets at 50% RPE, rest 2 to 3 minutes",
+   "cues": [
+    "Rod from knees to head, lean back, hold, come up"
+   ],
+   "faults": [
+    "TL extension",
+    "Falling into hip flexion"
+   ]
+  },
+  {
+   "id": "latwall",
+   "name": "Lateral wall drill",
+   "week": "Knee, ankle, foot",
+   "goal": "Frontal plane stiffness through the lateral chain",
+   "tissue": "Glute medius and maximus",
+   "indication": "Balance issues (failed single leg balance); loading an athlete in the frontal plane",
+   "dose": "10 s hold, 30 s rest, to 50% RPE, 1 to 3 sets",
+   "cues": [
+    "Lead foot against the wall, wide stance, elbow to the wall in line with the shoulder",
+    "Raise the lead leg and hold: think about the wall falling on you"
+   ],
+   "faults": [
+    "Lead foot away from the wall",
+    "Stance too narrow",
+    "Shifting the hips away when lifting"
+   ]
+  },
+  {
+   "id": "crosswall",
+   "name": "Crossover wall drill",
+   "week": "Knee, ankle, foot",
+   "goal": "Frontal plane stiffness through the medial chain",
+   "tissue": "Adductor group",
+   "indication": "Lack of frontal plane stability; after Copenhagen adductor",
+   "dose": "10 s hold, 30 s rest, to 50% RPE, 1 to 3 sets",
+   "cues": [
+    "Wider stance, lead leg to the outside and bent, raise and hold 10 s"
+   ],
+   "faults": [
+    "Hips shift away from the wall",
+    "Lead leg straightens"
+   ]
+  },
+  {
+   "id": "latsquat",
+   "name": "Lateral squat",
+   "week": "Knee, ankle, foot",
+   "goal": "Single leg frontal plane strength",
+   "tissue": "Glute max and quadriceps",
+   "indication": "Single leg frontal plane strength; after lateral wall drill",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Cable behind you, wide stance, toes straight",
+    "Sit on a stool behind you keeping shin angle and 1st MTP contact"
+   ],
+   "faults": [
+    "Foot turned out",
+    "Tibia vertical",
+    "Losing 1st MTP contact"
+   ]
+  },
+  {
+   "id": "spanish",
+   "name": "Spanish squat",
+   "week": "Knee, ankle, foot",
+   "goal": "Patellar tendinopathy",
+   "tissue": "Patellar tendon via quadriceps",
+   "indication": "Mid-range isometric holds for the patellar tendon; if unable, consider wall sits",
+   "dose": "5 sets of 45 s holds, rest 2 minutes",
+   "cues": [
+    "Straps behind the knees, slightly narrow stance, sit back and hold"
+   ],
+   "faults": [
+    "Torso staying forward",
+    "Tibia losing its near-vertical position",
+    "Stance too wide"
+   ]
+  },
+  {
+   "id": "catcamel",
+   "name": "Cat-camel",
+   "week": "Thoracic",
+   "goal": "Thoracic mobility",
+   "tissue": "Thoracic extensors",
+   "indication": "Lack of general T-spine mobility (wall angle) or warm-up",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Hands under shoulders, knees under hips; find end range and relax, smoothly"
+   ],
+   "faults": [
+    "Hinging at the TL junction",
+    "Movement dominated by the neck"
+   ]
+  },
+  {
+   "id": "jerzy",
+   "name": "Jerzy T4 prone extension mobe",
+   "week": "Thoracic",
+   "goal": "Upper thoracic extension",
+   "tissue": "Cervical and thoracic erectors",
+   "indication": "Lack of general T-spine mobility",
+   "dose": "Minimal effective dose, 3 to 4 count holds",
+   "cues": [
+    "Arms at 90, retract the neck, lift one piano key at a time"
+   ],
+   "faults": [
+    "Cervical extension instead of retraction",
+    "Feet lifting",
+    "Elbows too low"
+   ]
+  },
+  {
+   "id": "foamroller",
+   "name": "Supine thoracic extension on foam roller",
+   "week": "Thoracic",
+   "goal": "Upper thoracic extension",
+   "tissue": "Thoracic facet joints",
+   "indication": "Lack of general T-spine mobility",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Hands cup the head, hard exhale, then paint the ceiling with the elbows",
+    "Move the roller to mid back and repeat"
+   ],
+   "faults": [
+    "Rib flare / TL extension",
+    "Bottom coming off the ground"
+   ]
+  },
+  {
+   "id": "kneelt4",
+   "name": "Kneeling T4 extension mobe with foam roller",
+   "week": "Thoracic",
+   "goal": "Upper thoracic extension",
+   "tissue": "Thoracic extensors",
+   "indication": "Lack of general T-spine mobility",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Hips behind the knees, weight on the knees"
+   ],
+   "faults": [
+    "Shrugging",
+    "Weight shifting onto the arms",
+    "TL extension"
+   ]
+  },
+  {
+   "id": "latmobe",
+   "name": "Kneeling thoracic extension with lat mobe",
+   "week": "Thoracic",
+   "goal": "Thoracic extension and lat length",
+   "tissue": "Thoracic facets, latissimus dorsi",
+   "indication": "Decreased thoracic extension or shoulder ROM from the lat",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Back pockets straight back to the wall"
+   ],
+   "faults": [
+    "Sitting down instead of extending",
+    "Forcing the head through the arms"
+   ]
+  },
+  {
+   "id": "lktsrot",
+   "name": "Low kneeling thoracic rotation",
+   "week": "Thoracic",
+   "goal": "Increase thoracic rotation",
+   "tissue": "Thoracic rotators",
+   "indication": "Failed active and passive thoracic rotation assessment",
+   "dose": "Minimal effective dose, 4 count holds",
+   "cues": [
+    "Hand behind the neck, paint the wall up to the ceiling"
+   ],
+   "faults": [
+    "Losing tension in the down arm",
+    "Repping it out without a pause"
+   ]
+  },
+  {
+   "id": "halo",
+   "name": "Half kneeling kettlebell halo",
+   "week": "Thoracic",
+   "goal": "Thoracic extension with slight rotation",
+   "tissue": "Thoracic rotators and facets",
+   "indication": "Need for thoracic extension and rotation strength",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "95% of weight on the back knee, bottom-up kettlebell by the horns, circle the head"
+   ],
+   "faults": [
+    "Cervical protraction",
+    "Extension from the TL junction",
+    "Elbows flaring"
+   ]
+  },
+  {
+   "id": "hktsrot",
+   "name": "Half kneeling thoracic rotation with RNT",
+   "week": "Thoracic",
+   "goal": "Thoracic rotation",
+   "tissue": "Thoracic rotators",
+   "indication": "Assessment indicated the patient needs more thoracic rotation",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Cable under the armpit; peel open, breathe at end range"
+   ],
+   "faults": [
+    "Freezing the scapula while the humerus keeps going",
+    "Rotating through the lumbar spine"
+   ]
+  },
+  {
+   "id": "cxretraction",
+   "name": "Cervical retraction (active)",
+   "week": "Cervical",
+   "goal": "Deep neck flexor endurance",
+   "tissue": "Longus colli, longus capitis",
+   "indication": "Failed deep neck flexor endurance test",
+   "dose": "10 s on, 2 s off, to 80% RPE",
+   "cues": [
+    "Seated with hips stacked"
+   ],
+   "faults": [
+    "Too much cervical flexion or extension",
+    "Protraction after retraction"
+   ]
+  },
+  {
+   "id": "cxretrpassive",
+   "name": "Cervical retraction (passive)",
+   "week": "Cervical",
+   "goal": "Reduce radicular or discogenic symptoms",
+   "tissue": "Posterior cervical soft tissue",
+   "indication": "Radiculopathy or discogenic symptoms (Spurling's, max compression)",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Scoop a spike on the back of the head toward the ceiling"
+   ],
+   "faults": []
+  },
+  {
+   "id": "uefloss",
+   "name": "Upper extremity nerve flossing progressions",
+   "week": "Cervical",
+   "goal": "Relieve tension at the nerve interface",
+   "tissue": "Nerve root or peripheral nerve",
+   "indication": "Positive upper limb neurodynamic test with limited symptoms; peripheral nerve entrapment",
+   "dose": "Hold 30 to 60 s, rest, 5 to 6 rounds, retest",
+   "cues": [
+    "5 progressions from ipsilateral less to contralateral more"
+   ],
+   "faults": [
+    "Progressing too quickly",
+    "Moving the wrong limb"
+   ]
+  },
+  {
+   "id": "cxcars",
+   "name": "Cervical CARs",
+   "week": "Cervical",
+   "goal": "General cervical mobility or graded exposure",
+   "tissue": "Cervical musculature",
+   "indication": "General neck stiffness or painful ROM",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Retract, peel down into flexion, sweep the chin along the clavicle, peel up and look behind"
+   ],
+   "faults": [
+    "Starting with too much extension",
+    "Moving into pain too quickly"
+   ]
+  },
+  {
+   "id": "baseball",
+   "name": "Baseball grip rows",
+   "week": "Cervical",
+   "goal": "Facilitate grip (4th and 5th digits)",
+   "tissue": "Forearm and wrist flexors",
+   "indication": "Depends (e.g. cervical radiculopathy)",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Thumb down first, then pinky, ring, middle, index"
+   ],
+   "faults": [
+    "Ball held too deep in the hand"
+   ]
+  },
+  {
+   "id": "wristcent",
+   "name": "Quadruped wrist centration",
+   "week": "Elbow, wrist, hand",
+   "goal": "Line up shoulder, elbow and wrist in quadruped",
+   "tissue": "Carpals",
+   "indication": "Wrist or shoulder pain in loaded extension; unable to load the 2nd MCP",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Band under the 2nd MCP with a kettlebell on top"
+   ],
+   "faults": [
+    "Losing the 2nd MCP",
+    "Elbow hyperextension"
+   ]
+  },
+  {
+   "id": "wristgraded",
+   "name": "Graded exposure to wrist extension with compression",
+   "week": "Elbow, wrist, hand",
+   "goal": "Graded exposure of the carpals",
+   "tissue": "Carpals",
+   "indication": "Sensitivity to wrist extension or compression",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Compress, then small teacup circles; add extension later"
+   ],
+   "faults": [
+    "Progressing too early",
+    "Rotation from the elbow or shoulder"
+   ]
+  },
+  {
+   "id": "pistolgrip",
+   "name": "Kettlebell pistol grip compression",
+   "week": "Elbow, wrist, hand",
+   "goal": "Carpal exposure to compression",
+   "tissue": "Carpals",
+   "indication": "Wrist sensitivity to extension or compression",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Lobster claw grip, kettlebell under the shoulder, compress into the floor"
+   ],
+   "faults": [
+    "Wrist extending",
+    "Kettlebell not under the shoulder"
+   ]
+  },
+  {
+   "id": "bottomsup",
+   "name": "Bottoms-up kettlebell rack hold / carry",
+   "week": "Elbow, wrist, hand",
+   "goal": "Progression of pistol grip compression",
+   "tissue": "Carpals, wrist flexors and extensors",
+   "indication": "Sensitivity to extension compression or carpal instability (e.g. scapholunate)",
+   "dose": "Minimal effective dose",
+   "cues": [
+    "Bottom up in the rack position, then walk"
+   ],
+   "faults": [
+    "Wrist extension",
+    "Losing wrist stiffness"
+   ]
+  },
+  {
+   "id": "serratus",
+   "name": "Serratus wall slide",
+   "week": "Shoulder",
+   "goal": "Pattern scapular upward rotation",
+   "tissue": "Serratus anterior",
+   "indication": "Poor patterning on Apley's scratch",
+   "dose": "5 to 8 reps per set",
+   "cues": [
+    "Humerus at 90, foam roller at eye level, roll it up the wall"
+   ],
+   "faults": [
+    "Shrugging",
+    "Cervical protraction"
+   ]
+  },
+  {
+   "id": "sabor",
+   "name": "Single arm bent over row",
+   "week": "Shoulder",
+   "goal": "Horizontal pulling strength",
+   "tissue": "Latissimus dorsi",
+   "indication": "Lat strengthening or sealing a pattern found in Apley's scratch",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Same-side leg further back as the pulling arm"
+   ],
+   "faults": [
+    "Pulling to the armpit (shoulder dumps forward)",
+    "Humerus too far from the torso"
+   ]
+  },
+  {
+   "id": "hkohp",
+   "name": "Half kneeling single arm overhead press",
+   "week": "Shoulder",
+   "goal": "Vertical pressing strength",
+   "tissue": "Deltoids, triceps",
+   "indication": "After patterning scapular upward rotation (Apley's > wall slides > press)",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Kettlebell finishes behind the shoulder"
+   ],
+   "faults": [
+    "Cervical protraction",
+    "Shrugging",
+    "Finishing in front of the shoulder"
+   ]
+  },
+  {
+   "id": "landmine",
+   "name": "Half kneeling landmine press",
+   "week": "Shoulder",
+   "goal": "Pushing strength (vertical bias)",
+   "tissue": "Pec major, triceps, anterior deltoid",
+   "indication": "After patterning scapular upward rotation (Apley's > wall slides > press)",
+   "dose": "15 to 25 total reps",
+   "cues": [
+    "Press with the same arm as the down leg; press, pull it down"
+   ],
+   "faults": [
+    "Shrugging",
+    "Bar crossing the midline"
+   ]
+  },
+  {
+   "id": "pushupplank",
+   "name": "Push-up plank with hand walkout",
+   "week": "Lagniappe",
+   "goal": "Anti-extension stability",
+   "tissue": "Rectus abdominis",
+   "indication": "Lack of rectus abdominis endurance or extension control (flexor endurance test)",
+   "dose": "10 s on, 2 s off, to 80% RPE",
+   "cues": [
+    "Belt buckle to the edge of the mat, then walk the hands out"
+   ],
+   "faults": [
+    "Hip flexion",
+    "Lumbar extension",
+    "Scapular winging"
+   ]
+  },
+  {
+   "id": "cookhip",
+   "name": "Cook hip lift",
+   "week": "Lagniappe",
+   "goal": "Separate hip and lumbar spine in hip extension",
+   "tissue": "Glute max",
+   "indication": "Janda's hip extension showing lumbar extension before hip",
+   "dose": "Minimal effective dose starting at 10 reps",
+   "cues": [
+    "Pin a ball between ribcage and opposite thigh, push the ground away with the heel, 3 inches up"
+   ],
+   "faults": [
+    "Lumbar extension",
+    "Losing the ball"
+   ]
+  }
+ ]
+}

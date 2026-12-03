@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active Treatment Plan</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="globalnav" aria-label="Main">
+  <div class="gn-in">
+    <button class="logo" data-go="home" type="button" aria-label="Active Treatment Plan home">
+      <span class="tiles" aria-hidden="true"><i>A</i><i>T</i><i class="o">P</i></span>
+    </button>
+    <div class="gn-links">
+      <button data-go="home" type="button">Conditions</button>
+      <button data-go="screening" type="button">Screening</button>
+      <button data-go="exercises" type="button">Exercises</button>
+      <button data-go="codes" type="button">Codes</button>
+    </div>
+    <div class="gn-right">
+      <button class="gn-icon" data-search type="button" aria-label="Search (Ctrl K)"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <button class="gn-icon" id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<div id="subnav"></div>
+<main id="view"></main>
+
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-modal="true" aria-label="Search conditions">
+    <div class="pq"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Search injury, e.g. rolled ankle, or a code" autocomplete="off" aria-label="Search diagnosis"></div>
+    <div class="results" id="results" role="listbox"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<footer class="foot"><div class="wrap">Nothing you pick is saved or sent anywhere. Do not type patient names. Draft content for clinical education, not a substitute for clinical judgment.</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
