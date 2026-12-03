@@ -869,6 +869,15 @@
   "alternates": [],
   "note": "Emergency referral"
  },
+ "panner": {
+  "code": "M92.0-",
+  "name": "Juvenile osteochondrosis of humerus (capitulum, Panner)",
+  "right": "M92.01",
+  "left": "M92.02",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
  "scaphoid": {
   "code": "S62.00-",
   "name": "Unspecified fracture of navicular (scaphoid) bone of wrist",
@@ -1267,6 +1276,15 @@
   ],
   "note": ""
  },
+ "osgood": {
+  "code": "M92.52-",
+  "name": "Juvenile osteochondrosis of tibia tubercle (Osgood-Schlatter)",
+  "right": "M92.521",
+  "left": "M92.522",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
  "hoffa": {
   "code": "M79.4",
   "name": "Hypertrophy of (infrapatellar) fat pad",
@@ -1399,6 +1417,15 @@
   "alternates": [],
   "note": ""
  },
+ "severs": {
+  "code": "M92.6-",
+  "name": "Juvenile osteochondrosis of tarsus (calcaneal apophysitis)",
+  "right": "M92.61",
+  "left": "M92.62",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
  "halluxvalgus": {
   "code": "M20.1-",
   "name": "Hallux valgus (acquired)",
@@ -1503,6 +1530,15 @@
   "name": "Displaced fracture of fifth metatarsal bone",
   "right": "S92.351A",
   "left": "S92.352A",
+  "school": false,
+  "alternates": [],
+  "note": ""
+ },
+ "kohler": {
+  "code": "M92.6-",
+  "name": "Juvenile osteochondrosis of tarsus (navicular)",
+  "right": "M92.61",
+  "left": "M92.62",
   "school": false,
   "alternates": [],
   "note": ""
