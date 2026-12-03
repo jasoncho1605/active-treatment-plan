@@ -142,7 +142,7 @@ const chev = `<span class="chev" aria-hidden="true">›</span>`;
 function statusOf(o) { const k = o.v.code || "N"; return [k, { S: "Supported", M: "Mixed", X: "Avoid", N: "Not rated" }[k]]; }
 
 function navState() {
-  const map = { home: "home", region: "home", plan: "home", screening: "screening", exercises: "exercises", codes: "codes" };
+  const map = { home: "home", region: "home", plan: "home", screening: "screening", exercises: "exercises", training: "training", codes: "codes" };
   document.querySelectorAll(".gn-links button").forEach((b) => b.setAttribute("aria-current", b.dataset.go === map[S.view] ? "page" : "false"));
 }
 
@@ -150,7 +150,7 @@ function render() {
   navState();
   $("#subnav").innerHTML = "";
   COPIES.length = 0;
-  const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, codes: renderCodes }[S.view] || renderHome;
+  const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, training: renderTraining, codes: renderCodes }[S.view] || renderHome;
   f();
 }
 
@@ -230,7 +230,7 @@ function optHTML(p, o) {
     const ph = p.phases[S.level];
     h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div>`;
     ph.exercises.forEach((ex) => {
-      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}<div class="cue">${esc(ex.cue)}</div></span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
+      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
     });
     h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
   } else if (o.key === "education") {
@@ -327,7 +327,7 @@ function exHTML(e) {
     if (e.cues.length) h += `<div><h4>Cues</h4><ul>${e.cues.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></div>`;
     h += `</div>`;
   }
-  return h + `</article>`;
+  return h + scaleHTML(placeOfPT(e.id)) + `</article>`;
 }
 
 // ---------- codes ----------
@@ -363,6 +363,38 @@ function renderResults() {
 function openPalette() { $("#palette").hidden = false; $("#q").value = ""; sel = 0; renderResults(); setTimeout(() => $("#q").focus(), 0); }
 function closePalette() { $("#palette").hidden = true; }
 
+// ---------- training library (movement patterns, ladders easiest first) ----------
+const TIDX = { name: new Map(), pt: new Map() };
+function indexTraining() {
+  for (const p of D.training.patterns) for (const l of p.ladders) l.steps.forEach((s, i) => {
+    for (const n of [s.name, ...(s.also || [])]) if (!TIDX.name.has(n.toLowerCase())) TIDX.name.set(n.toLowerCase(), { p, l, i });
+    if (s.pt && !TIDX.pt.has(s.pt)) TIDX.pt.set(s.pt, { p, l, i });
+  });
+}
+const placeOf = (name) => TIDX.name.get(name.toLowerCase());
+const placeOfPT = (id) => TIDX.pt.get(id);
+function scaleHTML(pl) {
+  if (!pl) return "";
+  const e = pl.l.steps[pl.i - 1], h = pl.l.steps[pl.i + 1];
+  if (!e && !h) return "";
+  return `<div class="scale"><span><b>Easier</b> ${e ? esc(e.name) : "<i>easiest step</i>"}</span><span><b>Harder</b> ${h ? esc(h.name) : "<i>hardest step</i>"}</span><button data-ladder="${pl.l.id}" type="button">${esc(pl.l.name)} ladder ›</button></div>`;
+}
+function renderTraining() {
+  setRegion(null);
+  const R = D.training.refs;
+  let h = `<section class="libhero wrap"><h1 class="disp">Training library</h1><p>Exercises sorted by movement pattern, each ladder from easiest to hardest. Use it to build a training plan for an athlete or to scale an exercise up or down.</p>
+  <div class="chips">${D.training.patterns.map((p) => `<button class="chip" data-ladder="${p.ladders[0].id}" type="button">${esc(p.name)}</button>`).join("")}</div></section><div class="wrap" style="padding-bottom:90px">`;
+  for (const p of D.training.patterns) {
+    h += `<section class="sect" id="pt-${p.id}" style="padding-top:36px"><div class="eyebrow">${esc(p.name)}</div><p class="pat-about">${esc(p.about)}</p><div class="ladders">`;
+    for (const l of p.ladders) {
+      h += `<article class="ladder" id="ld-${l.id}"><h3 class="disp">${esc(l.name)}</h3><ol>${l.steps.map((s) => `<li><span>${esc(s.name)}</span>${s.pt ? `<button class="ptlink" data-jump="${s.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}</li>`).join("")}</ol>
+      <div class="why"><h4>Why this order</h4><p>${esc(l.why)}</p>${l.refs.map((k) => R[k]).filter(Boolean).map((r) => `<div class="lref">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.cite)} ↗</a>` : esc(r.cite)}${copyBtn(cite(r.cite, r.url), "reference")}</div>`).join("")}</div></article>`;
+    }
+    h += `</div></section>`;
+  }
+  $("#view").innerHTML = h + `</div>`;
+}
+
 // ---------- routing (hash, so Back works) ----------
 function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
 function route() {
@@ -373,6 +405,7 @@ function route() {
     if (S.id !== a) Object.assign(S, { id: a, side: "", level: 0, open: new Set() });
     S.view = "plan";
   } else if (kind === "r" && REGIONS.some((r) => r[0] === a)) { S.view = "region"; S.region = a; }
+  else if (kind === "training") S.view = "training";
   else if (kind === "screening" || kind === "exercises") { if (S.view !== kind) S.filter = ""; S.view = kind; }
   else if (kind === "codes") S.view = "codes";
   else S.view = "home";
@@ -384,7 +417,7 @@ function route() {
     const view = $("#view");
     view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter");
     if (morphFrom) { const hero = view.querySelector(".rhero, .chero, .libhero"); if (hero) hero.style.viewTransitionName = "morph"; }
-    if (S.jump) { const el = document.getElementById("ex-" + S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
+    if (S.jump) { const el = document.getElementById(S.jump.startsWith("ld-") ? S.jump : "ex-" + S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
   };
   const from = morphFrom; morphFrom = null;
   if (!firstRoute && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -414,9 +447,10 @@ function update() { const y = window.scrollY; $("#view").classList.remove("enter
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
+  const t = e.target.closest("[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
   if (!t) return;
   if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
+  if (t.dataset.ladder) { S.jump = "ld-" + t.dataset.ladder; return go("#/training"); }
   if (t.dataset.id) return go(`#/c/${t.dataset.id}`);
   if (t.dataset.go) return go(t.dataset.go === "home" ? "#/" : `#/${t.dataset.go}`);
   if (t.dataset.region) return go(`#/r/${encodeURIComponent(t.dataset.region)}`);
@@ -451,7 +485,7 @@ function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").s
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");
-  const [protocols, school, icd, codes, move] = await Promise.all(["protocols", "school", "icd", "codes", "school_movement"].map((n) => fetch(`data/${n}.json`).then((r) => r.json())));
-  D.protocols = protocols; D.school = school.rows; D.icd = icd; D.codes = codes; D.move = move;
+  const [protocols, school, icd, codes, move, training] = await Promise.all(["protocols", "school", "icd", "codes", "school_movement", "training"].map((n) => fetch(`data/${n}.json`).then((r) => r.json())));
+  D.protocols = protocols; D.school = school.rows; D.icd = icd; D.codes = codes; D.move = move; D.training = training; indexTraining();
   route();
 })();

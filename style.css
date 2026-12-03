@@ -297,6 +297,28 @@ a { color: inherit; }
 .ptlink { display: inline-flex; align-items: center; gap: 8px; margin: 6px 0 2px; padding: 0; border: 0; background: none; font-size: 13px; font-weight: 600; color: var(--ink); }
 .ptlink:hover { text-decoration: underline; }
 
+/* ---------- training library ---------- */
+.scale { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; margin-top: 10px; font-size: 14px; color: var(--ink); }
+.scale b { font: 800 12px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+.scale i { color: var(--muted); font-style: normal; }
+.scale button { border: 0; background: none; padding: 0; font-size: 13px; font-weight: 600; color: var(--muted); }
+.scale button:hover { color: var(--ink); text-decoration: underline; }
+.excard .scale { padding-top: 14px; border-top: 1px solid var(--line); }
+.pat-about { color: var(--muted); margin: 6px 0 16px; font-size: 16px; }
+.ladders { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; }
+.ladder { background: var(--card); border-radius: var(--r); padding: 24px 26px; border: 2px solid transparent; }
+.ladder h3 { font-size: 26px; margin: 0 0 12px; }
+.ladder ol { margin: 0 0 16px; padding-left: 26px; }
+.ladder li { padding: 6px 0; font-size: 16px; font-weight: 600; }
+.ladder li::marker { font: 800 16px var(--display); color: var(--muted); }
+.ladder li .ptlink { display: flex; margin: 4px 0 0; }
+.ladder .why h4 { margin: 0 0 6px; }
+.ladder .why p { color: var(--muted); margin: 0 0 8px; font-size: 15px; line-height: 1.45; }
+.lref { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; font-size: 13px; padding: 8px 0; border-top: 1px solid var(--line); }
+.lref a { color: var(--ink); }
+.ladder.flash { animation: flash 1.6s ease both; }
+@media (max-width: 700px) { .ladders { grid-template-columns: 1fr; } }
+
 /* ---------- page changes ---------- */
 .globalnav { view-transition-name: gnav; }
 ::view-transition-group(gnav) { animation: none; }
@@ -313,7 +335,7 @@ html[data-dir="back"]::view-transition-new(root) { animation-name: vt-in-back; }
 
 /* content rises in, one after another */
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
-#view.enter .rtile, #view.enter .fcard, #view.enter .step, #view.enter .crow, #view.enter .opt, #view.enter .acard, #view.enter .excard, #view.enter .stats > div { animation: rise .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--d, 0) * 1ms + 120ms); }
+#view.enter .rtile, #view.enter .fcard, #view.enter .step, #view.enter .crow, #view.enter .opt, #view.enter .acard, #view.enter .excard, #view.enter .ladder, #view.enter .stats > div { animation: rise .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--d, 0) * 1ms + 120ms); }
 #view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(2) { --d: 40; }
 #view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(3) { --d: 80; }
 #view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(4) { --d: 120; }

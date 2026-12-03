@@ -1,0 +1,1151 @@
+{
+ "note": "Movement patterns and progression ladders, easiest first. A ladder lists references only where a study or the Parker PT lab guide supports the order; otherwise it says it is PT reasoning.",
+ "refs": {
+  "pt2": {
+   "cite": "PT2 lab guide (Parker University physiotherapy exercise class)",
+   "url": ""
+  },
+  "ekstrom": {
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther. 2007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/"
+  },
+  "calatayud17": {
+   "cite": "Calatayud J et al. Progression of core stability exercises based on the extent of muscle activity. Am J Phys Med Rehabil. 2017",
+   "url": "https://roderic.uv.es/bitstreams/12323d4b-3daf-4ab6-bc1c-14abd2eceeeb/download"
+  },
+  "mcgill": {
+   "cite": "McGill SM. Core training: evidence translating to better performance and injury prevention. Strength Cond J. 2010",
+   "url": "https://www.backfitpro.com/medical-scientific-articles/2010/[70]McGill,S.M.(2010)Core-training[J.Strength-and-Condit.].pdf"
+  },
+  "reinold": {
+   "cite": "Reinold MM et al. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther. 2004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15296366/"
+  },
+  "cools": {
+   "cite": "Cools AM et al. Rehabilitation of scapular muscle balance: which exercises to prescribe? Am J Sports Med. 2007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rehabilitation+of+scapular+muscle+balance+which+exercises+to+prescribe"
+  },
+  "ludewig": {
+   "cite": "Ludewig PM et al. Relative balance of serratus anterior and upper trapezius muscle activity during push-up exercises. Am J Sports Med. 2004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14977678/"
+  },
+  "calatayud15": {
+   "cite": "Calatayud J et al. Bench press and push-up at comparable levels of muscle activity results in similar strength gains. J Strength Cond Res. 2015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24983847/"
+  },
+  "youdas": {
+   "cite": "Youdas JW et al. Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or Perfect-Pullup rotational exercise. J Strength Cond Res. 2010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/"
+  },
+  "serner": {
+   "cite": "Serner A et al. EMG evaluation of hip adduction exercises for soccer players: implications for exercise selection in prevention and treatment of groin injuries. Br J Sports Med. 2014",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=EMG+evaluation+of+hip+adduction+exercises+for+soccer+players"
+  },
+  "selkowitz": {
+   "cite": "Selkowitz DM et al. Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? J Orthop Sports Phys Ther. 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23160432/"
+  },
+  "askling": {
+   "cite": "Askling CM, Tengvar M, Thorstensson A. Acute hamstring injuries in Swedish elite football: a prospective randomised controlled clinical trial comparing two rehabilitation protocols. Br J Sports Med. 2013",
+   "url": "https://bjsm.bmj.com/content/47/15/953"
+  },
+  "bourne": {
+   "cite": "Bourne MN et al. Impact of exercise selection on hamstring muscle activation. Br J Sports Med. 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27467123/"
+  },
+  "silbernagel": {
+   "cite": "Silbernagel KG et al. Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: a randomized controlled study. Am J Sports Med. 2007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Continued+sports+activity+using+a+pain-monitoring+model+Achilles+tendinopathy"
+  },
+  "malliaras": {
+   "cite": "Malliaras P et al. Patellar tendinopathy: clinical diagnosis, load management, and advice for challenging case presentations. J Orthop Sports Phys Ther. 2015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26390269/"
+  },
+  "jull": {
+   "cite": "Jull GA, O'Leary SP, Falla DL. Clinical assessment of the deep cervical flexor muscles: the craniocervical flexion test. J Manipulative Physiol Ther. 2008",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18804003/"
+  },
+  "coppieters": {
+   "cite": "Coppieters MW, Butler DS. Do 'sliders' slide and 'tensioners' tension? An analysis of neurodynamic techniques and considerations regarding their application. Man Ther. 2008",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17398140/"
+  }
+ },
+ "patterns": [
+  {
+   "id": "hip",
+   "name": "Hip dominant",
+   "about": "Hinge and bridge patterns: glutes and hamstrings drive hip extension.",
+   "ladders": [
+    {
+     "id": "bridge",
+     "name": "Bridge to hip thrust",
+     "why": "Two legs before one, then add load. The single leg bridge drew more glute activity than the two leg bridge in Ekstrom 2007.",
+     "refs": [
+      "ekstrom"
+     ],
+     "steps": [
+      {
+       "name": "Isometric glute bridge"
+      },
+      {
+       "name": "Glute bridge",
+       "also": [
+        "Glute bridge and clamshell",
+        "Glute bridge and side lying hip abduction"
+       ]
+      },
+      {
+       "name": "Single leg bridge",
+       "also": [
+        "Glute bridge to single leg bridge"
+       ]
+      },
+      {
+       "name": "Hip thrust"
+      }
+     ]
+    },
+    {
+     "id": "hinge",
+     "name": "Hip hinge to deadlift",
+     "why": "Learn the hinge unloaded, pull from a raised start, then lower the start and add load. Order as taught in the PT lab guide.",
+     "refs": [
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Hip hinge with dowel"
+      },
+      {
+       "name": "Raised kettlebell deadlift",
+       "pt": "rkbdl"
+      },
+      {
+       "name": "Romanian deadlift",
+       "also": [
+        "Light Romanian deadlift",
+        "Romanian deadlift (light)",
+        "Hip hinge to Romanian deadlift"
+       ]
+      },
+      {
+       "name": "Barbell deadlift",
+       "pt": "bbdl"
+      }
+     ]
+    },
+    {
+     "id": "slhinge",
+     "name": "Single leg hinge",
+     "why": "PT reasoning: hold the balance first, then hinge on one leg with support, then load it free. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Single leg balance"
+      },
+      {
+       "name": "Raised kettlebell single leg deadlift",
+       "pt": "kbsldl"
+      },
+      {
+       "name": "Cable single leg deadlift",
+       "pt": "cablesldl"
+      },
+      {
+       "name": "Landmine single leg deadlift",
+       "pt": "landminesldl"
+      }
+     ]
+    },
+    {
+     "id": "hamstring",
+     "name": "Hamstring strength",
+     "why": "Isometric first, then curls, then long length and eccentric work. Lengthening exercises got footballers back faster in Askling 2013; the Nordic loads the hamstrings hard (Bourne 2017).",
+     "refs": [
+      "askling",
+      "bourne"
+     ],
+     "steps": [
+      {
+       "name": "Prone isometric heel dig"
+      },
+      {
+       "name": "Hamstring curl (band or machine)",
+       "also": [
+        "Hamstring curl",
+        "Banded hamstring curl"
+       ]
+      },
+      {
+       "name": "Slider leg curl"
+      },
+      {
+       "name": "Askling diver",
+       "also": [
+        "Hamstring extender (Askling)",
+        "Askling glider"
+       ]
+      },
+      {
+       "name": "Nordic hamstring",
+       "pt": "nordic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knee",
+   "name": "Knee dominant",
+   "about": "Squat, lunge and step patterns: quads drive knee extension.",
+   "ladders": [
+    {
+     "id": "quad",
+     "name": "Early quad activation",
+     "why": "PT reasoning: switch the quad on with no knee motion, then lift the straight leg, then short arcs, then work into end range under load. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Quad set",
+       "also": [
+        "Quad set and straight leg raise"
+       ]
+      },
+      {
+       "name": "Straight leg raise"
+      },
+      {
+       "name": "Short arc quad"
+      },
+      {
+       "name": "Terminal knee extension with band"
+      },
+      {
+       "name": "Leg extension"
+      }
+     ]
+    },
+    {
+     "id": "squat",
+     "name": "Squat to single leg squat",
+     "why": "PT reasoning: two legs to split stance to one leg, support to no support, then load. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Sit to stand",
+       "also": [
+        "Sit to stand from a high chair",
+        "Sit to stand (lower chair or holding a weight)"
+       ]
+      },
+      {
+       "name": "Mini squat",
+       "also": [
+        "Mini squat (0 to 45 degrees)"
+       ]
+      },
+      {
+       "name": "Goblet squat to box",
+       "pt": "goblet"
+      },
+      {
+       "name": "Goblet squat",
+       "pt": "goblet",
+       "also": [
+        "Bodyweight squat",
+        "Sumo squat"
+       ]
+      },
+      {
+       "name": "Split squat",
+       "also": [
+        "Split squat (partial range)"
+       ]
+      },
+      {
+       "name": "Rear-foot elevated split squat",
+       "pt": "rfess"
+      },
+      {
+       "name": "Single leg squat to box",
+       "also": [
+        "Single leg squat"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "step",
+     "name": "Step up to step down",
+     "why": "PT reasoning: going up is concentric and easier to control; stepping down adds eccentric control over the knee. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Step up"
+      },
+      {
+       "name": "Lateral step down"
+      },
+      {
+       "name": "Step down",
+       "also": [
+        "Single leg squat"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "frontal",
+     "name": "Frontal plane",
+     "why": "Order as taught in the PT lab guide: lateral wall drill, then crossover, then lateral squat.",
+     "refs": [
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Lateral wall drill",
+       "pt": "latwall"
+      },
+      {
+       "name": "Crossover wall drill",
+       "pt": "crosswall"
+      },
+      {
+       "name": "Lateral squat",
+       "pt": "latsquat",
+       "also": [
+        "Lateral lunge",
+        "Lateral slide lunge"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tendon",
+     "name": "Patellar tendon loading",
+     "why": "Isometric holds, then slow heavy strength, then fast loading that stores energy in the tendon, then sport (Malliaras 2015).",
+     "refs": [
+      "malliaras",
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Spanish squat",
+       "pt": "spanish",
+       "also": [
+        "Isometric leg extension",
+        "Wall sit",
+        "Isometric wall sit",
+        "Wall sit (pain free depth)"
+       ]
+      },
+      {
+       "name": "Slow tempo squat",
+       "also": [
+        "Leg press",
+        "Leg extension"
+       ]
+      },
+      {
+       "name": "Single leg squat to box"
+      },
+      {
+       "name": "Pogo hop"
+      },
+      {
+       "name": "Box jump (step down)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hpush",
+   "name": "Horizontal push",
+   "about": "Pushing away from the chest: push-up and press patterns.",
+   "ladders": [
+    {
+     "id": "pushup",
+     "name": "Push-up to bench press",
+     "why": "Wall and knee push-ups are the modified steps toward a full push-up (Ludewig 2004). A push-up and bench press at matched effort built similar strength (Calatayud 2015).",
+     "refs": [
+      "ludewig",
+      "calatayud15"
+     ],
+     "steps": [
+      {
+       "name": "Wall push up",
+       "also": [
+        "Wall push up to push up"
+       ]
+      },
+      {
+       "name": "Knee push up",
+       "also": [
+        "Push up progression"
+       ]
+      },
+      {
+       "name": "Push up",
+       "also": [
+        "Close grip push up"
+       ]
+      },
+      {
+       "name": "Bench press",
+       "also": [
+        "Bench press with narrow grip and limited depth",
+        "Bench press or dips, graded"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "serratus",
+     "name": "Serratus anterior",
+     "why": "The standard push-up plus produced the most serratus activity with the least upper trapezius; wall and knee versions are the easier steps (Ludewig 2004).",
+     "refs": [
+      "ludewig"
+     ],
+     "steps": [
+      {
+       "name": "Serratus wall slide",
+       "pt": "serratus",
+       "also": [
+        "Serratus wall drill"
+       ]
+      },
+      {
+       "name": "Serratus wall push up plus"
+      },
+      {
+       "name": "Push up plus",
+       "also": [
+        "Serratus push up plus"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hpull",
+   "name": "Horizontal pull",
+   "about": "Pulling toward the chest: rows.",
+   "ladders": [
+    {
+     "id": "row",
+     "name": "Row",
+     "why": "PT reasoning: set the shoulder blade, then a supported band row, then a loaded single arm row. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Scapular retraction",
+       "also": [
+        "Rhomboid isometric"
+       ]
+      },
+      {
+       "name": "Banded row",
+       "also": [
+        "Band row",
+        "Row",
+        "Scapular retraction and rows",
+        "Band pull apart and rows"
+       ]
+      },
+      {
+       "name": "Single arm bent over row",
+       "pt": "sabor"
+      },
+      {
+       "name": "Face pull"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vpush",
+   "name": "Vertical push",
+   "about": "Pressing overhead.",
+   "ladders": [
+    {
+     "id": "overhead",
+     "name": "Wall slide to overhead press",
+     "why": "Order as taught in the PT lab guide: pattern upward rotation with wall slides, then the landmine press, then a straight overhead press.",
+     "refs": [
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Wall slide",
+       "also": [
+        "Wall slide with foam roller"
+       ]
+      },
+      {
+       "name": "Half kneeling landmine press",
+       "pt": "landmine"
+      },
+      {
+       "name": "Half kneeling single arm overhead press",
+       "pt": "hkohp"
+      },
+      {
+       "name": "Overhead press",
+       "also": [
+        "Overhead press (light)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vpull",
+   "name": "Vertical pull",
+   "about": "Pulling down from overhead.",
+   "ladders": [
+    {
+     "id": "pullup",
+     "name": "Pulldown to pull-up",
+     "why": "PT reasoning: machine or band support first, then body weight. The chin-up used more biceps and chest than the pull-up in Youdas 2010, which is why it usually comes first.",
+     "refs": [
+      "youdas"
+     ],
+     "steps": [
+      {
+       "name": "Lat pulldown",
+       "also": [
+        "Pull up or lat pulldown",
+        "Pull down or assisted pull up"
+       ]
+      },
+      {
+       "name": "Assisted pull up"
+      },
+      {
+       "name": "Chin up"
+      },
+      {
+       "name": "Pull up",
+       "also": [
+        "Row or pull up"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "core",
+   "name": "Core",
+   "about": "Resisting motion: anti-extension, anti-lateral flexion and anti-rotation.",
+   "ladders": [
+    {
+     "id": "antiext",
+     "name": "Anti-extension",
+     "why": "The PT lab guide uses the McGill curl-up when the plank is too much for a compression sensitive back. Plank variations can be ordered by muscle activity (Calatayud 2017).",
+     "refs": [
+      "pt2",
+      "calatayud17",
+      "mcgill"
+     ],
+     "steps": [
+      {
+       "name": "McGill curl-up",
+       "pt": "mcgill",
+       "also": [
+        "Abdominal bracing",
+        "Abdominal bracing and dead bug"
+       ]
+      },
+      {
+       "name": "Dead bug",
+       "pt": "deadbug",
+       "also": [
+        "Bird dog and dead bug"
+       ]
+      },
+      {
+       "name": "Front plank",
+       "pt": "frontplank",
+       "also": [
+        "Plank",
+        "Plank and side plank",
+        "Core training (plank, side plank)",
+        "Plank and abdominal curl",
+        "Core training"
+       ]
+      },
+      {
+       "name": "Push-up plank with hand walkout",
+       "pt": "pushupplank"
+      }
+     ]
+    },
+    {
+     "id": "antilat",
+     "name": "Anti-lateral flexion",
+     "why": "Short lever before long lever, then carry load in one hand. The side bridge was one of the most demanding core exercises in Ekstrom 2007.",
+     "refs": [
+      "ekstrom",
+      "mcgill"
+     ],
+     "steps": [
+      {
+       "name": "Side bridge (knees bent)",
+       "pt": "sidebridge"
+      },
+      {
+       "name": "Side bridge",
+       "pt": "sidebridge",
+       "also": [
+        "Side bridge on the convex side"
+       ]
+      },
+      {
+       "name": "Suitcase carry"
+      }
+     ]
+    },
+    {
+     "id": "antirot",
+     "name": "Anti-rotation",
+     "why": "The PT lab guide progresses rotational stability from the bird dog to the wall bug and torsional buttress, with the Pallof press for patients who fail low or high bear.",
+     "refs": [
+      "pt2",
+      "mcgill"
+     ],
+     "steps": [
+      {
+       "name": "Bird dog",
+       "pt": "birddog"
+      },
+      {
+       "name": "Wall bug",
+       "pt": "wallbug"
+      },
+      {
+       "name": "Pallof press",
+       "pt": "pallof"
+      },
+      {
+       "name": "Torsional buttress",
+       "pt": "torsional"
+      },
+      {
+       "name": "Cable or band chop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carry",
+   "name": "Carry",
+   "about": "Loaded walking: grip, trunk and shoulder stability together.",
+   "ladders": [
+    {
+     "id": "carries",
+     "name": "Carries",
+     "why": "Two hands before one; one-sided load challenges the trunk more (McGill 2010). The bottoms-up carry adds wrist and shoulder control (PT lab guide).",
+     "refs": [
+      "mcgill",
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Farmer carry"
+      },
+      {
+       "name": "Suitcase carry"
+      },
+      {
+       "name": "Bottoms-up kettlebell carry",
+       "pt": "bottomsup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowerleg",
+   "name": "Lower leg and foot",
+   "about": "Calf, Achilles and foot strength.",
+   "ladders": [
+    {
+     "id": "calf",
+     "name": "Calf raise to hopping",
+     "why": "Two legs, then one, then add weight, then hopping, the order used in the Silbernagel Achilles program.",
+     "refs": [
+      "silbernagel"
+     ],
+     "steps": [
+      {
+       "name": "Isometric calf raise hold"
+      },
+      {
+       "name": "Double leg calf raise",
+       "also": [
+        "Calf raise",
+        "Double then single leg calf raise",
+        "Calf raise to tolerance"
+       ]
+      },
+      {
+       "name": "Single leg calf raise"
+      },
+      {
+       "name": "Weighted single leg calf raise",
+       "also": [
+        "Weighted calf raise",
+        "Weighted single leg calf raise (straight knee)"
+       ]
+      },
+      {
+       "name": "Pogo hop"
+      },
+      {
+       "name": "Single leg hop"
+      }
+     ]
+    },
+    {
+     "id": "soleus",
+     "name": "Soleus",
+     "why": "PT reasoning: bent knee calf raises bias the soleus; seated first, then standing bent knee, then loaded. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Seated calf raise",
+       "also": [
+        "Seated calf raise (soleus)"
+       ]
+      },
+      {
+       "name": "Bent knee calf raise"
+      },
+      {
+       "name": "Weighted seated calf raise",
+       "also": [
+        "Weighted single leg calf raise (bent knee)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "foot",
+     "name": "Foot intrinsics",
+     "why": "Order as taught in the PT lab guide: wake up the toes, then load them in toe sit positions.",
+     "refs": [
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Toe threading",
+       "pt": "toethread",
+       "also": [
+        "Toe spread out",
+        "Toe spread and towel curls",
+        "Towel toe curl"
+       ]
+      },
+      {
+       "name": "Short foot exercise"
+      },
+      {
+       "name": "Toe sit progressions",
+       "pt": "toesit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "name": "Power and landing",
+   "about": "Jumping, hopping and landing for return to sport.",
+   "ladders": [
+    {
+     "id": "plyo",
+     "name": "Landing to hopping",
+     "why": "PT reasoning: land well on two legs first, then repeat small hops, then go single leg. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Jump and land"
+      },
+      {
+       "name": "Pogo hop"
+      },
+      {
+       "name": "Hop to stick landing"
+      },
+      {
+       "name": "Single leg hop",
+       "also": [
+        "Single leg hop in place"
+       ]
+      },
+      {
+       "name": "Bounding and plyometrics"
+      }
+     ]
+    },
+    {
+     "id": "run",
+     "name": "Return to running",
+     "why": "PT reasoning: walk, then mix walking and running, then continuous jogging, then faster build up runs, then sprinting. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Walking",
+       "also": [
+        "Brisk walking",
+        "Walking program",
+        "Interval walking"
+       ]
+      },
+      {
+       "name": "Run walk progression",
+       "also": [
+        "Walk to jog progression",
+        "Graded return to running"
+       ]
+      },
+      {
+       "name": "Jog progression",
+       "also": [
+        "Jog intervals"
+       ]
+      },
+      {
+       "name": "Build up runs at 60, 70, 80, 90%",
+       "also": [
+        "Build up runs 60 to 90%"
+       ]
+      },
+      {
+       "name": "Jog, then sprint",
+       "also": [
+        "Acceleration drills"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuff",
+   "name": "Shoulder health",
+   "about": "Rotator cuff and scapular control for overhead and throwing athletes.",
+   "ladders": [
+    {
+     "id": "er",
+     "name": "External rotation",
+     "why": "Isometric first, then side lying, then band at the side, then band at 90 degrees. Side lying external rotation drew strong infraspinatus activity in Reinold 2004.",
+     "refs": [
+      "reinold"
+     ],
+     "steps": [
+      {
+       "name": "Isometric external rotation",
+       "also": [
+        "Isometric external rotation at wall",
+        "Isometric external and internal rotation"
+       ]
+      },
+      {
+       "name": "Side lying external rotation",
+       "also": [
+        "Side lying external rotation (no weight)"
+       ]
+      },
+      {
+       "name": "Banded external rotation",
+       "also": [
+        "Banded external rotation at the side then at 90 degrees"
+       ]
+      },
+      {
+       "name": "Banded external rotation at 90 degrees"
+      }
+     ]
+    },
+    {
+     "id": "scap",
+     "name": "Lower and middle trapezius",
+     "why": "Side lying external rotation and prone horizontal abduction work the lower and middle trapezius with little upper trapezius (Cools 2007).",
+     "refs": [
+      "cools"
+     ],
+     "steps": [
+      {
+       "name": "Scapular retraction"
+      },
+      {
+       "name": "Side lying external rotation"
+      },
+      {
+       "name": "Prone Y and T",
+       "also": [
+        "Prone Y, T, W",
+        "Prone T, Y, I"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forearm",
+   "name": "Forearm and grip",
+   "about": "Wrist and grip strength for tendon problems and throwers.",
+   "ladders": [
+    {
+     "id": "wext",
+     "name": "Wrist extensors",
+     "why": "PT reasoning: isometric holds first, then slow lowering, then heavy slow strength. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Isometric wrist extension"
+      },
+      {
+       "name": "Eccentric wrist extension"
+      },
+      {
+       "name": "Heavy wrist extension",
+       "also": [
+        "Wrist extension with weight"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "wflex",
+     "name": "Wrist flexors",
+     "why": "PT reasoning: isometric holds first, then slow lowering, then heavy slow strength. No single study orders these.",
+     "refs": [],
+     "steps": [
+      {
+       "name": "Isometric wrist flexion"
+      },
+      {
+       "name": "Eccentric wrist flexion"
+      },
+      {
+       "name": "Heavy wrist flexion",
+       "also": [
+        "Wrist roller"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neck",
+   "name": "Neck",
+   "about": "Deep neck flexor control and neck strength.",
+   "ladders": [
+    {
+     "id": "dnf",
+     "name": "Deep neck flexors to neck strength",
+     "why": "Gentle craniocervical flexion first (Jull 2008), then the chin tuck, head lift, and holds against resistance.",
+     "refs": [
+      "jull"
+     ],
+     "steps": [
+      {
+       "name": "Craniocervical flexion",
+       "also": [
+        "Supine chin tuck"
+       ]
+      },
+      {
+       "name": "Cervical retraction (chin tuck)",
+       "pt": "cxretraction"
+      },
+      {
+       "name": "Supine chin tuck with head lift"
+      },
+      {
+       "name": "Isometric neck holds, 4 directions"
+      },
+      {
+       "name": "Banded neck isometrics, 4 directions",
+       "also": [
+        "Resisted neck strengthening"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mobility",
+   "name": "Mobility",
+   "about": "Thoracic and nerve mobility.",
+   "ladders": [
+    {
+     "id": "tspine",
+     "name": "Thoracic spine",
+     "why": "Order as taught in the PT lab guide: general mobility, then extension, then rotation, then rotation under load.",
+     "refs": [
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Cat-camel",
+       "pt": "catcamel"
+      },
+      {
+       "name": "Supine thoracic extension on foam roller",
+       "pt": "foamroller"
+      },
+      {
+       "name": "Kneeling T4 extension mobe with foam roller",
+       "pt": "kneelt4"
+      },
+      {
+       "name": "Low kneeling thoracic rotation",
+       "pt": "lktsrot",
+       "also": [
+        "Open book rotation",
+        "Thread the needle"
+       ]
+      },
+      {
+       "name": "Half kneeling thoracic rotation with RNT",
+       "pt": "hktsrot",
+       "also": [
+        "Half kneeling thoracic rotation",
+        "Half kneeling thoracic rotation with reach"
+       ]
+      },
+      {
+       "name": "Half kneeling kettlebell halo",
+       "pt": "halo"
+      }
+     ]
+    },
+    {
+     "id": "nerve",
+     "name": "Nerve flossing",
+     "why": "Sliders move the nerve with little tension and come first; tensioners load it more (Coppieters 2008). The PT lab guide progresses from less to more limb involvement.",
+     "refs": [
+      "coppieters",
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Nerve slider",
+       "also": [
+        "Seated sciatic nerve slider",
+        "Tibial nerve slider"
+       ]
+      },
+      {
+       "name": "Upper extremity nerve flossing progressions",
+       "pt": "uefloss",
+       "also": [
+        "Nerve flossing (median nerve)",
+        "Nerve flossing (ulnar nerve)",
+        "Nerve flossing (radial nerve)",
+        "Standing sciatic nerve slider"
+       ]
+      },
+      {
+       "name": "Nerve tensioner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adductor",
+   "name": "Adductors and hip abductors",
+   "about": "Groin and side hip strength.",
+   "ladders": [
+    {
+     "id": "adduct",
+     "name": "Adductors",
+     "why": "Isometric squeeze, then side lying, then the Copenhagen, which drew the highest adductor activity in Serner 2014.",
+     "refs": [
+      "serner",
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Ball squeeze",
+       "also": [
+        "Ball squeeze (knees bent)",
+        "Isometric ball squeeze (knees bent)"
+       ]
+      },
+      {
+       "name": "Side lying hip adduction"
+      },
+      {
+       "name": "Copenhagen adductor (short lever)",
+       "pt": "copenhagen"
+      },
+      {
+       "name": "Copenhagen adductor (long lever)",
+       "pt": "copenhagen",
+       "also": [
+        "Copenhagen adductor",
+        "Copenhagen adductor, short then long lever"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "abduct",
+     "name": "Hip abductors",
+     "why": "Clam and banded side steps target the glutes with little TFL (Selkowitz 2013); standing banded walks come after side lying work.",
+     "refs": [
+      "selkowitz",
+      "pt2"
+     ],
+     "steps": [
+      {
+       "name": "Isometric hip abduction at wall",
+       "also": [
+        "Isometric banded hip abduction",
+        "Isometric hip abduction and adduction"
+       ]
+      },
+      {
+       "name": "Clamshell",
+       "also": [
+        "Clamshell and side lying hip abduction"
+       ]
+      },
+      {
+       "name": "Side lying hip abduction",
+       "also": [
+        "Side lying leg lift"
+       ]
+      },
+      {
+       "name": "Sumo walk (banded lateral walk)",
+       "pt": "sumo",
+       "also": [
+        "Lateral band walk",
+        "Banded lateral walk"
+       ]
+      },
+      {
+       "name": "Monster walk",
+       "pt": "monster"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
