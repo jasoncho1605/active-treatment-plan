@@ -203,7 +203,7 @@ a { color: inherit; }
 .field-h { display: flex; align-items: center; gap: 10px; }
 .field-h .num { font: 900 20px/1 var(--display); color: var(--region); width: 16px; }
 .field-h .name { font: 800 16px/1 var(--display); letter-spacing: .05em; text-transform: uppercase; flex: 1; }
-.copy { border: 0; background: var(--card2); border-radius: 999px; padding: 5px 13px; font-size: 13px; font-weight: 600; }
+.copy { transition: transform .12s; border: 0; background: var(--card2); border-radius: 999px; padding: 5px 13px; font-size: 13px; font-weight: 600; }
 .copy:hover { background: var(--line); }
 .copy.done { background: var(--green); color: #0B0C0E; }
 .field .text { white-space: pre-wrap; font-size: 13.5px; line-height: 1.5; margin: 8px 0 0 26px; color: var(--ink); }
@@ -216,7 +216,7 @@ a { color: inherit; }
 .libhero p { font-size: 21px; color: var(--muted); max-width: 720px; margin: 18px 0 0; }
 .libhero .srcline { margin-top: 18px; display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 30px 0 0; }
-.chip { border: 1px solid var(--line); background: none; border-radius: 999px; padding: 8px 16px; font-size: 14px; color: var(--muted); }
+.chip { transition: transform .12s; border: 1px solid var(--line); background: none; border-radius: 999px; padding: 8px 16px; font-size: 14px; color: var(--muted); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .cards { display: grid; gap: 14px; margin-top: 26px; }
 .acard { background: var(--card); border-radius: var(--r); padding: 26px 28px; border: 2px solid transparent; transition: border-color .2s; }
@@ -294,6 +294,38 @@ a { color: inherit; }
   .feature, .steps, .acols, .exgrid { grid-template-columns: 1fr; }
   .subnav .sn-links { display: none; }
 }
+/* ---------- page changes ---------- */
+.globalnav { view-transition-name: gnav; }
+::view-transition-group(gnav) { animation: none; }
+::view-transition-old(root) { animation: vt-out .22s cubic-bezier(.4,0,1,1) both; }
+::view-transition-new(root) { animation: vt-in .46s cubic-bezier(.2,.8,.2,1) both; }
+html[data-dir="back"]::view-transition-old(root) { animation-name: vt-out-back; }
+html[data-dir="back"]::view-transition-new(root) { animation-name: vt-in-back; }
+::view-transition-group(morph) { animation-duration: .5s; animation-timing-function: cubic-bezier(.2,.8,.2,1); }
+::view-transition-old(morph), ::view-transition-new(morph) { height: 100%; object-fit: cover; }
+@keyframes vt-out { to { opacity: 0; transform: translateY(-10px) scale(.985); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(36px); } }
+@keyframes vt-out-back { to { opacity: 0; transform: translateY(24px); } }
+@keyframes vt-in-back { from { opacity: 0; transform: translateY(-16px) scale(.99); } }
+
+/* content rises in, one after another */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+#view.enter .rtile, #view.enter .fcard, #view.enter .step, #view.enter .crow, #view.enter .opt, #view.enter .acard, #view.enter .excard, #view.enter .stats > div { animation: rise .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--d, 0) * 1ms + 120ms); }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(2) { --d: 40; }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(3) { --d: 80; }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(4) { --d: 120; }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(5) { --d: 160; }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(6) { --d: 200; }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(7) { --d: 240; }
+#view.enter :is(.rtile, .crow, .opt, .acard, .excard, .step, .fcard, .stats > div):nth-child(n+8) { --d: 280; }
+
+/* press feedback */
+.rtile:active, .fcard:active { transform: scale(.97); transition-duration: .08s; }
+.crow:active, .opt-main:active { background: var(--card2); }
+.crow:active .nm { transform: translateX(4px); }
+.crow .nm { transition: transform .2s cubic-bezier(.2,.8,.2,1); }
+.bigsearch:active, .pillbtn:active, .copy:active, .chip:active { transform: scale(.96); }
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 .opt .s > span:nth-child(2) { max-width: 520px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 

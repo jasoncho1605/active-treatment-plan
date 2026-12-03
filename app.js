@@ -376,9 +376,28 @@ function route() {
   else if (kind === "screening" || kind === "exercises") { if (S.view !== kind) S.filter = ""; S.view = kind; }
   else if (kind === "codes") S.view = "codes";
   else S.view = "home";
-  render(); window.scrollTo(0, 0);
-  if (S.jump) { const el = document.getElementById("ex-" + S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
+  const depth = { home: 0, screening: 0, exercises: 0, codes: 0, region: 1, plan: 2 }[S.view] ?? 0;
+  const back = depth < lastDepth;
+  lastDepth = depth;
+  const swap = () => {
+    render(); window.scrollTo(0, 0);
+    const view = $("#view");
+    view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter");
+    if (morphFrom) { const hero = view.querySelector(".rhero, .chero, .libhero"); if (hero) hero.style.viewTransitionName = "morph"; }
+    if (S.jump) { const el = document.getElementById("ex-" + S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
+  };
+  const from = morphFrom; morphFrom = null;
+  if (!firstRoute && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.dataset.dir = back ? "back" : "fwd";
+    if (from) from.style.viewTransitionName = "morph";
+    const vt = document.startViewTransition(swap);
+    vt.ready.catch(() => {});
+    vt.finished.catch(() => {}).finally(() => { document.querySelectorAll("[style*='view-transition-name']").forEach((el) => (el.style.viewTransitionName = "")); });
+  } else swap();
+  firstRoute = false;
 }
+// page-change animation state: the tile or card that was clicked grows into the next page's header
+let morphFrom = null, lastDepth = 0, firstRoute = true;
 
 // ---------- copy ----------
 async function copyText(text, btn) {
@@ -390,13 +409,14 @@ async function copyText(text, btn) {
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 1600); }
 
 // re-render without losing the scroll position
-function update() { const y = window.scrollY; render(); window.scrollTo(0, y); }
+function update() { const y = window.scrollY; $("#view").classList.remove("enter"); render(); window.scrollTo(0, y); }
 
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
   if (!t) return;
+  if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
   if (t.dataset.id) return go(`#/c/${t.dataset.id}`);
   if (t.dataset.go) return go(t.dataset.go === "home" ? "#/" : `#/${t.dataset.go}`);
   if (t.dataset.region) return go(`#/r/${encodeURIComponent(t.dataset.region)}`);
