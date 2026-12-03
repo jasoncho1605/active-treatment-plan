@@ -59,6 +59,10 @@ function verdict(cols, pid) {
   v.empty = !v.for.length && !v.against.length && !v.unclear.length;
   v.code = v.empty ? null : (v.for.length && !v.against.length && !v.unclear.length) ? "S" : (v.against.length && !v.for.length) ? "X" : "M";
   v.summary = [v.for.length && `${v.for.length} for`, v.against.length && `${v.against.length} against`, v.unclear.length && `${v.unclear.length} unclear`].filter(Boolean).join(", ");
+  const refs = (n) => n === 1 ? "1 Parker reference" : `${n} Parker references`;
+  v.plain = v.empty ? "" : v.code === "S" ? `${refs(v.for.length)} ${v.for.length === 1 ? "recommends" : "recommend"} it`
+    : (v.against.length && !v.for.length && !v.unclear.length) ? `${refs(v.against.length)} ${v.against.length === 1 ? "advises" : "advise"} against it`
+    : "Parker references: " + [v.for.length && `${v.for.length} recommend it`, v.against.length && `${v.against.length} advise against`, v.unclear.length && `${v.unclear.length} unclear`].filter(Boolean).join(", ");
   return v;
 }
 const TAGTEXT = { S: "Supported", M: "Mixed", X: "Not recommended", C: "Clinical practice" };
@@ -223,12 +227,12 @@ function optHTML(p, o) {
   const open = S.open.has(o.key);
   const cpt = billing(o.col).replace("*", "");
   const [k, st] = statusOf(o);
-  let h = `<div class="opt ${open ? "open" : ""}"><div class="opt-main" data-open="${o.key}"><span><div class="t">${esc(o.title)}</div><div class="s">${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}<span>${esc(o.detail)}</span>${o.v.summary ? `<span>Parker: ${esc(o.v.summary)}</span>` : ""}${billing(o.col).endsWith("*") ? "<span>Billable Items</span>" : ""}</div></span><span class="status ${k}">${st}</span><button class="caret" type="button" aria-label="${open ? "Hide" : "Show"} details" aria-expanded="${open}">›</button></div>`;
+  let h = `<div class="opt ${open ? "open" : ""}"><div class="opt-main" data-open="${o.key}"><span><div class="t">${esc(o.title)}</div><div class="s">${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}<span>${esc(o.detail)}</span>${o.v.plain ? `<span>${esc(o.v.plain)}</span>` : ""}${billing(o.col).endsWith("*") ? "<span>Billable Items</span>" : ""}</div></span><span class="status ${k}">${st}</span><button class="caret" type="button" aria-label="${open ? "Hide" : "Show"} details" aria-expanded="${open}">›</button></div>`;
   if (!open) return h + `</div>`;
   h += `<div class="detail">`;
   if (o.key === "exercise") {
     const ph = p.phases[S.level];
-    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div>`;
+    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn(ph.exercises.map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
     ph.exercises.forEach((ex) => {
       h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
     });
@@ -239,7 +243,7 @@ function optHTML(p, o) {
     if (o.key === "adjust") h += `<div class="warn">${p.region === "Neck and upper back" ? "Before cervical manipulation: screen for cervical arterial dysfunction and instability, and get informed consent." : "Before manipulation: rule out fracture, instability, bone weakening disease and anticoagulant use. Get informed consent."}</div>`;
     o.items.forEach((it) => {
       const code = itemCode(p, it);
-      h += `<div class="item ${code === "X" ? "x" : ""}"><span><div class="nm">${esc(it.name)}</div><div class="cue">${esc(it.detail)}${it.ref ? ` [${it.ref}]` : ""}</div></span><span class="mini ${code}">${TAGTEXT[code] || code}</span></div>`;
+      h += `<div class="item ${code === "X" ? "x" : ""}"><span><div class="nm">${esc(it.name)}</div><div class="cue">${esc(it.detail)}</div>${it.ref && p.sources[it.ref - 1] ? `<div class="isrc">${p.sources[it.ref - 1].url ? `<a href="${esc(p.sources[it.ref - 1].url)}" target="_blank" rel="noopener">${esc(p.sources[it.ref - 1].cite)} ↗</a>` : esc(p.sources[it.ref - 1].cite)}</div>` : ""}</span><span class="mini ${code}">${TAGTEXT[code] || code}</span></div>`;
     });
   } else h += `<div class="note" style="margin-top:0">No specific technique listed for this condition. See Parker University's guidance below.</div>`;
   const refs = o.col ? schoolRows(p.id).filter((r) => r.marks[o.col]) : [];
@@ -248,11 +252,11 @@ function optHTML(p, o) {
 }
 
 function doseHTML(dose) {
-  const m = dose.match(/^(\d+)\s*x\s*(\d+(?:\s*to\s*\d+)?)\s*(sec|min|s\b)?/i);
-  if (!m) return `<span class="dose"><small>${esc(dose)}</small></span>`;
-  const reps = m[2].replace(/\s*to\s*/, "–") + (m[3] ? (m[3].toLowerCase().startsWith("m") ? " min" : " s") : "");
-  const rest = dose.slice(m[0].length).replace(/^[,\s]+/, "");
-  return `<span class="dose">${m[1]} × ${esc(reps)}${rest ? `<small>${esc(rest)}</small>` : ""}</span>`;
+  const f = setsReps(dose);
+  if (f === dose && !/^\d+\s*x/i.test(dose)) return `<span class="dose"><small>${esc(dose)}</small></span>`;
+  const m = f.match(/^(\d+ sets \/ [^,]+?)(?:,\s*(.*))?$/);
+  if (!m) return `<span class="dose"><small>${esc(f)}</small></span>`;
+  return `<span class="dose">${esc(m[1])}${m[2] ? `<small>${esc(m[2])}</small>` : ""}</span>`;
 }
 
 function infosHTML(p) {
@@ -437,7 +441,7 @@ async function copyText(text, btn) {
   try { await navigator.clipboard.writeText(text); }
   catch { const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
   toast("Copied");
-  if (btn && btn.classList.contains("copy")) { btn.textContent = "Copied"; btn.classList.add("done"); setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); }, 1400); }
+  if (btn && btn.classList.contains("copy")) { const was = btn.dataset.label || (btn.dataset.label = btn.textContent); btn.textContent = "Copied"; btn.classList.add("done"); setTimeout(() => { btn.textContent = was; btn.classList.remove("done"); }, 1400); }
 }
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 1600); }
 
