@@ -534,6 +534,12 @@
          "name": "Milgram's",
          "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg.",
          "also": "Can also test for lumbar myelopathy: electric shock-like pain down both lower extremities."
+        },
+        {
+         "name": "Slump test",
+         "positive": "Reproduction of radiating symptoms.",
+         "video": "https://vimeo.com/740779137/b73e4082f6",
+         "also": "Classic for: Lumbar radiculopathy. Can be used for neurodynamic assessment."
         }
        ],
        "protocols": [
@@ -670,12 +676,6 @@
          "name": "Bragard's sign",
          "positive": "Reproduction of radiating symptoms.",
          "video": "https://vimeo.com/740909201/1d014f3e42",
-         "also": "Classic for: Lumbar radiculopathy. Can be used for neurodynamic assessment."
-        },
-        {
-         "name": "Slump Test",
-         "positive": "Reproduction of radiating symptoms.",
-         "video": "https://vimeo.com/740779137/b73e4082f6",
          "also": "Classic for: Lumbar radiculopathy. Can be used for neurodynamic assessment."
         },
         {
