@@ -473,10 +473,11 @@ window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
 
+const DATA_V = 26; // bump with the ?v= in index.html so browsers fetch new data
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");
-  const [protocols, school, icd, codes, move, training, exam, safety] = await Promise.all(["protocols", "school", "icd", "codes", "school_movement", "training", "exam", "safety"].map((n) => fetch(`data/${n}.json`).then((r) => r.json())));
+  const [protocols, school, icd, codes, move, training, exam, safety] = await Promise.all(["protocols", "school", "icd", "codes", "school_movement", "training", "exam", "safety"].map((n) => fetch(`data/${n}.json?v=${DATA_V}`).then((r) => r.json())));
   D.protocols = protocols; D.school = school.rows; D.icd = icd; D.codes = codes; D.move = move; D.training = training; indexTraining(); examLoad(exam, safety);
   route();
 })();
