@@ -59,11 +59,12 @@ function renderExam() {
   const picked = X.topic.get(S.topic)?.b === b ? X.topic.get(S.topic) : null;
   if (picked) S.xgroup = picked.g.id;
   const grp = b.groups.find((g) => g.id === S.xgroup) || null;
+  if (!picked && !grp && !(S.xq || "").trim()) return renderExamTiles(b);
   const sel = picked ? picked.t : (grp || b.groups[0]).topics[0];
   const f = (S.xq || "").trim().toLowerCase();
   const match = (t) => !f || t.title.toLowerCase().includes(f) || t.tests.some((x) => x.name.toLowerCase().includes(f) || (x.aka || "").toLowerCase().includes(f));
   let h = `<section class="libhero xhero wrap"><h1 class="disp">${esc(b.title)}</h1><p>${b.id === "ortho" ? "Every condition and special test from your orthopedics lab: what it is, how it presents and what a positive test looks like." : "Every exam from your neurology lab: nerve roots, cord syndromes, entrapments, cranial nerves and coordination, with how to do each test."}</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(b.source)}</div>
-  <div class="chips" role="group" aria-label="Choose a region"><button class="chip" data-xgroup="" aria-pressed="${!grp}" type="button">All</button>${b.groups.map((g) => { const c = XREGION[g.id] ? regionOf(XREGION[g.id])[2] : ""; return `<button class="chip" data-xgroup="${g.id}" aria-pressed="${grp && grp.id === g.id}" type="button">${c ? `<span class="cdot" style="background:${c}"></span>` : ""}${esc(g.title)}</button>`; }).join("")}</div></section>`;
+  <div class="chips" role="group" aria-label="Choose a region"><button class="chip" data-xgroup="" type="button">‹ All regions</button>${b.groups.map((g) => { const c = XREGION[g.id] ? regionOf(XREGION[g.id])[2] : ""; return `<button class="chip" data-xgroup="${g.id}" aria-pressed="${grp && grp.id === g.id}" type="button">${c ? `<span class="cdot" style="background:${c}"></span>` : ""}${esc(g.title)}</button>`; }).join("")}</div></section>`;
   h += `<div class="wrap xwork"><aside class="xside"><input class="xfilter" id="xq" type="search" placeholder="Filter, e.g. Spurling" value="${esc(S.xq || "")}" aria-label="Filter topics and tests">`;
   for (const g of b.groups) {
     if (grp && g.id !== grp.id && !f) continue;
@@ -73,6 +74,17 @@ function renderExam() {
   h += `</aside><article class="xmain">${topicHTML(sel, b)}</article></div>`;
   $("#view").innerHTML = h;
   if (S.xfocus) { const q = $("#xq"); q.focus(); q.setSelectionRange(q.value.length, q.value.length); S.xfocus = false; }
+}
+// landing: one tile per region, like the home page
+const TILE_SHADE = { "o-thoracic": "#7C8CFF", "o-plexus": "#8FD3FF", "o-wrist": "#FFA8CE" };
+const NEURO_TILE = ["#4DA3FF", "#22C3E6", "#B98CFF", "#FF7EB6", "#3DDC84", "#FFD60A", "#FF7A2E"];
+function renderExamTiles(b) {
+  let h = `<section class="libhero xhero wrap"><h1 class="disp">${esc(b.title)}</h1><p>${b.id === "ortho" ? "Pick a region to see its conditions and special tests." : "Pick a section to see its exams."}</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(b.source)}</div></section>`;
+  h += `<section class="sect wrap" style="padding-top:28px;padding-bottom:96px"><div class="tilegrid">${b.groups.map((g, i) => {
+    const c = TILE_SHADE[g.id] || (XREGION[g.id] ? regionOf(XREGION[g.id])[2] : NEURO_TILE[i % NEURO_TILE.length]);
+    return `<button class="rtile" style="background:${c}" data-xgroup="${g.id}" type="button"><span class="n"></span><span class="t">${esc(g.title)}</span></button>`;
+  }).join("")}</div></section>`;
+  $("#view").innerHTML = h;
 }
 function topicHTML(t, b) {
   const g = X.topic.get(t.id).g;
