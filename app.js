@@ -43,7 +43,7 @@ function columnsFor(name) {
 }
 
 const D = { protocols: [], school: [], icd: {}, codes: null, move: { assessments: [], exercises: [] } };
-const S = { book: "ortho", topic: "", therapy: "", xq: "", view: "home", region: null, id: null, side: "", level: 0, open: new Set(), result: new Map(), filter: "", jump: "" };
+const S = { xgroup: "", book: "ortho", topic: "", therapy: "", xq: "", view: "home", region: null, id: null, side: "", level: 0, open: new Set(), result: new Map(), filter: "", jump: "" };
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -419,7 +419,7 @@ function route() {
   else if (kind === "training") S.view = "training";
   else if (kind === "screening" || kind === "exercises") { if (S.view !== kind) S.filter = ""; S.view = kind; }
   else if (kind === "codes") S.view = "codes";
-  else if (kind === "ortho" || kind === "neuro") { S.view = "exam"; if (S.book !== kind) S.xq = ""; S.book = kind; S.topic = X.topic.has(a) ? a : ""; }
+  else if (kind === "ortho" || kind === "neuro") { S.view = "exam"; if (S.book !== kind) { S.xq = ""; S.xgroup = ""; } S.book = kind; S.topic = X.topic.has(a) ? a : ""; if (!S.topic) S.xgroup = ""; }
   else if (kind === "flags") { S.view = "flags"; S.therapy = a; }
   else S.view = "home";
   const depth = { home: 0, screening: 0, exercises: 0, codes: 0, exam: 0, flags: S.therapy ? 1 : 0, region: 1, plan: 2 }[S.view] ?? 0;
@@ -460,9 +460,10 @@ function update() { const y = window.scrollY; $("#view").classList.remove("enter
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
+  const t = e.target.closest("[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
   if (!t) return;
   if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
+  if (t.dataset.xgroup !== undefined) { S.xgroup = t.dataset.xgroup; S.xq = ""; const g = X.books.find((b) => b.id === S.book).groups.find((g) => g.id === S.xgroup); return go(`#/${S.book}${g ? "/" + g.topics[0].id : ""}`); }
   if (t.dataset.topic) { const bk = t.dataset.book || S.book; return go(`#/${bk}/${t.dataset.topic}`); }
   if (t.dataset.therapy !== undefined) return go(t.dataset.therapy ? `#/flags/${t.dataset.therapy}` : "#/flags");
   if (t.dataset.ladder) { S.jump = "ld-" + t.dataset.ladder; return go("#/training"); }

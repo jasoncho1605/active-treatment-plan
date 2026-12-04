@@ -5,6 +5,10 @@ function examLoad(exam, safety) {
   X.books = exam.books; X.safety = safety;
   for (const b of X.books) for (const g of b.groups) for (const t of g.topics) X.topic.set(t.id, { t, b, g });
 }
+// lab manual sections shown with the matching body region colour
+const XREGION = { "o-cervical": "Neck and upper back", "o-thoracic": "Neck and upper back", "o-plexus": "Neck and upper back",
+  "o-lumbar": "Low back", "o-shoulder": "Shoulder", "o-elbow": "Elbow, wrist and hand", "o-wrist": "Elbow, wrist and hand",
+  "o-hip": "Hip and thigh", "o-knee": "Knee", "o-ankle": "Lower leg, ankle and foot" };
 const LV_COLOR = { A: "X", B: "M", C: "B", D: "N" };
 function examTopicsFor(pid) { const out = []; for (const { t, b } of X.topic.values()) if (t.protocols.includes(pid)) out.push({ t, b }); return out; }
 function therapyFor(key) {
@@ -52,12 +56,17 @@ function testsCopy(t) {
 function renderExam() {
   setRegion(null);
   const b = X.books.find((x) => x.id === S.book) || X.books[0];
-  const sel = X.topic.get(S.topic)?.b === b ? X.topic.get(S.topic).t : b.groups[0].topics[0];
+  const picked = X.topic.get(S.topic)?.b === b ? X.topic.get(S.topic) : null;
+  if (picked) S.xgroup = picked.g.id;
+  const grp = b.groups.find((g) => g.id === S.xgroup) || null;
+  const sel = picked ? picked.t : (grp || b.groups[0]).topics[0];
   const f = (S.xq || "").trim().toLowerCase();
   const match = (t) => !f || t.title.toLowerCase().includes(f) || t.tests.some((x) => x.name.toLowerCase().includes(f) || (x.aka || "").toLowerCase().includes(f));
-  let h = `<section class="libhero xhero wrap"><h1 class="disp">${esc(b.title)}</h1><p>${b.id === "ortho" ? "Every condition and special test from your orthopedics lab: what it is, how it presents and what a positive test looks like." : "Every exam from your neurology lab: nerve roots, cord syndromes, entrapments, cranial nerves and coordination, with how to do each test."}</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(b.source)}</div></section>`;
+  let h = `<section class="libhero xhero wrap"><h1 class="disp">${esc(b.title)}</h1><p>${b.id === "ortho" ? "Every condition and special test from your orthopedics lab: what it is, how it presents and what a positive test looks like." : "Every exam from your neurology lab: nerve roots, cord syndromes, entrapments, cranial nerves and coordination, with how to do each test."}</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(b.source)}</div>
+  <div class="chips" role="group" aria-label="Choose a region"><button class="chip" data-xgroup="" aria-pressed="${!grp}" type="button">All</button>${b.groups.map((g) => { const c = XREGION[g.id] ? regionOf(XREGION[g.id])[2] : ""; return `<button class="chip" data-xgroup="${g.id}" aria-pressed="${grp && grp.id === g.id}" type="button">${c ? `<span class="cdot" style="background:${c}"></span>` : ""}${esc(g.title)}</button>`; }).join("")}</div></section>`;
   h += `<div class="wrap xwork"><aside class="xside"><input class="xfilter" id="xq" type="search" placeholder="Filter, e.g. Spurling" value="${esc(S.xq || "")}" aria-label="Filter topics and tests">`;
   for (const g of b.groups) {
+    if (grp && g.id !== grp.id && !f) continue;
     const list = g.topics.filter(match); if (!list.length) continue;
     h += `<div class="xg">${esc(g.title)}</div>${list.map((t) => `<button class="xlink" data-topic="${t.id}" aria-current="${t.id === sel.id}" type="button">${esc(t.title)}${t.refer ? `<span class="refer">Refer</span>` : ""}</button>`).join("")}`;
   }
