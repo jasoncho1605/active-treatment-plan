@@ -38,7 +38,7 @@ function blockHTML(bk) {
   return h + `</div>`;
 }
 function testHTML(x) {
-  let h = `<div class="xtest"><div class="xt-h"><b>${esc(x.name)}</b>${x.aka ? `<span class="aka">Also called ${esc(x.aka)}</span>` : ""}</div>`;
+  let h = `<div class="xtest"><div class="xt-h"><b>${esc(x.name)}</b>${x.aka ? `<span class="aka">Also called ${esc(x.aka)}</span>` : ""}${x.video ? `<a class="vid sm" href="${esc(x.video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}</div>`;
   if (x.steps) h += x.steps.length > 1 ? ol(x.steps) : `<p>${esc(x.steps[0])}</p>`;
   const row = (k, v, c) => `<div class="xf"><span class="mini ${c}">${k}</span><span>${esc(v)}</span></div>`;
   if (x.positive) h += row("Positive", x.positive, "X");
@@ -69,7 +69,7 @@ function renderExam() {
   for (const g of b.groups) {
     if (grp && g.id !== grp.id && !f) continue;
     const list = g.topics.filter(match); if (!list.length) continue;
-    h += `<div class="xg">${esc(g.title)}</div>${list.map((t) => `<button class="xlink" data-topic="${t.id}" aria-current="${t.id === sel.id}" type="button">${esc(t.title)}${t.refer ? `<span class="refer">Refer</span>` : ""}</button>`).join("")}`;
+    h += `<div class="xg">${esc(g.title)}</div>${list.map((t) => `<button class="xlink" data-topic="${t.id}" aria-current="${t.id === sel.id}" type="button">${esc(t.title)}${t.refer ? `<span class="refer">Refer</span>` : ""}${t.tests.some((x) => x.video) ? `<span class="vdot" title="Has class videos">▶</span>` : ""}</button>`).join("")}`;
   }
   h += `</aside><article class="xmain">${topicHTML(sel, b)}</article></div>`;
   $("#view").innerHTML = h;
@@ -92,6 +92,7 @@ function topicHTML(t, b) {
   if (g.intro && g.topics[0].id === t.id) h += `<p class="xintro">${esc(g.intro)}</p>`;
   if (t.refer) h += `<div class="xrefer"><b>Refer</b>${esc(t.refer)}</div>`;
   h += t.blocks.map(blockHTML).join("");
+  if (t.source) h += `<div class="srcline note"><span class="schooltag">Parker University</span> ${esc(t.source)}</div>`;
   if (t.tests.length) h += `<div class="xtests-h"><div class="eyebrow">${b.id === "ortho" ? "Special tests" : "Exam"}</div>${copyBtn(testsCopy(t), "tests").replace(">Copy<", ">Copy tests<")}</div>${t.tests.map(testHTML).join("")}`;
   const plans = t.protocols.map((id) => D.protocols.find((p) => p.id === id)).filter(Boolean);
   if (plans.length) h += `<div class="eyebrow" style="margin-top:28px">Treatment plans</div><div class="group">${plans.map((p) => `<button class="crow" data-id="${p.id}" type="button"><span><div class="nm">${esc(p.name)}</div><div class="sub">${esc(regionOf(p.region)[1])}</div></span><span></span>${chev}</button>`).join("")}</div>`;

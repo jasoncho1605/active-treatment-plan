@@ -146,7 +146,7 @@ const chev = `<span class="chev" aria-hidden="true">›</span>`;
 function statusOf(o) { const k = o.v.code || "N"; return [k, { S: "Supported", M: "Mixed", X: "Avoid", N: "Not rated" }[k]]; }
 
 function navState() {
-  const map = { home: "home", region: "home", plan: "home", screening: "screening", exercises: "exercises", training: "training", codes: "codes", flags: "flags", exam: S.book };
+  const map = { home: "home", region: "home", plan: "home", screening: "screening", exercises: "exercises", training: "training", codes: "codes", flags: "flags", exam: S.book, practice: "practice" };
   document.querySelectorAll(".gn-links button").forEach((b) => b.setAttribute("aria-current", b.dataset.go === map[S.view] ? "page" : "false"));
 }
 
@@ -154,7 +154,7 @@ function render() {
   navState();
   $("#subnav").innerHTML = "";
   COPIES.length = 0;
-  const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, training: renderTraining, codes: renderCodes, exam: renderExam, flags: renderFlags }[S.view] || renderHome;
+  const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, training: renderTraining, codes: renderCodes, exam: renderExam, flags: renderFlags, practice: renderPractice }[S.view] || renderHome;
   f();
 }
 
@@ -388,8 +388,9 @@ function route() {
   else if (kind === "codes") S.view = "codes";
   else if (kind === "ortho" || kind === "neuro") { S.view = "exam"; if (S.book !== kind) { S.xq = ""; S.xgroup = ""; } S.book = kind; S.topic = X.topic.has(a) ? a : ""; if (!S.topic) S.xgroup = ""; }
   else if (kind === "flags") { S.view = "flags"; S.therapy = a; }
+  else if (kind === "practice") S.view = "practice";
   else S.view = "home";
-  const depth = { home: 0, screening: 0, exercises: 0, codes: 0, exam: 0, flags: S.therapy ? 1 : 0, region: 1, plan: 2 }[S.view] ?? 0;
+  const depth = { home: 0, screening: 0, exercises: 0, codes: 0, exam: 0, practice: 0, flags: S.therapy ? 1 : 0, region: 1, plan: 2 }[S.view] ?? 0;
   const back = depth < lastDepth;
   lastDepth = depth;
   const swap = () => {

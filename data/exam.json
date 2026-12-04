@@ -44,24 +44,29 @@
         },
         {
          "name": "Spurling's A",
-         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm.",
+         "video": "https://vimeo.com/742305433/2738bca039"
         },
         {
          "name": "Spurling's B",
-         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm.",
+         "video": "https://vimeo.com/742305433/2738bca039"
         },
         {
          "name": "Cervical distraction",
-         "positive": "Alleviation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+         "positive": "Alleviation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm.",
+         "video": "https://vimeo.com/739756238/9a87c5cf64"
         },
         {
          "name": "Shoulder abduction test",
          "aka": "Bakody's",
-         "positive": "Alleviation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+         "positive": "Alleviation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm.",
+         "video": "https://vimeo.com/739756589/657f72bec1"
         },
         {
          "name": "Arm squeeze test",
-         "positive": "Squeezing the arm is 3 or more points higher on the pain scale than palpation of the subacromial space and AC joint."
+         "positive": "Squeezing the arm is 3 or more points higher on the pain scale than palpation of the subacromial space and AC joint.",
+         "video": "https://vimeo.com/742316210/8ac117728f"
         }
        ],
        "protocols": [
@@ -84,7 +89,8 @@
        "tests": [
         {
          "name": "Lhermitte's",
-         "positive": "A shock-like or electric pain shooting down the arms bilaterally."
+         "positive": "A shock-like or electric pain shooting down the arms bilaterally.",
+         "video": "https://vimeo.com/739756446/018a043a86"
         }
        ],
        "protocols": [
@@ -113,7 +119,8 @@
        "tests": [
         {
          "name": "O'Donoghue maneuver",
-         "positive": "Recreation of localized neck pain. Pain during passive movement indicates ligamentous injury; pain during active resisted movement indicates tendon or muscle injury."
+         "positive": "Recreation of localized neck pain. Pain during passive movement indicates ligamentous injury; pain during active resisted movement indicates tendon or muscle injury.",
+         "video": "https://vimeo.com/739756637/3d4a863c98"
         },
         {
          "name": "Soto-Hall",
@@ -149,15 +156,18 @@
        "tests": [
         {
          "name": "Brudzinski's",
-         "positive": "Patient bends the knees in response to pain caused by neck flexion."
+         "positive": "Patient bends the knees in response to pain caused by neck flexion.",
+         "video": "https://vimeo.com/739756880/6799c2431e"
         },
         {
          "name": "Kernig's",
-         "positive": "Patient extends the neck in response to pain caused by extension of the knee."
+         "positive": "Patient extends the neck in response to pain caused by extension of the knee.",
+         "video": "https://vimeo.com/739756880/6799c2431e"
         },
         {
          "name": "Amoss's sign",
-         "positive": "Patient finds a supported position (Hoyne or tripod)."
+         "positive": "Patient finds a supported position (Hoyne or tripod).",
+         "video": "https://vimeo.com/742339539/a001cd492b"
         }
        ],
        "protocols": [
@@ -194,13 +204,45 @@
        "tests": [
         {
          "name": "Sharp-Purser",
-         "positive": "A shift or clunk, with reduction of spinal cord symptoms."
+         "positive": "A shift or clunk, with reduction of spinal cord symptoms.",
+         "video": "https://vimeo.com/739756747/feaf30d04d"
         }
        ],
        "protocols": [
         "cfracture"
        ],
        "refer": "Prompt referral. Instability may compromise the spinal cord."
+      },
+      {
+       "id": "o-cervical-videos",
+       "title": "More tests from the class videos",
+       "blocks": [
+        {
+         "text": "These tests are on Parker's orthopedic exam video page but are not written up in the lab manual. Findings are in the video page's own words.",
+         "heading": "Not in the lab manual"
+        }
+       ],
+       "tests": [
+        {
+         "name": "ULTT / ULNT (upper limb tension test)",
+         "positive": "Reproduction of radiating symptoms.",
+         "video": "https://vimeo.com/739756315/8e65f91132",
+         "also": "Classic for: Cervical Radiculopathy. Can be used for neurodynamic assessment."
+        },
+        {
+         "name": "Valsalva",
+         "positive": "Reproduction of radiating symptoms.",
+         "video": "https://vimeo.com/742310432/b79c8e01b8",
+         "also": "Classic for: Radiculopathy."
+        },
+        {
+         "name": "Cluster of Wainner (cervical radiculopathy)",
+         "positive": "1) ULTT 2) Cervical Distraction 3) Spurling's A 4) Cervical Rotation <60 degrees. Clinical Prediction Rule: 3 of 4 = +Likelihood ratio (LR) of 6, 4 of 4 = +LR 30. This cluster rules in the presence of cervical radiculopathy.",
+         "video": "https://vimeo.com/743152810/a187b6a832"
+        }
+       ],
+       "protocols": [],
+       "source": "Parker Success Academy, Evidence Based Orthopedic Examinations (Parker University with Prof. Chad Cook, PT, PhD)"
       }
      ]
     },
@@ -238,7 +280,8 @@
         {
          "name": "Adam's forward bend",
          "aka": "Adam's sign",
-         "positive": "Noticeable rib hump when bent forward."
+         "positive": "Noticeable rib hump when bent forward.",
+         "video": "https://vimeo.com/739757513/634a38a6fe"
         }
        ],
        "protocols": [
@@ -271,7 +314,8 @@
        "tests": [
         {
          "name": "Chest expansion test",
-         "positive": "6 cm or less of chest expansion on full inspiration."
+         "positive": "6 cm or less of chest expansion on full inspiration.",
+         "video": "https://vimeo.com/739757593/160efad281"
         },
         {
          "name": "Schober's test",
@@ -317,7 +361,8 @@
        "tests": [
         {
          "name": "Schepelmann's test",
-         "positive": "Neurogenic pain on the concave side indicates intercostal neuritis. Dull or aching pain on the convex side indicates intercostal muscle strain."
+         "positive": "Neurogenic pain on the concave side indicates intercostal neuritis. Dull or aching pain on the convex side indicates intercostal muscle strain.",
+         "video": "https://vimeo.com/742342070/510d168f50"
         }
        ],
        "protocols": [
@@ -349,12 +394,14 @@
         {
          "name": "Sternal compression",
          "positive": "Localized sharp pain under your hand with pressure on the anterior chest.",
-         "note": "Costochondritis"
+         "note": "Costochondritis",
+         "video": "https://vimeo.com/739757719/755ae72fa0"
         },
         {
          "name": "Rib compression",
          "positive": "Sharp localized pain under your hand when lateral to medial pressure is applied to the rib cage.",
-         "note": "Rib fracture"
+         "note": "Rib fracture",
+         "video": "https://vimeo.com/739757719/755ae72fa0"
         }
        ],
        "protocols": [
@@ -388,17 +435,38 @@
        "tests": [
         {
          "name": "Thoracic compression",
-         "positive": "Reproduction of symptoms."
+         "positive": "Reproduction of symptoms.",
+         "video": "https://vimeo.com/742346187/6368165745"
         },
         {
          "name": "Spinal percussion",
-         "positive": "Reproduction of symptoms."
+         "positive": "Reproduction of symptoms.",
+         "video": "https://vimeo.com/739757937/eaffa3b255"
         }
        ],
        "protocols": [
         "compfx"
        ],
        "refer": "Neurological deficits (weakness, numbness, bowel or bladder change) suggest instability and need urgent evaluation."
+      },
+      {
+       "id": "o-thoracic-videos",
+       "title": "More tests from the class videos",
+       "blocks": [
+        {
+         "text": "These tests are on Parker's orthopedic exam video page but are not written up in the lab manual. Findings are in the video page's own words.",
+         "heading": "Not in the lab manual"
+        }
+       ],
+       "tests": [
+        {
+         "name": "Prone Extension Test",
+         "positive": "Structural kyphosis with limited movement/change versus functional kyphosis that would have extension and mobility.",
+         "video": "https://vimeo.com/742351413/f19d6aa8aa"
+        }
+       ],
+       "protocols": [],
+       "source": "Parker Success Academy, Evidence Based Orthopedic Examinations (Parker University with Prof. Chad Cook, PT, PhD)"
       }
      ]
     },
@@ -440,12 +508,14 @@
          "name": "Passive straight leg raise",
          "aka": "Lasègue",
          "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg when raised.",
-         "note": "Bragard's: dorsiflex the foot. Sicard's: dorsiflex the big toe."
+         "note": "Bragard's: dorsiflex the foot. Sicard's: dorsiflex the big toe.",
+         "video": "https://vimeo.com/742703435/862cd1d544"
         },
         {
          "name": "Well leg raise",
          "aka": "Crossed SLR, Fajersztajn's",
-         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg when the opposite leg is raised."
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg when the opposite leg is raised.",
+         "video": "https://vimeo.com/740763341/0a2c211a8a"
         },
         {
          "name": "Bechterew's",
@@ -500,11 +570,13 @@
        "tests": [
         {
          "name": "Seated piriformis test",
-         "positive": "Localized achy pain at the sciatic notch and/or sharp, shooting pain with numbness, burning and tingling down the affected leg."
+         "positive": "Localized achy pain at the sciatic notch and/or sharp, shooting pain with numbness, burning and tingling down the affected leg.",
+         "video": "https://vimeo.com/740852991/e294ee7390"
         },
         {
          "name": "Active piriformis test",
-         "positive": "Deep gluteal pain and/or sharp, shooting pain with numbness, burning and tingling down the affected leg."
+         "positive": "Deep gluteal pain and/or sharp, shooting pain with numbness, burning and tingling down the affected leg.",
+         "video": "https://vimeo.com/740861212/c4a8e33f46"
         }
        ],
        "protocols": [
@@ -541,7 +613,8 @@
         {
          "name": "Spring test",
          "positive": "Symptom reproduction and stiffness.",
-         "note": "Facet lesions: just lateral to the spinous. Costotransverse joint: two finger widths from the spinous."
+         "note": "Facet lesions: just lateral to the spinous. Costotransverse joint: two finger widths from the spinous.",
+         "video": "https://vimeo.com/739757838/7bc3dc64c2"
         }
        ],
        "protocols": [
@@ -574,13 +647,55 @@
         },
         {
          "name": "Passive lumbar extension",
-         "positive": "Localized pain specific to the involved segment."
+         "positive": "Localized pain specific to the involved segment.",
+         "video": "https://vimeo.com/740803225/16ad0d61e9"
         }
        ],
        "protocols": [
         "spondy",
         "dspondy"
        ]
+      },
+      {
+       "id": "o-lumbar-videos",
+       "title": "More tests from the class videos",
+       "blocks": [
+        {
+         "text": "These tests are on Parker's orthopedic exam video page but are not written up in the lab manual. Findings are in the video page's own words.",
+         "heading": "Not in the lab manual"
+        }
+       ],
+       "tests": [
+        {
+         "name": "Bragard's sign",
+         "positive": "Reproduction of radiating symptoms.",
+         "video": "https://vimeo.com/740909201/1d014f3e42",
+         "also": "Classic for: Lumbar radiculopathy. Can be used for neurodynamic assessment."
+        },
+        {
+         "name": "Slump Test",
+         "positive": "Reproduction of radiating symptoms.",
+         "video": "https://vimeo.com/740779137/b73e4082f6",
+         "also": "Classic for: Lumbar radiculopathy. Can be used for neurodynamic assessment."
+        },
+        {
+         "name": "Prone Instability Test",
+         "positive": "Lumbopelvic stability evaluation to determine need for supportive intervention(s) if pain reproduced when in flexion and reduced when legs lifted ~6\" off ground.",
+         "video": "https://vimeo.com/740786483/bf9cb1e226"
+        },
+        {
+         "name": "Prone Hip Extension",
+         "positive": "Evaluation to determine need for supportive intervention(s) if asymmetrical muscle activity and/or lack of activity within lumbar spine.",
+         "video": "https://vimeo.com/740810225/26a8c2384f"
+        },
+        {
+         "name": "Lumbar Stenosis Clinical Prediction Rule",
+         "positive": "Patient presents with 1) bilateral symptoms 2) leg pain > back pain 3) pain with walking/standing 4) pain relief when sitting 5) >48 years of age. 4/5+ = +Likelihood ratio of 5, 1 or fewer can rule out lumbar stenosis.",
+         "video": "https://vimeo.com/743166462/59cde579f8"
+        }
+       ],
+       "protocols": [],
+       "source": "Parker Success Academy, Evidence Based Orthopedic Examinations (Parker University with Prof. Chad Cook, PT, PhD)"
       }
      ]
     },
@@ -657,35 +772,42 @@
        "tests": [
         {
          "name": "Allen maneuver",
-         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm.",
+         "video": "https://vimeo.com/742327772/cad441307e"
         },
         {
          "name": "Adson's test",
-         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm.",
+         "video": "https://vimeo.com/742332312/b79cacee8c"
         },
         {
          "name": "Halstead's maneuver",
-         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm.",
+         "video": "https://vimeo.com/739757252/4cee72b8f5"
         },
         {
          "name": "Eden's",
          "aka": "Costoclavicular maneuver, military brace",
-         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm.",
+         "video": "https://vimeo.com/739757300/bc27c08448"
         },
         {
          "name": "Wright's hyperabduction test",
-         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm.",
+         "video": "https://vimeo.com/739757371/abe834c312"
         },
         {
          "name": "Roos test",
          "aka": "Elevated arm stress test (EAST)",
-         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm. Claw hand, or unable to finish the test."
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm. Claw hand, or unable to finish the test.",
+         "video": "https://vimeo.com/742337551/78e18e0851"
         },
         {
          "name": "Shoulder girdle passive elevation",
          "aka": "Cyriax release, thoracic distraction",
          "positive": "Paresthesia increases at first.",
-         "note": "Release phenomenon: numbness, burning and tingling increase as pressure comes off the subclavian neurovascular bundle and blood flow returns."
+         "note": "Release phenomenon: numbness, burning and tingling increase as pressure comes off the subclavian neurovascular bundle and blood flow returns.",
+         "video": "https://vimeo.com/739758090/eb2f308380"
         }
        ],
        "protocols": [
@@ -721,36 +843,42 @@
         {
          "name": "Apprehension test",
          "positive": "Apprehension, hypermobility, sharp pain in the anterior shoulder.",
-         "note": "Anterior"
+         "note": "Anterior",
+         "video": "https://vimeo.com/739759348/0f5c250197"
         },
         {
          "name": "Relocation",
          "positive": "Alleviation of apprehension, hypermobility and sharp anterior shoulder pain.",
-         "note": "Anterior"
+         "note": "Anterior",
+         "video": "https://vimeo.com/739759348/0f5c250197"
         },
         {
          "name": "Surprise test",
          "aka": "Anterior release",
          "positive": "Apprehension, hypermobility, sharp pain in the anterior shoulder.",
-         "note": "Anterior"
+         "note": "Anterior",
+         "video": "https://vimeo.com/739759348/0f5c250197"
         },
         {
          "name": "Load and shift test",
          "positive": "Hypermobility anteriorly and/or posteriorly.",
          "also": "Can also test for SLAP lesion: deep sharp pain in the GH joint.",
-         "note": "Posterior"
+         "note": "Posterior",
+         "video": "https://vimeo.com/739759218/80cd67f289"
         },
         {
          "name": "Jerk test",
          "positive": "Jerk or clunk as the humeral head subluxes posteriorly off the glenoid.",
          "also": "Can also test for SLAP lesion: deep sharp pain in the GH joint.",
-         "note": "Posterior"
+         "note": "Posterior",
+         "video": "https://vimeo.com/739759599/bceb4a3bb1"
         },
         {
          "name": "Kim test",
          "positive": "Clunk or posterior shoulder pain.",
          "also": "Can also test for SLAP lesion: deep sharp pain in the GH joint.",
-         "note": "Posterior"
+         "note": "Posterior",
+         "video": "https://vimeo.com/739759500/abb0ce2c4d"
         }
        ],
        "protocols": [
@@ -764,7 +892,8 @@
        "tests": [
         {
          "name": "Dugas test",
-         "positive": "Patient cannot lift the elbow from the chest or cannot lower the elbow to the chest."
+         "positive": "Patient cannot lift the elbow from the chest or cannot lower the elbow to the chest.",
+         "video": "https://vimeo.com/739759790/d02a9eb732"
         }
        ],
        "protocols": [
@@ -794,17 +923,20 @@
         {
          "name": "Kim II",
          "aka": "Biceps load test",
-         "positive": "Apprehension and/or deep pain."
+         "positive": "Apprehension and/or deep pain.",
+         "video": "https://vimeo.com/739759545/cf8861f1aa"
         },
         {
          "name": "O'Brien test",
          "aka": "Active compression test",
          "positive": "Increased deep or sharp pain with internal rotation, relieved with external rotation.",
-         "note": "Superior shoulder pain in the external rotation position can indicate AC joint pathology."
+         "note": "Superior shoulder pain in the external rotation position can indicate AC joint pathology.",
+         "video": "https://vimeo.com/739759093/b36540d025"
         },
         {
          "name": "Crank test",
-         "positive": "Clunk, click, shift or deep pain."
+         "positive": "Clunk, click, shift or deep pain.",
+         "video": "https://vimeo.com/739759430/d7c6b4152c"
         }
        ],
        "protocols": [
@@ -836,21 +968,25 @@
         {
          "name": "Yergason's test",
          "positive": "Tendon snapping out of the bicipital groove or localized dull achy pain.",
-         "also": "Can also test for SLAP lesion: deep sharp pain at the superior shoulder."
+         "also": "Can also test for SLAP lesion: deep sharp pain at the superior shoulder.",
+         "video": "https://vimeo.com/739756044/5a4bd4f761"
         },
         {
          "name": "Speed's test",
          "positive": "Dull achy pain in the bicipital groove and/or weakness.",
-         "also": "Can also test for SLAP lesion: deep sharp pain at the superior shoulder."
+         "also": "Can also test for SLAP lesion: deep sharp pain at the superior shoulder.",
+         "video": "https://vimeo.com/739758741/a354ac26e6"
         },
         {
          "name": "Transverse humeral ligament test",
-         "positive": "Snapping or dislocating of the biceps tendon from the groove, or dull achy pain."
+         "positive": "Snapping or dislocating of the biceps tendon from the groove, or dull achy pain.",
+         "video": "https://vimeo.com/739783035/25335397f3"
         },
         {
          "name": "Upper cut test",
          "positive": "Reproduction of pain in the bicipital groove.",
-         "note": "Biceps pathology"
+         "note": "Biceps pathology",
+         "video": "https://vimeo.com/739758813/4d67d84521"
         }
        ],
        "protocols": [
@@ -880,21 +1016,25 @@
        "tests": [
         {
          "name": "Hawkins-Kennedy test",
-         "positive": "Recreation of sharp localized pain to the subacromial space."
+         "positive": "Recreation of sharp localized pain to the subacromial space.",
+         "video": "https://vimeo.com/739758403/deba45c8e8"
         },
         {
          "name": "Neer's test",
-         "positive": "Recreation of sharp localized pain to the subacromial space."
+         "positive": "Recreation of sharp localized pain to the subacromial space.",
+         "video": "https://vimeo.com/739758504/a5843a1ae2"
         },
         {
          "name": "Painful arc test",
          "positive": "Pain between 60 and 120 degrees of shoulder abduction.",
-         "note": "Sharp superior shoulder pain between 170 and 180 degrees indicates AC joint pathology."
+         "note": "Sharp superior shoulder pain between 170 and 180 degrees indicates AC joint pathology.",
+         "video": "https://vimeo.com/739758259/d990b55b8f"
         },
         {
          "name": "Dawbarn's pushbutton",
          "positive": "Pain decreases or goes away with 90 degrees of shoulder abduction.",
-         "note": "Subacromial bursitis"
+         "note": "Subacromial bursitis",
+         "video": "https://vimeo.com/739782988/0d67dda9ce"
         }
        ],
        "protocols": [
@@ -922,7 +1062,8 @@
        "tests": [
         {
          "name": "Posterior impingement sign",
-         "positive": "Recreation of sharp posterior joint line pain."
+         "positive": "Recreation of sharp posterior joint line pain.",
+         "video": "https://vimeo.com/739758684/9e6ae4215c"
         }
        ],
        "protocols": [
@@ -943,7 +1084,8 @@
        "tests": [
         {
          "name": "Coracoid pain test",
-         "positive": "Separates true from pseudo frozen shoulder when coracoid pain is 3 or more points higher than the AC joint and/or subacromial space."
+         "positive": "Separates true from pseudo frozen shoulder when coracoid pain is 3 or more points higher than the AC joint and/or subacromial space.",
+         "video": "https://vimeo.com/739758958/510a6b6d40"
         }
        ],
        "protocols": [
@@ -971,15 +1113,18 @@
        "tests": [
         {
          "name": "Paxinos test",
-         "positive": "Recreation of sharp localized pain at the AC joint."
+         "positive": "Recreation of sharp localized pain at the AC joint.",
+         "video": "https://vimeo.com/739759174/773568288e"
         },
         {
          "name": "Cross body adduction test",
-         "positive": "Recreation of sharp localized pain at the AC joint."
+         "positive": "Recreation of sharp localized pain at the AC joint.",
+         "video": "https://vimeo.com/739759051/cfd3f3c2c6"
         },
         {
          "name": "AC resisted extension test",
-         "positive": "Recreation of sharp localized pain at the AC joint."
+         "positive": "Recreation of sharp localized pain at the AC joint.",
+         "video": "https://vimeo.com/740012551/6df090039e"
         }
        ],
        "protocols": [
@@ -1010,44 +1155,52 @@
          "name": "Drop arm test",
          "aka": "Codman's",
          "positive": "Dull achy pain or inability to hold the arm against gravity.",
-         "note": "Supraspinatus"
+         "note": "Supraspinatus",
+         "video": "https://vimeo.com/739758343/2a0d736b47"
         },
         {
          "name": "Empty can test",
          "aka": "Jobe",
          "positive": "Weakness and/or dull achy pain.",
-         "note": "Supraspinatus"
+         "note": "Supraspinatus",
+         "video": "https://vimeo.com/742016454/0a7e6ae4a5"
         },
         {
          "name": "Lift-off",
          "aka": "Gerber's",
          "positive": "Inability to lift the hand from the lower back.",
-         "note": "Subscapularis"
+         "note": "Subscapularis",
+         "video": "https://vimeo.com/739759711/83b94e62c6"
         },
         {
          "name": "Belly press",
          "positive": "Inability to press into the stomach.",
-         "note": "Subscapularis"
+         "note": "Subscapularis",
+         "video": "https://vimeo.com/740109696/c515cd39e1"
         },
         {
          "name": "Bear hug test",
          "positive": "Inability to resist the external rotation force, weakness, dull achy pain.",
-         "note": "Subscapularis"
+         "note": "Subscapularis",
+         "video": "https://vimeo.com/740021057/d5bcad5dda"
         },
         {
          "name": "External rotation strength test",
          "positive": "Inability to resist the internal rotation force, weakness, dull achy pain.",
-         "note": "Infraspinatus"
+         "note": "Infraspinatus",
+         "video": "https://vimeo.com/742016454/0a7e6ae4a5"
         },
         {
          "name": "Shrug sign",
          "positive": "Scapula elevates as compensation.",
-         "note": "Likely a full thickness tear"
+         "note": "Likely a full thickness tear",
+         "video": "https://vimeo.com/739758900/b5e3b3b46f"
         },
         {
          "name": "Rent test",
          "positive": "Rent or divot felt on palpation.",
-         "note": "Likely a full thickness tear"
+         "note": "Likely a full thickness tear",
+         "video": "https://vimeo.com/739759658/88f504bdef"
         }
        ],
        "protocols": [
@@ -1055,6 +1208,25 @@
         "shoulder",
         "rcrepair"
        ]
+      },
+      {
+       "id": "o-shoulder-videos",
+       "title": "More tests from the class videos",
+       "blocks": [
+        {
+         "text": "These tests are on Parker's orthopedic exam video page but are not written up in the lab manual. Findings are in the video page's own words.",
+         "heading": "Not in the lab manual"
+        }
+       ],
+       "tests": [
+        {
+         "name": "Apley's Scratch",
+         "positive": "Observation of general mobility of shoulder to determine need for supportive interventions.",
+         "video": "https://vimeo.com/739758859/d5a5cdd6e1"
+        }
+       ],
+       "protocols": [],
+       "source": "Parker Success Academy, Evidence Based Orthopedic Examinations (Parker University with Prof. Chad Cook, PT, PhD)"
       }
      ]
     },
@@ -1070,15 +1242,18 @@
        "tests": [
         {
          "name": "Elbow varus test",
-         "positive": "Hypermobility, localized sharp pain."
+         "positive": "Hypermobility, localized sharp pain.",
+         "video": "https://vimeo.com/742379620/32bc934d98"
         },
         {
          "name": "Elbow valgus test",
-         "positive": "Hypermobility, localized sharp pain."
+         "positive": "Hypermobility, localized sharp pain.",
+         "video": "https://vimeo.com/742381384/fa14a2baa0"
         },
         {
          "name": "Moving valgus",
-         "positive": "Hypermobility, localized sharp pain."
+         "positive": "Hypermobility, localized sharp pain.",
+         "video": "https://vimeo.com/740083051/6b732f4aa9"
         }
        ],
        "protocols": [
@@ -1092,12 +1267,14 @@
        "tests": [
         {
          "name": "Chair or book lift test",
-         "positive": "Pain, apprehension, clicking or locking at the elbow."
+         "positive": "Pain, apprehension, clicking or locking at the elbow.",
+         "video": "https://vimeo.com/742382596/6615903fbe"
         },
         {
          "name": "Posterolateral rotary drawer test",
          "positive": "Dimpling and pain.",
-         "note": "Radial head subluxation"
+         "note": "Radial head subluxation",
+         "video": "https://vimeo.com/740394505/5060648a45"
         }
        ],
        "protocols": [
@@ -1115,11 +1292,13 @@
        "tests": [
         {
          "name": "Bicipital aponeurosis flex test",
-         "positive": "Inability to feel or hook the aponeurosis."
+         "positive": "Inability to feel or hook the aponeurosis.",
+         "video": "https://vimeo.com/741948067/261a47e50d"
         },
         {
          "name": "Hook test",
-         "positive": "Inability to feel or hook the aponeurosis."
+         "positive": "Inability to feel or hook the aponeurosis.",
+         "video": "https://vimeo.com/740150416/74ed981ea1"
         }
        ],
        "protocols": []
@@ -1145,15 +1324,18 @@
        "tests": [
         {
          "name": "Maudsley's",
-         "positive": "Localized pain at the lateral epicondyle."
+         "positive": "Localized pain at the lateral epicondyle.",
+         "video": "https://vimeo.com/740102756/9dd5d8ecb2"
         },
         {
          "name": "Mill's test",
-         "positive": "Localized pain at the lateral epicondyle."
+         "positive": "Localized pain at the lateral epicondyle.",
+         "video": "https://vimeo.com/742375783/346c80a208"
         },
         {
          "name": "Cozen's",
-         "positive": "Localized pain at the lateral epicondyle."
+         "positive": "Localized pain at the lateral epicondyle.",
+         "video": "https://vimeo.com/740036221/f6c98502fd"
         }
        ],
        "protocols": [
@@ -1208,7 +1390,8 @@
        "tests": [
         {
          "name": "Reverse Cozen's",
-         "positive": "Localized pain at the medial epicondyle."
+         "positive": "Localized pain at the medial epicondyle.",
+         "video": "https://vimeo.com/740100430/620246accc"
         }
        ],
        "protocols": [
@@ -1237,11 +1420,13 @@
         {
          "name": "Elbow flexion test",
          "positive": "Paresthesia along the ulnar distribution.",
-         "note": "Tests for both peripheral neuropathy and cubital tunnel syndrome."
+         "note": "Tests for both peripheral neuropathy and cubital tunnel syndrome.",
+         "video": "https://vimeo.com/743155700/fc2680142c"
         },
         {
          "name": "Ulnar Tinel's",
-         "positive": "Paresthesia along the ulnar distribution."
+         "positive": "Paresthesia along the ulnar distribution.",
+         "video": "https://vimeo.com/742415550/31993b35c8"
         }
        ],
        "protocols": [
@@ -1284,7 +1469,8 @@
         {
          "name": "Scaphoid shift",
          "aka": "Watson's",
-         "positive": "Clunk and/or sharp localized pain."
+         "positive": "Clunk and/or sharp localized pain.",
+         "video": "https://vimeo.com/740510504/26db3de839"
         }
        ],
        "protocols": [
@@ -1318,13 +1504,15 @@
         {
          "name": "Ulnar fovea sign",
          "positive": "Intense pain in the area.",
-         "note": "Ulnotriquetral"
+         "note": "Ulnotriquetral",
+         "video": "https://vimeo.com/740513250/8494d17220"
         },
         {
          "name": "DRUJ ballottement",
          "aka": "Shear test, compression",
          "positive": "Click, clunk, shift or pain.",
-         "note": "DRUJ interosseous ligament pathology"
+         "note": "DRUJ interosseous ligament pathology",
+         "video": "https://vimeo.com/742433102/cc63e32210"
         }
        ],
        "protocols": [
@@ -1352,7 +1540,8 @@
        "tests": [
         {
          "name": "Finkelstein test",
-         "positive": "Sharp localized pain in the APL and EPB tendons on the lateral wrist."
+         "positive": "Sharp localized pain in the APL and EPB tendons on the lateral wrist.",
+         "video": "https://vimeo.com/740503844/56b450d68a"
         }
        ],
        "protocols": [
@@ -1376,7 +1565,8 @@
         {
          "name": "Thumb grind test",
          "aka": "Scour",
-         "positive": "Crepitus, grinding and pain."
+         "positive": "Crepitus, grinding and pain.",
+         "video": "https://vimeo.com/740496144/e2d07b1c09"
         }
        ],
        "protocols": [
@@ -1405,7 +1595,8 @@
        "tests": [
         {
          "name": "Froment's test",
-         "positive": "Flexion of the terminal phalanx of the thumb."
+         "positive": "Flexion of the terminal phalanx of the thumb.",
+         "video": "https://vimeo.com/743160356/bd57170a27"
         },
         {
          "name": "Jeanne's sign",
@@ -1438,23 +1629,28 @@
        "tests": [
         {
          "name": "Phalen's",
-         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution.",
+         "video": "https://vimeo.com/742436025/74d4661a1b"
         },
         {
          "name": "Modified Phalen's",
-         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution.",
+         "video": "https://vimeo.com/742436025/74d4661a1b"
         },
         {
          "name": "Reverse Phalen's",
-         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution.",
+         "video": "https://vimeo.com/742437499/7e7eccfb22"
         },
         {
          "name": "Carpal compression",
-         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution.",
+         "video": "https://vimeo.com/743162846/0d79e0709e"
         },
         {
          "name": "Median Tinel's",
-         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution.",
+         "video": "https://vimeo.com/742438975/9878db550c"
         }
        ],
        "protocols": [
@@ -1546,25 +1742,30 @@
        "tests": [
         {
          "name": "Log roll",
-         "positive": "OA: pain and crepitus. Labrum: deep pain and clicking. Capsule laxity: excessive internal or external rotation."
+         "positive": "OA: pain and crepitus. Labrum: deep pain and clicking. Capsule laxity: excessive internal or external rotation.",
+         "video": "https://vimeo.com/740873083/583d0b6e4b"
         },
         {
          "name": "Dial test",
-         "positive": "Capsule laxity: excessive internal or external rotation, or 45 degrees of hip external rotation."
+         "positive": "Capsule laxity: excessive internal or external rotation, or 45 degrees of hip external rotation.",
+         "video": "https://vimeo.com/740879439/5ac8e9c6a2"
         },
         {
          "name": "Patrick FABER",
-         "positive": "Capsule tightness: lateral pain. Groin strain: anterior pain. SIJ dysfunction: posterior pain."
+         "positive": "Capsule tightness: lateral pain. Groin strain: anterior pain. SIJ dysfunction: posterior pain.",
+         "video": "https://vimeo.com/740897315/8eb5bb61a9"
         },
         {
          "name": "Hip scour",
          "positive": "Deep pain, clicking or catching, grinding, crepitus.",
-         "note": "Labrum"
+         "note": "Labrum",
+         "video": "https://vimeo.com/742714829/bfb339bd3f"
         },
         {
          "name": "Hip quadrant test",
          "positive": "Deep pain, clicking or catching, grinding, crepitus.",
-         "note": "Labrum"
+         "note": "Labrum",
+         "video": "https://vimeo.com/742714829/bfb339bd3f"
         }
        ],
        "protocols": [
@@ -1584,7 +1785,8 @@
         {
          "name": "FADDIR",
          "aka": "FAIR",
-         "positive": "Groin pain or sharp pinching pain in the anterior hip."
+         "positive": "Groin pain or sharp pinching pain in the anterior hip.",
+         "video": "https://vimeo.com/740903887/b708ad95a6"
         }
        ],
        "protocols": [
@@ -1598,19 +1800,23 @@
        "tests": [
         {
          "name": "Thomas",
-         "positive": "Iliopsoas: hip flexion. ITB: external rotation of the hip."
+         "positive": "Iliopsoas: hip flexion. ITB: external rotation of the hip.",
+         "video": "https://vimeo.com/741273433/fd0a6ed9d5"
         },
         {
          "name": "Modified Thomas",
-         "positive": "Iliopsoas: hip flexion above 0 degrees. ITB: external rotation of the hip."
+         "positive": "Iliopsoas: hip flexion above 0 degrees. ITB: external rotation of the hip.",
+         "video": "https://vimeo.com/741145000/d70f44d366"
         },
         {
          "name": "Kendall's sign",
-         "positive": "Rectus femoris: less than 80 degrees of knee flexion."
+         "positive": "Rectus femoris: less than 80 degrees of knee flexion.",
+         "video": "https://vimeo.com/741145000/d70f44d366"
         },
         {
          "name": "Ober's",
-         "positive": "ITB: the leg stays abducted."
+         "positive": "ITB: the leg stays abducted.",
+         "video": "https://vimeo.com/741149889/7fa58bb9b9"
         },
         {
          "name": "Trendelenburg",
@@ -1633,23 +1839,28 @@
        "tests": [
         {
          "name": "Active straight leg raise",
-         "positive": "Pelvic instability: the leg lifts more easily and with less pain when the pelvis is supported."
+         "positive": "Pelvic instability: the leg lifts more easily and with less pain when the pelvis is supported.",
+         "video": "https://vimeo.com/742694054/f38fe6336d"
         },
         {
          "name": "Iliac compression",
-         "positive": "Recreation or exacerbation of SI pain."
+         "positive": "Recreation or exacerbation of SI pain.",
+         "video": "https://vimeo.com/743170643/e17f9ec68a"
         },
         {
          "name": "Iliac distraction",
-         "positive": "Recreation or exacerbation of SI pain."
+         "positive": "Recreation or exacerbation of SI pain.",
+         "video": "https://vimeo.com/743170643/e17f9ec68a"
         },
         {
          "name": "Thigh thrust",
-         "positive": "Recreation or exacerbation of SI pain."
+         "positive": "Recreation or exacerbation of SI pain.",
+         "video": "https://vimeo.com/743170643/e17f9ec68a"
         },
         {
          "name": "Sacral thrust",
-         "positive": "Recreation or exacerbation of SI pain."
+         "positive": "Recreation or exacerbation of SI pain.",
+         "video": "https://vimeo.com/743170643/e17f9ec68a"
         },
         {
          "name": "Gaenslen's",
@@ -1667,6 +1878,26 @@
        "protocols": [
         "sij"
        ]
+      },
+      {
+       "id": "o-hip-videos",
+       "title": "More tests from the class videos",
+       "blocks": [
+        {
+         "text": "These tests are on Parker's orthopedic exam video page but are not written up in the lab manual. Findings are in the video page's own words.",
+         "heading": "Not in the lab manual"
+        }
+       ],
+       "tests": [
+        {
+         "name": "Barlow and Ortolani Maneuvers",
+         "positive": "Clunk and dislocation with Barlow, and clunk with relocation with Ortolani.",
+         "video": "https://vimeo.com/741170300/6a87886949",
+         "also": "Classic for: Infant hip dysplasia."
+        }
+       ],
+       "protocols": [],
+       "source": "Parker Success Academy, Evidence Based Orthopedic Examinations (Parker University with Prof. Chad Cook, PT, PhD)"
       }
      ]
     },
@@ -1686,29 +1917,35 @@
        "tests": [
         {
          "name": "Varus and valgus stress",
-         "positive": "Sharp localized pain and/or hypermobility."
+         "positive": "Sharp localized pain and/or hypermobility.",
+         "video": "https://vimeo.com/742790273/d50353b58a"
         },
         {
          "name": "Anterior drawer",
-         "positive": "Sharp localized pain and/or hypermobility."
+         "positive": "Sharp localized pain and/or hypermobility.",
+         "video": "https://vimeo.com/741265802/1326cf4599"
         },
         {
          "name": "Posterior drawer",
-         "positive": "Sharp localized pain and/or hypermobility."
+         "positive": "Sharp localized pain and/or hypermobility.",
+         "video": "https://vimeo.com/741268621/8901a0d567"
         },
         {
          "name": "Lachman's",
-         "positive": "Sharp localized pain and/or hypermobility."
+         "positive": "Sharp localized pain and/or hypermobility.",
+         "video": "https://vimeo.com/741232304/78bf5bf7fb"
         },
         {
          "name": "Lateral pivot shift",
          "aka": "MacIntosh",
-         "positive": "Clunk with extension and possible sharp localized pain."
+         "positive": "Clunk with extension and possible sharp localized pain.",
+         "video": "https://vimeo.com/741227712/bd9b35718e"
         },
         {
          "name": "Quadriceps active test",
          "aka": "Active drawer",
-         "positive": "Anterior shift of the tibia from the posterior sag to neutral."
+         "positive": "Anterior shift of the tibia from the posterior sag to neutral.",
+         "video": "https://vimeo.com/741246909/c99aede827"
         }
        ],
        "protocols": [
@@ -1730,19 +1967,23 @@
        "tests": [
         {
          "name": "Apley's compression",
-         "positive": "Clicking, catching, popping, joint line pain."
+         "positive": "Clicking, catching, popping, joint line pain.",
+         "video": "https://vimeo.com/741249028/8475d56b26"
         },
         {
          "name": "Thessaly's",
-         "positive": "Clicking, catching, popping, joint line pain."
+         "positive": "Clicking, catching, popping, joint line pain.",
+         "video": "https://vimeo.com/741933340/e94a86beec"
         },
         {
          "name": "McMurray's",
-         "positive": "Clicking, catching, popping, joint line pain."
+         "positive": "Clicking, catching, popping, joint line pain.",
+         "video": "https://vimeo.com/741240319/735d0f3bd1"
         },
         {
          "name": "Joint line tenderness",
-         "positive": "Pain on lateral palpation with external tibial rotation indicates the lateral meniscus; pain on medial palpation with internal tibial rotation indicates the medial meniscus. Both are specific to the anterior horn."
+         "positive": "Pain on lateral palpation with external tibial rotation indicates the lateral meniscus; pain on medial palpation with internal tibial rotation indicates the medial meniscus. Both are specific to the anterior horn.",
+         "video": "https://vimeo.com/742744736/0a29c19334"
         }
        ],
        "protocols": [
@@ -1779,7 +2020,8 @@
         {
          "name": "Clarke's test",
          "aka": "Patellar grind",
-         "positive": "Lateral patellar tracking, localized pain, crepitus."
+         "positive": "Lateral patellar tracking, localized pain, crepitus.",
+         "video": "https://vimeo.com/741243494/994d424b08"
         }
        ],
        "protocols": [
@@ -1798,7 +2040,8 @@
        "tests": [
         {
          "name": "Patellar apprehension",
-         "positive": "Apprehension, localized pain, excessive inferolateral patellar translation."
+         "positive": "Apprehension, localized pain, excessive inferolateral patellar translation.",
+         "video": "https://vimeo.com/741235726/a3c77de930"
         }
        ],
        "protocols": [
@@ -1823,22 +2066,26 @@
        "tests": [
         {
          "name": "Anterior drawer test",
-         "positive": "Increased sulcus at the talar dome or increased laxity compared with the other side."
+         "positive": "Increased sulcus at the talar dome or increased laxity compared with the other side.",
+         "video": "https://vimeo.com/741938096/2da9e8c95a"
         },
         {
          "name": "Posterior drawer test",
          "aka": "Reverse drawer",
-         "positive": "Increased sulcus at the talar dome or increased laxity compared with the other side."
+         "positive": "Increased sulcus at the talar dome or increased laxity compared with the other side.",
+         "video": "https://vimeo.com/741986616/bdc00e6403"
         },
         {
          "name": "Talar tilt",
-         "positive": "Excessive mobility of the medial and lateral structures compared with the other side."
+         "positive": "Excessive mobility of the medial and lateral structures compared with the other side.",
+         "video": "https://vimeo.com/742797654/c275570357"
         },
         {
          "name": "External rotation stress test",
          "aka": "Kleiger",
          "positive": "Pain in the anterior ankle between tibia and fibula.",
-         "note": "Syndesmosis injury"
+         "note": "Syndesmosis injury",
+         "video": "https://vimeo.com/741960349/3c50139d82"
         }
        ],
        "protocols": [
@@ -1857,7 +2104,8 @@
        "tests": [
         {
          "name": "Thompson test",
-         "positive": "No plantarflexion of the foot when the calf is squeezed."
+         "positive": "No plantarflexion of the foot when the calf is squeezed.",
+         "video": "https://vimeo.com/742801223/ff0c51aa83"
         }
        ],
        "protocols": [
@@ -1875,7 +2123,8 @@
        "tests": [
         {
          "name": "Windlass test",
-         "positive": "Reproduction of pain at the heel attachment."
+         "positive": "Reproduction of pain at the heel attachment.",
+         "video": "https://vimeo.com/741996175/4145e68854"
         }
        ],
        "protocols": [
@@ -1893,7 +2142,8 @@
        "tests": [
         {
          "name": "Metatarsal squeeze test",
-         "positive": "Reproduction of pain between the metatarsal heads."
+         "positive": "Reproduction of pain between the metatarsal heads.",
+         "video": "https://vimeo.com/742005109/11e65588f3"
         }
        ],
        "protocols": [
@@ -1916,7 +2166,8 @@
        "tests": [
         {
          "name": "Tinel's test",
-         "positive": "Reproduction of neurological symptoms distal to the tap."
+         "positive": "Reproduction of neurological symptoms distal to the tap.",
+         "video": "https://vimeo.com/742817234/8abd2492a6"
         }
        ],
        "protocols": [
@@ -1934,7 +2185,8 @@
        "tests": [
         {
          "name": "Ottawa ankle rules",
-         "positive": "Unable to bear weight for 4 or more steps, and pain on palpation of one of: lateral malleolus, medial malleolus, navicular, base of the 5th metatarsal."
+         "positive": "Unable to bear weight for 4 or more steps, and pain on palpation of one of: lateral malleolus, medial malleolus, navicular, base of the 5th metatarsal.",
+         "video": "https://vimeo.com/739759266/a9ee8a4ac8"
         }
        ],
        "protocols": [
@@ -2635,7 +2887,8 @@
          "steps": [
           "Have the patient flex the head forward, chin to chest"
          ],
-         "abnormal": "Shock-like sensation down the spine and/or into both arms"
+         "abnormal": "Shock-like sensation down the spine and/or into both arms",
+         "video": "https://vimeo.com/739756446/018a043a86"
         }
        ],
        "protocols": [
@@ -2673,7 +2926,8 @@
           "Patient lies supine",
           "Patient flexes the neck to the chest"
          ],
-         "abnormal": "The umbilicus moves toward the head. Typically a T10 to T12 transverse cord lesion."
+         "abnormal": "The umbilicus moves toward the head. Typically a T10 to T12 transverse cord lesion.",
+         "video": "https://vimeo.com/740018907/7a474811a4"
         }
        ],
        "protocols": []
@@ -3499,7 +3753,8 @@
           "\"Do you feel one or two points?\" Compare sides, then the dorsum of the feet"
          ],
          "normal": "Tells one from two equally on both sides",
-         "abnormal": "Cannot tell one from two as the points get closer. Note where, and any side difference"
+         "abnormal": "Cannot tell one from two as the points get closer. Note where, and any side difference",
+         "video": "https://vimeo.com/740495519/df7b54ccdc"
         },
         {
          "name": "Barognosis",
@@ -3523,6 +3778,26 @@
         }
        ],
        "protocols": []
+      },
+      {
+       "id": "n-coord-videos",
+       "title": "More tests from the class videos",
+       "blocks": [
+        {
+         "text": "These tests are on Parker's orthopedic exam video page but are not written up in the lab manual. Findings are in the video page's own words.",
+         "heading": "Not in the lab manual"
+        }
+       ],
+       "tests": [
+        {
+         "name": "Semmes-Weinstein monofilament",
+         "positive": "Reproduction of nerve symptoms.",
+         "video": "https://vimeo.com/742681486/be30ce539f",
+         "also": "Classic for: Neuropathy."
+        }
+       ],
+       "protocols": [],
+       "source": "Parker Success Academy, Evidence Based Orthopedic Examinations (Parker University with Prof. Chad Cook, PT, PhD)"
       }
      ]
     }
