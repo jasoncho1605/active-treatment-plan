@@ -43,7 +43,7 @@ function columnsFor(name) {
 }
 
 const D = { protocols: [], school: [], icd: {}, codes: null, move: { assessments: [], exercises: [] } };
-const S = { view: "home", region: null, id: null, side: "", level: 0, open: new Set(), result: new Map(), filter: "", jump: "" };
+const S = { book: "ortho", topic: "", therapy: "", xq: "", view: "home", region: null, id: null, side: "", level: 0, open: new Set(), result: new Map(), filter: "", jump: "" };
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -146,7 +146,7 @@ const chev = `<span class="chev" aria-hidden="true">›</span>`;
 function statusOf(o) { const k = o.v.code || "N"; return [k, { S: "Supported", M: "Mixed", X: "Avoid", N: "Not rated" }[k]]; }
 
 function navState() {
-  const map = { home: "home", region: "home", plan: "home", screening: "screening", exercises: "exercises", training: "training", codes: "codes" };
+  const map = { home: "home", region: "home", plan: "home", screening: "screening", exercises: "exercises", training: "training", codes: "codes", flags: "flags", exam: S.book };
   document.querySelectorAll(".gn-links button").forEach((b) => b.setAttribute("aria-current", b.dataset.go === map[S.view] ? "page" : "false"));
 }
 
@@ -154,7 +154,7 @@ function render() {
   navState();
   $("#subnav").innerHTML = "";
   COPIES.length = 0;
-  const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, training: renderTraining, codes: renderCodes }[S.view] || renderHome;
+  const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, training: renderTraining, codes: renderCodes, exam: renderExam, flags: renderFlags }[S.view] || renderHome;
   f();
 }
 
@@ -168,6 +168,9 @@ function renderHome() {
   h += `<section class="sect wrap"><div class="eyebrow">From your classes</div><div class="feature">
     <button class="fcard" data-go="screening" type="button"><span><span class="disp">Screening</span><p>Every functional assessment from FAP. See how to test, what counts as a pass, and the corrective exercise the guide gives.</p></span><span class="more">Open screening ›</span></button>
     <button class="fcard" data-go="exercises" type="button"><span><span class="disp">Exercise library</span><p>Every exercise from the PT lab guide, with goal, tissue, indication, dose, cues and faults.</p></span><span class="more">Open library ›</span></button>
+    <button class="fcard" data-go="ortho" type="button"><span><span class="disp">Ortho exam</span><p>Every condition and special test from the orthopedics lab manual, with what a positive test looks like.</p></span><span class="more">Open ortho exam ›</span></button>
+    <button class="fcard" data-go="neuro" type="button"><span><span class="disp">Neuro exam</span><p>Nerve roots, reflexes, cord syndromes, entrapments, cranial nerves and coordination from the neurology lab manual.</p></span><span class="more">Open neuro exam ›</span></button>
+    <button class="fcard" data-go="flags" type="button"><span><span class="disp">Red flags</span><p>Red and yellow flags, and the absolute and relative contraindications for every therapy, graded by evidence.</p></span><span class="more">Open red flags ›</span></button>
   </div></section>`;
   h += `<section class="sect wrap" style="padding-bottom:96px"><div class="eyebrow">How it works</div><div class="steps">
     <div class="step"><b>1</b><h3>Find the diagnosis</h3><p>Search by name, alias or ICD-10. Set left or right and the full code fills in.</p></div>
@@ -194,7 +197,7 @@ function renderPlan() {
   setRegion(p.region);
   const icd = D.icd[p.id];
   const [, short] = regionOf(p.region);
-  $("#subnav").innerHTML = `<div class="subnav"><div class="wrap"><span class="sn-title">${esc(p.name)}</span><span class="sn-links"><a href="#plan">Plan</a><a href="#about">Recognize</a><a href="#evidence">Evidence</a></span></div></div>`;
+  $("#subnav").innerHTML = `<div class="subnav"><div class="wrap"><span class="sn-title">${esc(p.name)}</span><span class="sn-links"><a href="#plan">Plan</a><a href="#about">Exam</a><a href="#evidence">Evidence</a></span></div></div>`;
 
   const t = timelineStat(p);
   let h = `<section class="chero"><div class="wrap"><div class="eyebrow">${esc(short)}${p.kind === "refer" ? " · Refer out" : ""}</div><h1 class="disp">${esc(p.name)}</h1>`;
@@ -229,7 +232,7 @@ function optHTML(p, o) {
   const [k, st] = statusOf(o);
   let h = `<div class="opt ${open ? "open" : ""}"><div class="opt-main" data-open="${o.key}"><span><div class="t">${esc(o.title)}</div><div class="s">${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}<span>${esc(o.detail)}</span>${o.v.plain ? `<span>${esc(o.v.plain)}</span>` : ""}${billing(o.col).endsWith("*") ? "<span>Billable Items</span>" : ""}</div></span><span class="status ${k}">${st}</span><button class="caret" type="button" aria-label="${open ? "Hide" : "Show"} details" aria-expanded="${open}">›</button></div>`;
   if (!open) return h + `</div>`;
-  h += `<div class="detail">`;
+  h += `<div class="detail">` + beforeHTML(o.key);
   if (o.key === "exercise") {
     const ph = p.phases[S.level];
     h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn(ph.exercises.map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
@@ -261,6 +264,7 @@ function doseHTML(dose) {
 
 function infosHTML(p) {
   let h = `<div class="infos" id="about">`;
+  h += examLinksHTML(p);
   if (p.recognize) h += `<details class="info"><summary>Recognize</summary><div class="body"><div><b>Who:</b> ${esc(p.recognize.who)}</div><div><b>Presents with:</b> ${esc(p.recognize.signs)}</div><div><b>Exam:</b> ${esc(p.recognize.exam)}</div></div></details>`;
   if (p.flags && p.flags.length && p.kind !== "refer") h += `<details class="info"><summary><span class="lamp X"></span>Red flags: refer out if</summary><div class="body"><ul>${p.flags.map((f) => `<li>${esc(f)}</li>`).join("")}</ul></div></details>`;
   const rows = schoolRows(p.id);
@@ -362,7 +366,10 @@ function renderResults() {
   hits = search(q); sel = Math.min(sel, Math.max(hits.length - 1, 0));
   $("#results").innerHTML = !q ? `<div class="hint">Type a diagnosis like "sciatica" or "runner's knee", or a code like "M54".</div>`
     : hits.length ? hits.map((p, i) => { const icd = D.icd[p.id]; const [, short, fill] = regionOf(p.region); return `<button class="res" role="option" aria-selected="${i === sel}" data-id="${p.id}" type="button"><span class="dot" style="background:${fill}"></span><span><div class="nm">${esc(p.name)}</div><div class="sub">${esc(short)}${p.kind === "refer" ? " · Refer out" : ""}</div></span>${icd ? `<span class="code">${esc(icd.code)}</span>` : "<span></span>"}</button>`; }).join("")
-    : `<div class="hint">No match. Try plain words or part of a code.</div>`;
+    : "";
+  const xh = q ? examSearch(q) : [];
+  if (xh.length) $("#results").innerHTML += `<div class="hint" style="padding-top:10px">Exam from your lab manuals</div>` + xh.map(({ t, b, test }) => `<button class="res" data-topic="${t.id}" data-book="${b.id}" type="button"><span class="dot" style="background:var(--muted)"></span><span><div class="nm">${esc(test || t.title)}</div><div class="sub">${esc(test ? t.title : b.title)}</div></span><span class="code">${b.id === "ortho" ? "Ortho" : "Neuro"}</span></button>`).join("");
+  else if (q && !hits.length) $("#results").innerHTML = `<div class="hint">No match. Try plain words, part of a code, or a test name.</div>`;
 }
 function openPalette() { $("#palette").hidden = false; $("#q").value = ""; sel = 0; renderResults(); setTimeout(() => $("#q").focus(), 0); }
 function closePalette() { $("#palette").hidden = true; }
@@ -412,8 +419,10 @@ function route() {
   else if (kind === "training") S.view = "training";
   else if (kind === "screening" || kind === "exercises") { if (S.view !== kind) S.filter = ""; S.view = kind; }
   else if (kind === "codes") S.view = "codes";
+  else if (kind === "ortho" || kind === "neuro") { S.view = "exam"; if (S.book !== kind) S.xq = ""; S.book = kind; S.topic = X.topic.has(a) ? a : ""; }
+  else if (kind === "flags") { S.view = "flags"; S.therapy = a; }
   else S.view = "home";
-  const depth = { home: 0, screening: 0, exercises: 0, codes: 0, region: 1, plan: 2 }[S.view] ?? 0;
+  const depth = { home: 0, screening: 0, exercises: 0, codes: 0, exam: 0, flags: S.therapy ? 1 : 0, region: 1, plan: 2 }[S.view] ?? 0;
   const back = depth < lastDepth;
   lastDepth = depth;
   const swap = () => {
@@ -451,9 +460,11 @@ function update() { const y = window.scrollY; $("#view").classList.remove("enter
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
+  const t = e.target.closest("[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
   if (!t) return;
   if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
+  if (t.dataset.topic) { const bk = t.dataset.book || S.book; return go(`#/${bk}/${t.dataset.topic}`); }
+  if (t.dataset.therapy !== undefined) return go(t.dataset.therapy ? `#/flags/${t.dataset.therapy}` : "#/flags");
   if (t.dataset.ladder) { S.jump = "ld-" + t.dataset.ladder; return go("#/training"); }
   if (t.dataset.id) return go(`#/c/${t.dataset.id}`);
   if (t.dataset.go) return go(t.dataset.go === "home" ? "#/" : `#/${t.dataset.go}`);
@@ -482,6 +493,7 @@ document.addEventListener("keydown", (e) => {
   if ((e.key === " " || e.key === "Enter") && e.target.matches('[role="checkbox"]')) { e.preventDefault(); e.target.click(); }
 });
 $("#q").addEventListener("input", () => { sel = 0; renderResults(); });
+document.addEventListener("input", (e) => { if (e.target.id === "xq") { S.xq = e.target.value; S.xfocus = true; const y = window.scrollY; render(); window.scrollTo(0, y); } });
 window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
@@ -489,7 +501,7 @@ function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").s
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");
-  const [protocols, school, icd, codes, move, training] = await Promise.all(["protocols", "school", "icd", "codes", "school_movement", "training"].map((n) => fetch(`data/${n}.json`).then((r) => r.json())));
-  D.protocols = protocols; D.school = school.rows; D.icd = icd; D.codes = codes; D.move = move; D.training = training; indexTraining();
+  const [protocols, school, icd, codes, move, training, exam, safety] = await Promise.all(["protocols", "school", "icd", "codes", "school_movement", "training", "exam", "safety"].map((n) => fetch(`data/${n}.json`).then((r) => r.json())));
+  D.protocols = protocols; D.school = school.rows; D.icd = icd; D.codes = codes; D.move = move; D.training = training; indexTraining(); examLoad(exam, safety);
   route();
 })();

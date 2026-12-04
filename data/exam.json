@@ -1,0 +1,3532 @@
+{
+ "books": [
+  {
+   "id": "ortho",
+   "title": "Orthopedic exam",
+   "subtitle": "Clinical Orthopedics Lab Manual",
+   "source": "Parker University, Clinical Orthopedics Lab Manual, Fall 2025",
+   "groups": [
+    {
+     "id": "o-cervical",
+     "title": "Cervical spine",
+     "intro": "C1 to C7. The atlas (C1) and axis (C2) give rotation and nodding; C3 to C7 give flexion, extension, lateral bending and rotation. Discs from C2 to C7 absorb shock, and spinal nerves leave through the foramina to supply the upper limbs and parts of the thorax.",
+     "topics": [
+      {
+       "id": "o-cervrad",
+       "title": "Cervical radiculopathy",
+       "blocks": [
+        {
+         "text": "Nerve root compression in the cervical spine. Younger adults: usually disc herniation or a space-occupying lesion (S.O.L). Older adults: degenerative or arthritic change such as osteophytes and foraminal stenosis."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Neck pain radiating to the arm",
+          "Numbness, tingling, burning or weakness in a dermatomal distribution",
+          "Neuro exam: reduced reflexes, sensory deficits, motor weakness"
+         ]
+        },
+        {
+         "heading": "Wainner's cluster",
+         "text": "Three or more of these makes cervical radiculopathy significantly more likely:",
+         "steps": [
+          "Cervical rotation less than 60 degrees toward the symptomatic side",
+          "Positive Spurling's test",
+          "Positive cervical distraction test",
+          "Positive ULTT"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Neutral cervical compression",
+         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Spurling's A",
+         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Spurling's B",
+         "positive": "Sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Cervical distraction",
+         "positive": "Alleviation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Shoulder abduction test",
+         "aka": "Bakody's",
+         "positive": "Alleviation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Arm squeeze test",
+         "positive": "Squeezing the arm is 3 or more points higher on the pain scale than palpation of the subacromial space and AC joint."
+        }
+       ],
+       "protocols": [
+        "cervrad"
+       ]
+      },
+      {
+       "id": "o-cervmyelo",
+       "title": "Cervical myelopathy",
+       "blocks": [
+        {
+         "heading": "Neurological findings",
+         "bullets": [
+          "Gait deviation",
+          "Pathological reflexes present: Babinski, inverted supinator, Hoffmann's",
+          "Hyperreflexia"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Lhermitte's",
+         "positive": "A shock-like or electric pain shooting down the arms bilaterally."
+        }
+       ],
+       "protocols": [
+        "myelopathy"
+       ]
+      },
+      {
+       "id": "o-cervsprain",
+       "title": "Cervical sprain and strain",
+       "blocks": [
+        {
+         "text": "Injury to the soft tissues of the neck from sudden movement, overuse or trauma such as whiplash. Strain: muscles or tendons. Sprain: ligaments. More common in younger, active people. No nerve root compression."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Localized neck pain and stiffness",
+          "Pain may refer to the upper back or shoulders (sclerotogenous), but not into the arm in a dermatomal pattern",
+          "Headaches, especially at the base of the skull",
+          "Muscle tightness or spasm",
+          "Decreased neck range of motion",
+          "Numbness, tingling or weakness are usually absent. If present, rule out radiculopathy or more serious pathology"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "O'Donoghue maneuver",
+         "positive": "Recreation of localized neck pain. Pain during passive movement indicates ligamentous injury; pain during active resisted movement indicates tendon or muscle injury."
+        },
+        {
+         "name": "Soto-Hall",
+         "positive": "Recreation of localized pain.",
+         "also": "Also tests for cervical fracture and cervical derangement."
+        }
+       ],
+       "protocols": [
+        "neck",
+        "whiplash"
+       ]
+      },
+      {
+       "id": "o-meningitis",
+       "title": "Meningitis",
+       "blocks": [
+        {
+         "text": "Inflammation of the meninges. Bacterial meningitis is a medical emergency that progresses rapidly and can cause death without prompt IV antibiotics. Viral meningitis is often milder and self-limiting but still needs medical care to rule out bacterial causes."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Nuchal rigidity (neck stiffness), the hallmark sign",
+          "Severe, generalized, persistent headache",
+          "Fever, chills and malaise",
+          "Photophobia and phonophobia",
+          "Nausea and vomiting",
+          "Altered mental status or confusion in severe cases",
+          "Infants and young children: irritability, poor feeding, bulging fontanelle, lethargy"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Brudzinski's",
+         "positive": "Patient bends the knees in response to pain caused by neck flexion."
+        },
+        {
+         "name": "Kernig's",
+         "positive": "Patient extends the neck in response to pain caused by extension of the knee."
+        },
+        {
+         "name": "Amoss's sign",
+         "positive": "Patient finds a supported position (Hoyne or tripod)."
+        }
+       ],
+       "protocols": [
+        "meningitis"
+       ],
+       "refer": "Emergency. Sudden neck stiffness, severe headache and fever: send to the emergency department now for possible lumbar puncture and urgent medication."
+      },
+      {
+       "id": "o-cervinstab",
+       "title": "Cervical instability",
+       "blocks": [
+        {
+         "text": "Excessive or abnormal motion between cervical vertebrae, especially at the atlantoaxial joint (C1 to C2), close to the brainstem and upper cord. Injury or laxity of the transverse ligament, which holds the dens against the anterior arch of C1, can cause atlantoaxial displacement with severe neurological consequences."
+        },
+        {
+         "heading": "Common causes",
+         "bullets": [
+          "Trauma (whiplash, cervical fracture-dislocation)",
+          "Rheumatoid arthritis, especially affecting the transverse ligament and dens",
+          "Congenital conditions (Down syndrome, Ehlers-Danlos syndrome)",
+          "Inflammatory or degenerative disease"
+         ]
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Deep, persistent neck pain, often with head movement",
+          "Feeling of instability or the head \"not feeling supported\"",
+          "Clicking, clunking or grinding with movement",
+          "Neurological symptoms"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Sharp-Purser",
+         "positive": "A shift or clunk, with reduction of spinal cord symptoms."
+        }
+       ],
+       "protocols": [
+        "cfracture"
+       ],
+       "refer": "Prompt referral. Instability may compromise the spinal cord."
+      }
+     ]
+    },
+    {
+     "id": "o-thoracic",
+     "title": "Thoracic spine",
+     "intro": "T1 to T12, each with a pair of ribs. Mostly rotation, with some flexion, extension and lateral bending; the rib cage and overlapping spinous processes limit motion.",
+     "topics": [
+      {
+       "id": "o-scoliosis",
+       "title": "Scoliosis",
+       "blocks": [
+        {
+         "text": "Abnormal lateral curvature, an S or C shape from behind. Not usually an emergency, but find it early in growing children and adolescents to monitor progression."
+        },
+        {
+         "heading": "Types",
+         "bullets": [
+          "Structural: fixed curve from vertebral rotation and deformity. Often idiopathic (adolescents), or congenital, or neuromuscular (cerebral palsy, muscular dystrophy). Does not correct with posture; needs medical evaluation and monitoring.",
+          "Functional (non-structural): flexible curve secondary to muscle spasm, leg length discrepancy or inflammation. Often corrects when the cause is treated."
+         ]
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Uneven shoulders or shoulder blades",
+          "Waist or hip asymmetry",
+          "One scapula more prominent",
+          "Rib hump on forward bending",
+          "Severe cases: back pain or breathing problems (large thoracic curves)"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Adam's forward bend",
+         "aka": "Adam's sign",
+         "positive": "Noticeable rib hump when bent forward."
+        }
+       ],
+       "protocols": [
+        "scoliosis"
+       ]
+      },
+      {
+       "id": "o-as",
+       "title": "Ankylosing spondylitis",
+       "blocks": [
+        {
+         "text": "Chronic, progressive inflammatory arthritis of the axial skeleton. Starts in the SI joints and moves up the spine, causing pain, stiffness and in severe cases fusion. A seronegative spondyloarthropathy linked to HLA-B27. Usually begins before 40, more common in males, gradual onset."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Low back pain longer than 3 months",
+          "Morning stiffness that improves with movement, not rest",
+          "Alternating buttock pain (sacroiliitis)",
+          "Progressive loss of spinal mobility and chest expansion",
+          "Fatigue and stiffness, worse in the morning or after inactivity",
+          "Advanced: kyphosis and postural change from fusion"
+         ]
+        },
+        {
+         "heading": "Evaluation",
+         "text": "Pelvic X-ray may show sacroiliitis; early disease may only show on MRI. ESR and CRP may be raised. HLA-B27 is common but not diagnostic on its own."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Chest expansion test",
+         "positive": "6 cm or less of chest expansion on full inspiration."
+        },
+        {
+         "name": "Schober's test",
+         "positive": "Distance does not increase from 15 cm to 20 cm with lumbar flexion."
+        },
+        {
+         "name": "AMK (angle of maximum kyphosis)",
+         "positive": "A reading of more than 40 degrees of thoracic kyphosis."
+        }
+       ],
+       "protocols": [
+        "as"
+       ],
+       "refer": "Refer to a rheumatologist: persistent inflammatory back pain, especially a young adult male with symptoms starting in the SI joints."
+      },
+      {
+       "id": "o-intercostal",
+       "title": "Intercostal neuritis vs. strain",
+       "blocks": [
+        {
+         "heading": "Intercostal neuritis",
+         "text": "Irritation of an intercostal nerve from viral infection (herpes zoster), trauma or entrapment.",
+         "bullets": [
+          "Sharp, burning or shooting pain along the rib (dermatomal)",
+          "One side, does not cross the midline",
+          "Worse with movement, deep breathing or coughing",
+          "Numbness, tingling or hypersensitivity along the rib",
+          "Postherpetic neuralgia can persist after the rash clears"
+         ]
+        },
+        {
+         "heading": "Intercostal muscle strain",
+         "text": "Overstretch or tear of the intercostals from twisting, heavy lifting, coughing or sport.",
+         "bullets": [
+          "Local tenderness between ribs or at the costochondral junction",
+          "Pain reproduced by palpation or movement (twisting, deep breath)",
+          "Sharp or aching, mechanical pain",
+          "No numbness or tingling",
+          "Usually a clear mechanism of injury"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Schepelmann's test",
+         "positive": "Neurogenic pain on the concave side indicates intercostal neuritis. Dull or aching pain on the convex side indicates intercostal muscle strain."
+        }
+       ],
+       "protocols": [
+        "intercostal",
+        "shingles"
+       ]
+      },
+      {
+       "id": "o-costo",
+       "title": "Costochondritis and rib fracture",
+       "blocks": [
+        {
+         "heading": "Costochondritis",
+         "text": "Benign, self-limiting inflammation of the costochondral or costosternal joints. It can mimic a cardiac emergency, so rule out cardiac causes, especially in adults with risk factors.",
+         "bullets": [
+          "Sharp, aching or pressure-like chest pain at the costosternal or costochondral junctions",
+          "Usually one side, most often ribs 2 to 5",
+          "Tenderness reproduced by palpation (key finding)",
+          "Worse with deep breathing, movement or some postures",
+          "No swelling (separates it from Tietze syndrome)"
+         ]
+        },
+        {
+         "heading": "Rib fracture",
+         "text": "Usually blunt trauma (fall, car accident) or severe coughing. Sharp local pain worse with breathing, coughing or movement. Point tenderness, crepitus or bruising."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Sternal compression",
+         "positive": "Localized sharp pain under your hand with pressure on the anterior chest.",
+         "note": "Costochondritis"
+        },
+        {
+         "name": "Rib compression",
+         "positive": "Sharp localized pain under your hand when lateral to medial pressure is applied to the rib cage.",
+         "note": "Rib fracture"
+        }
+       ],
+       "protocols": [
+        "costo",
+        "ribfx"
+       ]
+      },
+      {
+       "id": "o-compfx",
+       "title": "Thoracic compression fracture",
+       "blocks": [
+        {
+         "text": "Vertebral body collapse from axial load or weakened bone. Most often osteoporosis or malignancy; less often major trauma in healthy people."
+        },
+        {
+         "heading": "Stable vs. unstable",
+         "bullets": [
+          "Stable: anterior body compressed, posterior elements intact. Most common, especially elderly osteoporotic patients. Local pain, worse standing or moving, better lying down. Rarely neurological.",
+          "Unstable: middle or posterior column disrupted. Higher risk of cord compression. High-energy trauma or pathological bone (malignancy)."
+         ]
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Sudden, sharp, midline thoracic pain",
+          "Worse standing, bending or lifting; better lying down",
+          "Point tenderness over the vertebra"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Thoracic compression",
+         "positive": "Reproduction of symptoms."
+        },
+        {
+         "name": "Spinal percussion",
+         "positive": "Reproduction of symptoms."
+        }
+       ],
+       "protocols": [
+        "compfx"
+       ],
+       "refer": "Neurological deficits (weakness, numbness, bowel or bladder change) suggest instability and need urgent evaluation."
+      }
+     ]
+    },
+    {
+     "id": "o-lumbar",
+     "title": "Lumbar spine",
+     "intro": "L1 to L5, the largest vertebrae. Flexion, extension, lateral bending and limited rotation. Lumbar nerves form the lumbosacral plexus. A common site of degeneration, disc herniation and nerve root compression.",
+     "topics": [
+      {
+       "id": "o-lumbrad",
+       "title": "Lumbar radiculopathy",
+       "blocks": [
+        {
+         "text": "Compression or irritation of a lumbar nerve root, most often L4 to S1. Younger adults: disc herniation. Older adults: facet arthropathy, osteophytes, foraminal or central stenosis."
+        },
+        {
+         "heading": "Most common cause",
+         "text": "Posterolateral disc herniation compressing the exiting root at the level below (an L4-L5 disc affects L5). Posteromedial herniations can compress several roots in the central canal and cause bilateral signs or cauda equina syndrome."
+        },
+        {
+         "heading": "Posterior vs. anterior",
+         "bullets": [
+          "Posterior (L5, S1): pain down the back of the leg, often below the knee (sciatica)",
+          "Anterior (L2 to L4): anterior thigh or groin pain, sometimes weak hip flexion or knee extension"
+         ]
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Low back pain radiating to the leg, worse sitting, bending or coughing",
+          "Dermatomal sensory change and paresthesia",
+          "Myotomal weakness (foot dorsiflexion with L5)",
+          "Reduced reflexes: patellar (L4), Achilles (S1)"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Passive straight leg raise",
+         "aka": "Lasègue",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg when raised.",
+         "note": "Bragard's: dorsiflex the foot. Sicard's: dorsiflex the big toe."
+        },
+        {
+         "name": "Well leg raise",
+         "aka": "Crossed SLR, Fajersztajn's",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg when the opposite leg is raised."
+        },
+        {
+         "name": "Bechterew's",
+         "aka": "Sitting SLR, sitting Lasègue",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg when raised."
+        },
+        {
+         "name": "Prone knee bend (PKB)",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the anterior thigh of the affected leg."
+        },
+        {
+         "name": "Modified Ely's",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the anterior thigh of the affected leg."
+        },
+        {
+         "name": "Milgram's",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg.",
+         "also": "Can also test for lumbar myelopathy: electric shock-like pain down both lower extremities."
+        }
+       ],
+       "protocols": [
+        "sciatica"
+       ]
+      },
+      {
+       "id": "o-piriformis",
+       "title": "Sciatica and piriformis syndrome",
+       "blocks": [
+        {
+         "text": "Sciatica is pain along the sciatic nerve (L4 to S3). The most common spinal cause is a posterolateral disc herniation at L5 or S1. The most common extra-spinal cause is piriformis syndrome: spasm, hypertrophy or inflammation of piriformis compressing the nerve at the greater sciatic foramen. A nerve that pierces piriformis predisposes to it."
+        },
+        {
+         "heading": "Discogenic sciatica",
+         "bullets": [
+          "Dermatomal pain from the low back into the posterior thigh, calf and possibly foot",
+          "Often with low back pain",
+          "Worse with coughing, sneezing, straining",
+          "Myotomal weakness and reflex change may be present (S1: plantarflexion weakness)"
+         ]
+        },
+        {
+         "heading": "Piriformis syndrome",
+         "bullets": [
+          "Deep aching buttock pain, sometimes into the posterior thigh",
+          "Tender piriformis",
+          "Worse with sitting, stairs, hip adduction and internal rotation (positive FAIR)",
+          "Pain below the knee less common; little or no low back pain",
+          "No true motor, reflex or sensory deficit in pure piriformis syndrome"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Seated piriformis test",
+         "positive": "Localized achy pain at the sciatic notch and/or sharp, shooting pain with numbness, burning and tingling down the affected leg."
+        },
+        {
+         "name": "Active piriformis test",
+         "positive": "Deep gluteal pain and/or sharp, shooting pain with numbness, burning and tingling down the affected leg."
+        }
+       ],
+       "protocols": [
+        "dgs",
+        "sciatica"
+       ]
+      },
+      {
+       "id": "o-facet",
+       "title": "Facet syndrome and joint lesion",
+       "blocks": [
+        {
+         "text": "Pain from the lumbar facet joints. Most often degenerative facet arthropathy (osteoarthritis); chronic extension and rotation loading wears cartilage. Acute capsular sprain can follow sudden hyperextension or twisting. Mechanical, with no nerve root compression."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Local low back pain, may refer to buttock, groin or posterior thigh, rarely below the knee",
+          "Not dermatomal; more diffuse or regional",
+          "Worse with extension, lateral bending, rotation or prolonged standing; eased by flexion (sitting)",
+          "Tender over the facets (medial to lateral pressure)",
+          "No dermatomal sensory loss, weakness or reflex change",
+          "Positive facet loading tests such as Kemp's"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Kemp's test",
+         "aka": "Lumbar quadrant test",
+         "positive": "Dull achy pain localized just lateral to the spinous process.",
+         "also": "Can also test for lumbar radiculopathy: recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected leg."
+        },
+        {
+         "name": "Spring test",
+         "positive": "Symptom reproduction and stiffness.",
+         "note": "Facet lesions: just lateral to the spinous. Costotransverse joint: two finger widths from the spinous."
+        }
+       ],
+       "protocols": [
+        "lfacet"
+       ]
+      },
+      {
+       "id": "o-spondy",
+       "title": "Spondylolisthesis, spondylolysis, spondylosis",
+       "blocks": [
+        {
+         "heading": "Spondylolisthesis",
+         "text": "Forward slip of one vertebra on the one below, most often L4-L5 and L5-S1. Isthmic type (pars defect) in adolescents and young adults; degenerative type usually over 50. May cause low back pain, radiculopathy or stenosis symptoms."
+        },
+        {
+         "heading": "Spondylolysis",
+         "text": "Defect or stress fracture of the pars interarticularis, usually L5, from repeated hyperextension and rotation (gymnastics, football, weightlifting). Pain worse with activity and extension. Bilateral defects can lead to spondylolisthesis. Oblique X-ray: \"Scotty dog\" collar."
+        },
+        {
+         "heading": "Spondylosis",
+         "text": "General degeneration: disc desiccation, osteophytes, facet arthropathy. Can narrow the foramina and canal, causing root compression or, when severe, myelopathy. MRI shows disc degeneration and neural compression."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Stork test",
+         "aka": "One leg standing test, one leg extension test, Micheli's",
+         "positive": "Localized pain specific to the involved segment.",
+         "also": "Can also test for facet syndrome."
+        },
+        {
+         "name": "Passive lumbar extension",
+         "positive": "Localized pain specific to the involved segment."
+        }
+       ],
+       "protocols": [
+        "spondy",
+        "dspondy"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-plexus",
+     "title": "Brachial plexus and thoracic outlet",
+     "intro": "The brachial plexus (C5 to T1) supplies the shoulder, arm and hand.",
+     "topics": [
+      {
+       "id": "o-brachial",
+       "title": "Brachial plexopathy",
+       "blocks": [
+        {
+         "text": "Injury or dysfunction of the brachial plexus from trauma (high-velocity accidents, traction), compression (tumor, hematoma, prolonged pressure), inflammation (Parsonage-Turner) or surgery. Pain, numbness, tingling or weakness, often non-dermatomal depending on the trunk involved. Atrophy in chronic or severe cases."
+        },
+        {
+         "heading": "Clues it is the plexus, not a root",
+         "bullets": [
+          "Non-dermatomal sensory loss",
+          "More than one peripheral nerve territory (radial and ulnar)",
+          "Worse with shoulder movement rather than neck movement",
+          "Recent trauma or surgery near the shoulder or neck"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Shoulder depression test",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Morley's compression",
+         "aka": "Doorbell sign",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        },
+        {
+         "name": "Brachial plexus tension test (BPTT)",
+         "positive": "Recreation of sharp, shooting pain and/or numbness, burning and tingling down the affected arm."
+        }
+       ],
+       "protocols": [
+        "stinger",
+        "neuritis"
+       ]
+      },
+      {
+       "id": "o-tos",
+       "title": "Thoracic outlet syndrome",
+       "blocks": [
+        {
+         "text": "Compression of the brachial plexus, subclavian artery or vein between the clavicle and first rib."
+        },
+        {
+         "heading": "Neurogenic TOS (about 90 to 95%)",
+         "text": "Usually the lower trunk (C8 to T1). Causes: cervical rib, scalene hypertrophy, posture, repeated overhead work.",
+         "bullets": [
+          "Pain, numbness, tingling in the neck, shoulder, arm and hand, often non-dermatomal",
+          "Hand weakness or clumsiness with the arm raised",
+          "Decreased grip, ulnar sensory change, atrophy in chronic cases"
+         ]
+        },
+        {
+         "heading": "Vascular TOS (5 to 10%)",
+         "bullets": [
+          "Arterial (often a cervical rib): cold, pale limb, weak pulse, claudication with use, bruits",
+          "Venous (Paget-Schroetter, overhead activity or thrombosis): arm swelling, cyanosis, heaviness, prominent veins, possible DVT"
+         ]
+        },
+        {
+         "heading": "Diagnosis",
+         "text": "Neurogenic: clinical exam plus EMG/NCS. Vascular: imaging (Doppler, CT angiography, venography). Adson's, Roos and Wright's help but are not definitive alone."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Allen maneuver",
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+        },
+        {
+         "name": "Adson's test",
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+        },
+        {
+         "name": "Halstead's maneuver",
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+        },
+        {
+         "name": "Eden's",
+         "aka": "Costoclavicular maneuver, military brace",
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+        },
+        {
+         "name": "Wright's hyperabduction test",
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm."
+        },
+        {
+         "name": "Roos test",
+         "aka": "Elevated arm stress test (EAST)",
+         "positive": "No radial pulse, diminished radial pulse, reproduction of neurogenic symptoms such as paresthesia down the arm, especially in the medial forearm. Claw hand, or unable to finish the test."
+        },
+        {
+         "name": "Shoulder girdle passive elevation",
+         "aka": "Cyriax release, thoracic distraction",
+         "positive": "Paresthesia increases at first.",
+         "note": "Release phenomenon: numbness, burning and tingling increase as pressure comes off the subclavian neurovascular bundle and blood flow returns."
+        }
+       ],
+       "protocols": [
+        "tos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-shoulder",
+     "title": "Shoulder",
+     "intro": "The glenohumeral joint trades stability for motion. Static stabilizers: labrum, capsule, glenohumeral ligaments. Dynamic: the rotator cuff (supraspinatus, infraspinatus, teres minor, subscapularis), plus deltoid, trapezius and scapular muscles. Where it hurts is a clue: lateral shoulder suggests rotator cuff, top of the shoulder suggests AC joint, deep and poorly localized suggests glenohumeral joint or labrum.",
+     "topics": [
+      {
+       "id": "o-instab",
+       "title": "Shoulder instability (anterior and posterior)",
+       "blocks": [
+        {
+         "text": "Abnormal movement of the humeral head on the glenoid from capsulolabral injury, laxity or muscle dysfunction. Anterior instability usually follows a traumatic dislocation in abduction and external rotation (Bankart lesion). Posterior is less common: repeated microtrauma (pushing, axial load with the arm flexed, lineman, lifters) or seizures and electric shock."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Shoulder \"giving way\" in certain positions",
+          "Anterior: pain or apprehension with overhead or throwing motions",
+          "Posterior: poorly localized posterior pain, worse pushing, horizontal adduction, internal rotation",
+          "History of dislocation or subluxation",
+          "Neuro exam normal unless a nerve was injured in a dislocation"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Apprehension test",
+         "positive": "Apprehension, hypermobility, sharp pain in the anterior shoulder.",
+         "note": "Anterior"
+        },
+        {
+         "name": "Relocation",
+         "positive": "Alleviation of apprehension, hypermobility and sharp anterior shoulder pain.",
+         "note": "Anterior"
+        },
+        {
+         "name": "Surprise test",
+         "aka": "Anterior release",
+         "positive": "Apprehension, hypermobility, sharp pain in the anterior shoulder.",
+         "note": "Anterior"
+        },
+        {
+         "name": "Load and shift test",
+         "positive": "Hypermobility anteriorly and/or posteriorly.",
+         "also": "Can also test for SLAP lesion: deep sharp pain in the GH joint.",
+         "note": "Posterior"
+        },
+        {
+         "name": "Jerk test",
+         "positive": "Jerk or clunk as the humeral head subluxes posteriorly off the glenoid.",
+         "also": "Can also test for SLAP lesion: deep sharp pain in the GH joint.",
+         "note": "Posterior"
+        },
+        {
+         "name": "Kim test",
+         "positive": "Clunk or posterior shoulder pain.",
+         "also": "Can also test for SLAP lesion: deep sharp pain in the GH joint.",
+         "note": "Posterior"
+        }
+       ],
+       "protocols": [
+        "instab"
+       ]
+      },
+      {
+       "id": "o-shdisloc",
+       "title": "Anterior shoulder dislocation",
+       "blocks": [],
+       "tests": [
+        {
+         "name": "Dugas test",
+         "positive": "Patient cannot lift the elbow from the chest or cannot lower the elbow to the chest."
+        }
+       ],
+       "protocols": [
+        "shdisloc"
+       ],
+       "refer": "Red flag: outside our scope. Refer to the ER immediately."
+      },
+      {
+       "id": "o-slap",
+       "title": "Labral derangement and SLAP lesion",
+       "blocks": [
+        {
+         "text": "Injury or degeneration of the glenoid labrum, which deepens the socket and anchors the capsule, ligaments and long head of biceps. SLAP (superior labrum anterior to posterior) tears are the most common in overhead athletes: repeated throwing or swimming, a fall on an outstretched hand, or sudden traction on the biceps. Bankart lesions (anteroinferior) follow anterior dislocation."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Deep, poorly localized ache, worse overhead or across the body",
+          "Clicking, locking or catching",
+          "Pain or weakness with resisted elbow flexion or supination (SLAP)",
+          "Often coexists with instability or biceps pathology",
+          "Strength and range may look normal; specific loading reproduces it"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Kim II",
+         "aka": "Biceps load test",
+         "positive": "Apprehension and/or deep pain."
+        },
+        {
+         "name": "O'Brien test",
+         "aka": "Active compression test",
+         "positive": "Increased deep or sharp pain with internal rotation, relieved with external rotation.",
+         "note": "Superior shoulder pain in the external rotation position can indicate AC joint pathology."
+        },
+        {
+         "name": "Crank test",
+         "positive": "Clunk, click, shift or deep pain."
+        }
+       ],
+       "protocols": [
+        "slap"
+       ]
+      },
+      {
+       "id": "o-biceps",
+       "title": "Bicipital tendinopathy and THL",
+       "blocks": [
+        {
+         "text": "Degenerative or inflammatory change of the long head of biceps in the bicipital groove. It anchors on the superior glenoid tubercle and merges with the superior labrum, so it often contributes to SLAP lesions. Usually repeated overhead motion, often with rotator cuff dysfunction or subacromial impingement."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Anterior shoulder pain, may run down the biceps",
+          "Worse overhead or with resisted elbow flexion or supination",
+          "Tender bicipital groove",
+          "Crepitus, snapping or pain with rotation (tendon instability)"
+         ]
+        },
+        {
+         "heading": "Transverse humeral ligament tear",
+         "text": "The THL holds the tendon in the groove. A tear lets the tendon sublux or dislocate: anterior pain, snapping or shifting, tenderness lateral to the lesser tuberosity."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Yergason's test",
+         "positive": "Tendon snapping out of the bicipital groove or localized dull achy pain.",
+         "also": "Can also test for SLAP lesion: deep sharp pain at the superior shoulder."
+        },
+        {
+         "name": "Speed's test",
+         "positive": "Dull achy pain in the bicipital groove and/or weakness.",
+         "also": "Can also test for SLAP lesion: deep sharp pain at the superior shoulder."
+        },
+        {
+         "name": "Transverse humeral ligament test",
+         "positive": "Snapping or dislocating of the biceps tendon from the groove, or dull achy pain."
+        },
+        {
+         "name": "Upper cut test",
+         "positive": "Reproduction of pain in the bicipital groove.",
+         "note": "Biceps pathology"
+        }
+       ],
+       "protocols": [
+        "biceps"
+       ]
+      },
+      {
+       "id": "o-subacromial",
+       "title": "Subacromial bursitis and impingement",
+       "blocks": [
+        {
+         "text": "The bursa sits between the cuff (especially supraspinatus) and the acromion. Repeated overhead motion compresses the tendons and bursa. Contributing: cuff tendinopathy, scapular dyskinesis, a curved or hooked acromion. Acute bursitis can follow a direct blow or a sudden increase in use."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Lateral or anterolateral pain over the deltoid, worse with elevation",
+          "Painful arc, especially 70 to 120 degrees of abduction",
+          "Night pain lying on the affected side",
+          "Tender greater tuberosity or subacromial area",
+          "Positive Neer's, Hawkins-Kennedy and painful arc",
+          "Passive range usually kept but painful at end-range",
+          "Weakness if the cuff is also involved"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Hawkins-Kennedy test",
+         "positive": "Recreation of sharp localized pain to the subacromial space."
+        },
+        {
+         "name": "Neer's test",
+         "positive": "Recreation of sharp localized pain to the subacromial space."
+        },
+        {
+         "name": "Painful arc test",
+         "positive": "Pain between 60 and 120 degrees of shoulder abduction.",
+         "note": "Sharp superior shoulder pain between 170 and 180 degrees indicates AC joint pathology."
+        },
+        {
+         "name": "Dawbarn's pushbutton",
+         "positive": "Pain decreases or goes away with 90 degrees of shoulder abduction.",
+         "note": "Subacromial bursitis"
+        }
+       ],
+       "protocols": [
+        "shoulder",
+        "calcific"
+       ]
+      },
+      {
+       "id": "o-postimp",
+       "title": "Posterior impingement",
+       "blocks": [
+        {
+         "text": "Internal impingement of supraspinatus and infraspinatus between the greater tuberosity and the posterosuperior glenoid in late cocking. Common in pitchers, swimmers and tennis players. Contributing: GIRD, posterior capsule tightness, scapular dyskinesis, anterior instability."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Posterosuperior pain in maximal abduction and external rotation",
+          "Posterior tenderness and posterior capsule tightness",
+          "Often with PASTA lesions, SLAP tears or anterior instability",
+          "Strength near normal"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Posterior impingement sign",
+         "positive": "Recreation of sharp posterior joint line pain."
+        }
+       ],
+       "protocols": [
+        "shoulder"
+       ]
+      },
+      {
+       "id": "o-frozen",
+       "title": "Frozen shoulder vs. pseudo frozen shoulder",
+       "blocks": [
+        {
+         "text": "True frozen shoulder (adhesive capsulitis): idiopathic contracture of the capsule, especially the coracohumeral ligament and rotator interval. Both active and passive motion are lost in a capsular pattern: external rotation most, then abduction, then internal rotation. Treat with capsular stretching and mobilization over time."
+        },
+        {
+         "text": "Pseudo frozen shoulder: motion loss from pain inhibition, cuff pathology, arthritis or a space-occupying lesion. Passive motion may be kept or limited in a non-capsular pattern. Treat the underlying cause."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Coracoid pain test",
+         "positive": "Separates true from pseudo frozen shoulder when coracoid pain is 3 or more points higher than the AC joint and/or subacromial space."
+        }
+       ],
+       "protocols": [
+        "frozen"
+       ]
+      },
+      {
+       "id": "o-ac",
+       "title": "AC joint sprain",
+       "blocks": [
+        {
+         "text": "Injury to the AC and coracoclavicular ligaments, from mild stretch to complete rupture with separation. Usually a fall onto the point of the shoulder with the arm adducted; less often a fall on an outstretched hand or heavy overhead lifting."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Pinpoint tenderness on top of the shoulder, swelling or deformity in higher grades",
+          "Pain with cross-body adduction, overhead lifting, lying on that side",
+          "Positive cross-body adduction, Paxinos and AC shear tests",
+          "Type III or higher: step-off of the distal clavicle",
+          "Chronic: crepitus, weakness, activity pain"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Paxinos test",
+         "positive": "Recreation of sharp localized pain at the AC joint."
+        },
+        {
+         "name": "Cross body adduction test",
+         "positive": "Recreation of sharp localized pain at the AC joint."
+        },
+        {
+         "name": "AC resisted extension test",
+         "positive": "Recreation of sharp localized pain at the AC joint."
+        }
+       ],
+       "protocols": [
+        "acjoint",
+        "dco"
+       ]
+      },
+      {
+       "id": "o-cuff",
+       "title": "Rotator cuff pathologies",
+       "blocks": [
+        {
+         "text": "Supraspinatus starts abduction; infraspinatus and teres minor externally rotate; subscapularis internally rotates and stabilizes anteriorly. Pathology ranges from tendinopathy to full-thickness tears, from overuse, age-related degeneration or trauma. Supraspinatus is involved most often."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Lateral or posterolateral pain, can reach mid-humerus",
+          "Weakness: abduction (supraspinatus), external rotation (infraspinatus, teres minor), internal rotation (subscapularis)",
+          "Painful arc 60 to 120 degrees",
+          "Night pain on the affected side",
+          "Full-thickness tears: atrophy, marked weakness, cannot start the movement"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Drop arm test",
+         "aka": "Codman's",
+         "positive": "Dull achy pain or inability to hold the arm against gravity.",
+         "note": "Supraspinatus"
+        },
+        {
+         "name": "Empty can test",
+         "aka": "Jobe",
+         "positive": "Weakness and/or dull achy pain.",
+         "note": "Supraspinatus"
+        },
+        {
+         "name": "Lift-off",
+         "aka": "Gerber's",
+         "positive": "Inability to lift the hand from the lower back.",
+         "note": "Subscapularis"
+        },
+        {
+         "name": "Belly press",
+         "positive": "Inability to press into the stomach.",
+         "note": "Subscapularis"
+        },
+        {
+         "name": "Bear hug test",
+         "positive": "Inability to resist the external rotation force, weakness, dull achy pain.",
+         "note": "Subscapularis"
+        },
+        {
+         "name": "External rotation strength test",
+         "positive": "Inability to resist the internal rotation force, weakness, dull achy pain.",
+         "note": "Infraspinatus"
+        },
+        {
+         "name": "Shrug sign",
+         "positive": "Scapula elevates as compensation.",
+         "note": "Likely a full thickness tear"
+        },
+        {
+         "name": "Rent test",
+         "positive": "Rent or divot felt on palpation.",
+         "note": "Likely a full thickness tear"
+        }
+       ],
+       "protocols": [
+        "rctear",
+        "shoulder",
+        "rcrepair"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-elbow",
+     "title": "Elbow",
+     "intro": "Humeroulnar, humeroradial and proximal radioulnar joints. Static stability from bony fit, capsule, UCL and RCL; dynamic from biceps, brachialis, brachioradialis, triceps and anconeus.",
+     "topics": [
+      {
+       "id": "o-elbowlig",
+       "title": "Ligamentous instability",
+       "blocks": [],
+       "tests": [
+        {
+         "name": "Elbow varus test",
+         "positive": "Hypermobility, localized sharp pain."
+        },
+        {
+         "name": "Elbow valgus test",
+         "positive": "Hypermobility, localized sharp pain."
+        },
+        {
+         "name": "Moving valgus",
+         "positive": "Hypermobility, localized sharp pain."
+        }
+       ],
+       "protocols": [
+        "veo"
+       ]
+      },
+      {
+       "id": "o-plri",
+       "title": "Posterolateral rotary instability",
+       "blocks": [],
+       "tests": [
+        {
+         "name": "Chair or book lift test",
+         "positive": "Pain, apprehension, clicking or locking at the elbow."
+        },
+        {
+         "name": "Posterolateral rotary drawer test",
+         "positive": "Dimpling and pain.",
+         "note": "Radial head subluxation"
+        }
+       ],
+       "protocols": [
+        "nursemaid"
+       ]
+      },
+      {
+       "id": "o-lacertus",
+       "title": "Bicipital aponeurosis pathology",
+       "blocks": [
+        {
+         "text": "The bicipital aponeurosis (lacertus fibrosus) fans medially across the antecubital fossa into the forearm fascia. It spreads biceps load away from the radial tuberosity, anchors the tendon medially and protects the median nerve and brachial artery. Check its continuity in any distal biceps injury."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Bicipital aponeurosis flex test",
+         "positive": "Inability to feel or hook the aponeurosis."
+        },
+        {
+         "name": "Hook test",
+         "positive": "Inability to feel or hook the aponeurosis."
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "o-tennis",
+       "title": "Lateral epicondylitis",
+       "blocks": [
+        {
+         "text": "Overuse tendinopathy of the wrist extensor origin, mostly ECRB: microtearing and degeneration, not true inflammation. Repeated wrist extension, supination or gripping under load. Affects laborers and desk workers, not only racquet players."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Lateral elbow pain, worse with resisted wrist or middle finger extension",
+          "Worse gripping, lifting or carrying with the elbow straight",
+          "Point tenderness 1 to 2 cm distal and anterior to the lateral epicondyle",
+          "Weaker grip with the elbow extended",
+          "No sensory or reflex change"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Maudsley's",
+         "positive": "Localized pain at the lateral epicondyle."
+        },
+        {
+         "name": "Mill's test",
+         "positive": "Localized pain at the lateral epicondyle."
+        },
+        {
+         "name": "Cozen's",
+         "positive": "Localized pain at the lateral epicondyle."
+        }
+       ],
+       "protocols": [
+        "tennis"
+       ]
+      },
+      {
+       "id": "o-radial",
+       "title": "Radial neuritis (radial tunnel syndrome)",
+       "blocks": [
+        {
+         "text": "Compression of the posterior interosseous nerve in the radial tunnel, usually at the arcade of Frohse (supinator edge). Repeated pronation and supination with forceful gripping or tool use. A nerve entrapment, not a tendinopathy."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Deep aching in the proximal dorsal forearm, 3 to 5 cm distal to the lateral epicondyle",
+          "Worse with resisted supination or middle finger extension",
+          "No focal tenderness at the epicondyle; Cozen's and Mill's negative or equivocal",
+          "No sensory loss in classic PIN entrapment (if present, think more proximal radial nerve or superficial radial nerve, Wartenberg's)"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Radial tunnel test",
+         "positive": "Weakness of 3rd digit extension, pain 3 to 5 cm distal to the lateral epicondyle."
+        }
+       ],
+       "protocols": [
+        "radialtunnel"
+       ]
+      },
+      {
+       "id": "o-golfer",
+       "title": "Medial epicondylitis",
+       "blocks": [
+        {
+         "text": "Overuse tendinopathy of the common flexor-pronator origin (mainly flexor carpi radialis; also pronator teres, palmaris longus, FCU, FDS). Repeated wrist flexion, pronation and gripping: golfers, pitchers, lifters, manual workers."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Medial elbow pain, worse with resisted wrist flexion and pronation, gripping or throwing",
+          "Point tenderness over the medial epicondyle",
+          "Pain on passive wrist extension with the elbow straight",
+          "Valgus stress stable (separates it from UCL injury)",
+          "No neurological deficit unless ulnar neuritis coexists"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Reverse Cozen's",
+         "positive": "Localized pain at the medial epicondyle."
+        }
+       ],
+       "protocols": [
+        "golfer"
+       ]
+      },
+      {
+       "id": "o-cubital",
+       "title": "Cubital tunnel syndrome (peripheral neuritis)",
+       "blocks": [
+        {
+         "text": "Second most common entrapment after carpal tunnel: the ulnar nerve in the cubital tunnel (medial epicondyle, olecranon, Osborne's ligament). Elbow flexion tightens the tunnel. Causes: leaning on the elbow, repeated flexion (throwers, drivers), trauma, osteophytes, nerve subluxation."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Aching medial elbow and ulnar forearm",
+          "Numbness and tingling in the 4th and 5th digits, worse with elbow flexion and at night",
+          "Clumsy grip and fine motor tasks",
+          "Advanced: atrophy of first dorsal interosseous and hypothenar",
+          "Possible snapping of the nerve"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Elbow flexion test",
+         "positive": "Paresthesia along the ulnar distribution.",
+         "note": "Tests for both peripheral neuropathy and cubital tunnel syndrome."
+        },
+        {
+         "name": "Ulnar Tinel's",
+         "positive": "Paresthesia along the ulnar distribution."
+        }
+       ],
+       "protocols": [
+        "cubital"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-wrist",
+     "title": "Wrist and hand",
+     "intro": "Radiocarpal, midcarpal and distal radioulnar joints. Stability from radiocarpal, ulnocarpal and intercarpal ligaments and the TFCC; dynamic control from FCR, FCU, ECRL, ECRB and ECU.",
+     "topics": [
+      {
+       "id": "o-wristlig",
+       "title": "Ligamentous instability and scaphoid fracture",
+       "blocks": [
+        {
+         "text": "Scapholunate ligament (intrinsic), RCL and UCL (extrinsic). Usually a fall on an outstretched hand. Scaphoid fracture is the most common carpal fracture and shares the mechanism."
+        },
+        {
+         "heading": "Where it hurts",
+         "bullets": [
+          "Scapholunate: dorsoradial pain, worse with extension or loading",
+          "RCL: radial-sided pain, worse with ulnar deviation or gripping",
+          "UCL: ulnar-sided pain, worse with radial deviation or twisting",
+          "Scaphoid fracture: deep radial pain in the anatomic snuffbox, worse with extension and axial load; pain with axial thumb compression"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Wrist varus test",
+         "positive": "Hypermobility and/or sharp localized pain."
+        },
+        {
+         "name": "Wrist valgus test",
+         "positive": "Hypermobility and/or sharp localized pain."
+        },
+        {
+         "name": "Scaphoid shift",
+         "aka": "Watson's",
+         "positive": "Clunk and/or sharp localized pain."
+        }
+       ],
+       "protocols": [
+        "slinstab",
+        "scaphoid"
+       ]
+      },
+      {
+       "id": "o-tfcc",
+       "title": "TFCC and DRUJ pathology",
+       "blocks": [
+        {
+         "text": "The TFCC (articular disc, dorsal and volar radioulnar ligaments, meniscus homologue, ulnolunate and ulnotriquetral ligaments, ECU sheath) is the main stabilizer of the DRUJ and carries axial load from the carpus to the ulna."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Ulnar-sided wrist pain, worse twisting or gripping",
+          "Painful click or catch with rotation or weight bearing",
+          "Tender at the fovea (just distal to the ulnar styloid)",
+          "Weaker grip, sense of instability with pushing",
+          "No sensory change (unlike ulnar nerve entrapment)"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "UMT test",
+         "positive": "Excessive laxity and/or localized sharp pain."
+        },
+        {
+         "name": "Ulnar fovea sign",
+         "positive": "Intense pain in the area.",
+         "note": "Ulnotriquetral"
+        },
+        {
+         "name": "DRUJ ballottement",
+         "aka": "Shear test, compression",
+         "positive": "Click, clunk, shift or pain.",
+         "note": "DRUJ interosseous ligament pathology"
+        }
+       ],
+       "protocols": [
+        "tfcc"
+       ]
+      },
+      {
+       "id": "o-dequervain",
+       "title": "De Quervain's tenosynovitis",
+       "blocks": [
+        {
+         "text": "Stenosing tenosynovitis of the first dorsal compartment (APL and EPB). Repeated lifting, texting or grasping: new parents, gamers, manual workers."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Sharp pain over the radial styloid, worse with thumb movement or gripping",
+          "Swelling and tenderness at the radial styloid",
+          "Pain with resisted thumb abduction or extension",
+          "Tendon sticking or creaking",
+          "No crepitus or deformity (unlike CMC arthritis); no sensory change"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Finkelstein test",
+         "positive": "Sharp localized pain in the APL and EPB tendons on the lateral wrist."
+        }
+       ],
+       "protocols": [
+        "dequervain"
+       ]
+      },
+      {
+       "id": "o-thumb",
+       "title": "Thumb CMC osteoarthritis and thumb sprain",
+       "blocks": [
+        {
+         "heading": "CMC osteoarthritis",
+         "text": "Wear of the first CMC joint (metacarpal base on the trapezium) with osteophytes and subluxation. Gradual pain at the thumb base, worse pinching, twisting or gripping (jars, keys). Tenderness, crepitus, swelling, weak pinch. Most often middle-aged to older women."
+        },
+        {
+         "heading": "Thumb sprain (UCL)",
+         "text": "MCP ulnar collateral ligament injury from forced abduction or hyperextension (falling with a ski pole). Pain, swelling and bruising at the ulnar MCP, weak pinch, laxity on valgus stress. Complete tears may include an avulsion or a Stener lesion."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Thumb grind test",
+         "aka": "Scour",
+         "positive": "Crepitus, grinding and pain."
+        }
+       ],
+       "protocols": [
+        "skier"
+       ]
+      },
+      {
+       "id": "o-ulnarpalsy",
+       "title": "Ulnar nerve paralysis",
+       "blocks": [
+        {
+         "text": "Severe or prolonged ulnar nerve injury, at the elbow (cubital tunnel) or wrist (Guyon's canal), with lasting motor and sensory loss. Causes: fractures or dislocations, prolonged compression, untreated cubital tunnel syndrome, surgery."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Persistent numbness in the ring and little fingers",
+          "Hypothenar and first dorsal interosseous atrophy",
+          "Claw hand",
+          "Weak grip and poor fine motor control",
+          "Froment's sign; Wartenberg's sign (little finger stays abducted)",
+          "Guyon's canal lesions usually spare the dorsal hand"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Froment's test",
+         "positive": "Flexion of the terminal phalanx of the thumb."
+        },
+        {
+         "name": "Jeanne's sign",
+         "positive": "Hyperextension of the thumb MCP joint."
+        }
+       ],
+       "protocols": [
+        "guyon",
+        "cubital"
+       ]
+      },
+      {
+       "id": "o-cts",
+       "title": "Carpal tunnel syndrome",
+       "blocks": [
+        {
+         "text": "Median nerve compression in the carpal tunnel, the most common entrapment. Repeated wrist and hand use, vibration; linked to diabetes, hypothyroidism, pregnancy, RA and obesity; sometimes a ganglion or tumor."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Numbness, tingling or burning in the thumb, index, middle and radial half of the ring finger",
+          "Worse at night; shakes the hand out",
+          "Thenar weakness or atrophy (abductor pollicis brevis)",
+          "Weak grip, trouble buttoning or writing",
+          "Unlike cervical radiculopathy: symptoms stay distal to the wrist. Unlike pronator teres syndrome: no forearm pain, has night symptoms"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Phalen's",
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+        },
+        {
+         "name": "Modified Phalen's",
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+        },
+        {
+         "name": "Reverse Phalen's",
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+        },
+        {
+         "name": "Carpal compression",
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+        },
+        {
+         "name": "Median Tinel's",
+         "positive": "Recreation of sharp/shooting pain and/or numbness, burning or tingling in the median distribution."
+        }
+       ],
+       "protocols": [
+        "cts"
+       ]
+      },
+      {
+       "id": "o-vascular",
+       "title": "Vascular insufficiency (radial and ulnar arteries)",
+       "blocks": [
+        {
+         "text": "Poor perfusion through the palmar arches from compression, trauma (hypothenar hammer syndrome), vasospasm (Raynaud's) or occlusive disease. Risk: smoking, vibration, autoimmune disease, diabetes."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Cold sensitivity, color change (white, blue, red)",
+          "Cramping or fatigue with use",
+          "Patchy, non-dermatomal numbness",
+          "Slow capillary refill, weak or absent pulses",
+          "Severe: fingertip ulcers, shiny skin, necrosis"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Allen test",
+         "positive": "Increased refill time on either the ulnar or radial artery."
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "o-avn",
+       "title": "Avascular necrosis (scaphoid and lunate)",
+       "blocks": [
+        {
+         "text": "Scaphoid AVN (Preiser's when non-traumatic) usually follows a waist fracture. Lunate AVN (Kienböck's) is multifactorial: repeated loading, ulnar variance, trauma. Risk: fractures, smoking, lupus, sickle cell, steroids, alcohol."
+        },
+        {
+         "heading": "Presentation",
+         "bullets": [
+          "Deep, dull, persistent wrist pain worse with gripping or axial load",
+          "Stiffness, especially extension and radial deviation",
+          "Tender snuffbox (scaphoid) or central carpus (lunate)",
+          "No dermatomal loss or Tinel's",
+          "Advanced: carpal collapse on imaging"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Finsterer test",
+         "positive": "Diffuse pain around the location of the AVN."
+        }
+       ],
+       "protocols": [
+        "kienbock",
+        "scaphoid"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-hip",
+     "title": "Hip and SI joint",
+     "intro": "Ball-and-socket hip with a deep acetabulum, strong capsule and muscles. The SI joint transfers load between spine and legs with little motion, held by strong ligaments.",
+     "topics": [
+      {
+       "id": "o-hipjoint",
+       "title": "Hip capsule, labrum and osteoarthritis",
+       "blocks": [
+        {
+         "heading": "Capsule",
+         "bullets": [
+          "Laxity: anterior pain, giving way, too much external rotation and extension",
+          "Tightness: deep ache, stiffness, limited internal rotation and flexion"
+         ]
+        },
+        {
+         "heading": "Labral derangement",
+         "text": "Tear or detachment of the acetabular labrum: groin pain, clicking or locking, often with FAI, especially in flexion and internal rotation."
+        },
+        {
+         "heading": "Osteoarthritis",
+         "text": "Deep anterior or lateral ache, morning stiffness under 30 minutes, losing internal rotation and flexion."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Log roll",
+         "positive": "OA: pain and crepitus. Labrum: deep pain and clicking. Capsule laxity: excessive internal or external rotation."
+        },
+        {
+         "name": "Dial test",
+         "positive": "Capsule laxity: excessive internal or external rotation, or 45 degrees of hip external rotation."
+        },
+        {
+         "name": "Patrick FABER",
+         "positive": "Capsule tightness: lateral pain. Groin strain: anterior pain. SIJ dysfunction: posterior pain."
+        },
+        {
+         "name": "Hip scour",
+         "positive": "Deep pain, clicking or catching, grinding, crepitus.",
+         "note": "Labrum"
+        },
+        {
+         "name": "Hip quadrant test",
+         "positive": "Deep pain, clicking or catching, grinding, crepitus.",
+         "note": "Labrum"
+        }
+       ],
+       "protocols": [
+        "hipoa",
+        "fai"
+       ]
+      },
+      {
+       "id": "o-fai",
+       "title": "Femoroacetabular impingement (FAI)",
+       "blocks": [
+        {
+         "text": "Contact between the femoral head-neck junction and acetabular rim from a cam (femoral) or pincer (acetabular) shape. Deep groin pain with flexion, adduction and internal rotation (squatting, sitting), stiffness, clicking or catching."
+        }
+       ],
+       "tests": [
+        {
+         "name": "FADDIR",
+         "aka": "FAIR",
+         "positive": "Groin pain or sharp pinching pain in the anterior hip."
+        }
+       ],
+       "protocols": [
+        "fai"
+       ]
+      },
+      {
+       "id": "o-hiptight",
+       "title": "Muscle tightness and glute med weakness",
+       "blocks": [],
+       "tests": [
+        {
+         "name": "Thomas",
+         "positive": "Iliopsoas: hip flexion. ITB: external rotation of the hip."
+        },
+        {
+         "name": "Modified Thomas",
+         "positive": "Iliopsoas: hip flexion above 0 degrees. ITB: external rotation of the hip."
+        },
+        {
+         "name": "Kendall's sign",
+         "positive": "Rectus femoris: less than 80 degrees of knee flexion."
+        },
+        {
+         "name": "Ober's",
+         "positive": "ITB: the leg stays abducted."
+        },
+        {
+         "name": "Trendelenburg",
+         "positive": "The hip drops on the side opposite the involved side."
+        }
+       ],
+       "protocols": [
+        "gtps",
+        "hipflexor"
+       ]
+      },
+      {
+       "id": "o-sij",
+       "title": "SI joint dysfunction",
+       "blocks": [
+        {
+         "text": "Impaired load transfer through the SI joint. Instability or hypermobility comes from ligament laxity, trauma, uneven repeated loading or hormonal change (pregnancy, postpartum): posterior pelvic pain, feeling unstable, overactive lumbopelvic muscles."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Active straight leg raise",
+         "positive": "Pelvic instability: the leg lifts more easily and with less pain when the pelvis is supported."
+        },
+        {
+         "name": "Iliac compression",
+         "positive": "Recreation or exacerbation of SI pain."
+        },
+        {
+         "name": "Iliac distraction",
+         "positive": "Recreation or exacerbation of SI pain."
+        },
+        {
+         "name": "Thigh thrust",
+         "positive": "Recreation or exacerbation of SI pain."
+        },
+        {
+         "name": "Sacral thrust",
+         "positive": "Recreation or exacerbation of SI pain."
+        },
+        {
+         "name": "Gaenslen's",
+         "positive": "Recreation or exacerbation of SI pain."
+        },
+        {
+         "name": "Hibbs",
+         "positive": "Recreation or exacerbation of SI pain."
+        },
+        {
+         "name": "Yeoman's",
+         "positive": "Recreation or exacerbation of SI pain."
+        }
+       ],
+       "protocols": [
+        "sij"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-knee",
+     "title": "Knee",
+     "intro": "A hinge with slight rotation. ACL and PCL control front-back translation and rotation; MCL and LCL resist valgus and varus. The menisci spread load.",
+     "topics": [
+      {
+       "id": "o-kneelig",
+       "title": "Ligamentous instability",
+       "blocks": [
+        {
+         "text": "Stretched, torn or insufficient ligaments: giving way with cutting, pivoting or decelerating, with pain, swelling, popping or locking. Chronic instability raises the risk of meniscal injury and early degeneration."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Varus and valgus stress",
+         "positive": "Sharp localized pain and/or hypermobility."
+        },
+        {
+         "name": "Anterior drawer",
+         "positive": "Sharp localized pain and/or hypermobility."
+        },
+        {
+         "name": "Posterior drawer",
+         "positive": "Sharp localized pain and/or hypermobility."
+        },
+        {
+         "name": "Lachman's",
+         "positive": "Sharp localized pain and/or hypermobility."
+        },
+        {
+         "name": "Lateral pivot shift",
+         "aka": "MacIntosh",
+         "positive": "Clunk with extension and possible sharp localized pain."
+        },
+        {
+         "name": "Quadriceps active test",
+         "aka": "Active drawer",
+         "positive": "Anterior shift of the tibia from the posterior sag to neutral."
+        }
+       ],
+       "protocols": [
+        "aclnonop",
+        "mcl",
+        "lcl",
+        "pcl",
+        "aclr"
+       ]
+      },
+      {
+       "id": "o-meniscus",
+       "title": "Meniscal derangement",
+       "blocks": [
+        {
+         "text": "Medial or lateral meniscus tear from twisting or pivoting, or degeneration. Joint line pain, swelling, less motion, locking, clicking or catching, trouble fully extending."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Apley's compression",
+         "positive": "Clicking, catching, popping, joint line pain."
+        },
+        {
+         "name": "Thessaly's",
+         "positive": "Clicking, catching, popping, joint line pain."
+        },
+        {
+         "name": "McMurray's",
+         "positive": "Clicking, catching, popping, joint line pain."
+        },
+        {
+         "name": "Joint line tenderness",
+         "positive": "Pain on lateral palpation with external tibial rotation indicates the lateral meniscus; pain on medial palpation with internal tibial rotation indicates the medial meniscus. Both are specific to the anterior horn."
+        }
+       ],
+       "protocols": [
+        "meniscus"
+       ]
+      },
+      {
+       "id": "o-pfps",
+       "title": "Patellofemoral pain (PFS, PFPS)",
+       "blocks": [
+        {
+         "text": "Anterior knee pain from the patellofemoral joint, often maltracking with weak or imbalanced quads, hip abductors and core. Diffuse ache around or behind the patella, worse squatting, stairs, running or prolonged sitting (theater sign)."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Waldron's",
+         "positive": "Lateral patellar tracking and/or localized pain."
+        }
+       ],
+       "protocols": [
+        "pfps"
+       ]
+      },
+      {
+       "id": "o-chondro",
+       "title": "Chondromalacia patella",
+       "blocks": [
+        {
+         "text": "Softening and wear of the cartilage under the patella from chronic maltracking or repeated stress. Anterior pain with deep flexion (squats, stair descent, sitting) and crepitus."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Clarke's test",
+         "aka": "Patellar grind",
+         "positive": "Lateral patellar tracking, localized pain, crepitus."
+        }
+       ],
+       "protocols": [
+        "pfps",
+        "kneeoa"
+       ]
+      },
+      {
+       "id": "o-patdisloc",
+       "title": "Patellar dislocation",
+       "blocks": [
+        {
+         "text": "The patella displaces out of the trochlear groove, usually laterally, from twisting or a blow. Risk: laxity, shallow groove, poor muscle control. Sudden painful shift, swelling, cannot bear weight. Afterward: recurrent instability, apprehension, MPFL or cartilage damage."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Patellar apprehension",
+         "positive": "Apprehension, localized pain, excessive inferolateral patellar translation."
+        }
+       ],
+       "protocols": [
+        "patdisloc"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o-ankle",
+     "title": "Foot and ankle",
+     "intro": "Talocrural, subtalar and midfoot joints. Static stability from the ATFL, CFL and deltoid ligaments; dynamic from the peroneals and Achilles.",
+     "topics": [
+      {
+       "id": "o-anklelig",
+       "title": "Ligamentous instability and syndesmosis",
+       "blocks": [
+        {
+         "text": "The lateral complex (ATFL, CFL, PTFL) is injured most, in inversion. Repeated sprains or poor rehab lead to chronic instability: swelling, giving way. Medial (deltoid) sprains are rarer but more severe and often with fractures. High ankle sprains (syndesmosis: anterior and posterior tibiofibular ligaments, interosseous membrane) come from external rotation or dorsiflexion and take longer to recover."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Anterior drawer test",
+         "positive": "Increased sulcus at the talar dome or increased laxity compared with the other side."
+        },
+        {
+         "name": "Posterior drawer test",
+         "aka": "Reverse drawer",
+         "positive": "Increased sulcus at the talar dome or increased laxity compared with the other side."
+        },
+        {
+         "name": "Talar tilt",
+         "positive": "Excessive mobility of the medial and lateral structures compared with the other side."
+        },
+        {
+         "name": "External rotation stress test",
+         "aka": "Kleiger",
+         "positive": "Pain in the anterior ankle between tibia and fibula.",
+         "note": "Syndesmosis injury"
+        }
+       ],
+       "protocols": [
+        "ankle",
+        "highankle"
+       ]
+      },
+      {
+       "id": "o-achrupture",
+       "title": "Achilles tendon rupture",
+       "blocks": [
+        {
+         "text": "Complete or partial tear of the tendon from sudden forceful dorsiflexion or push-off, often middle-aged recreational athletes. Feels like being kicked or shot in the calf, then trouble walking, a palpable gap and weak or absent plantarflexion. Pain can settle fast, so it gets missed."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Thompson test",
+         "positive": "No plantarflexion of the foot when the calf is squeezed."
+        }
+       ],
+       "protocols": [
+        "achrupture"
+       ]
+      },
+      {
+       "id": "o-pf",
+       "title": "Plantar fasciitis",
+       "blocks": [
+        {
+         "text": "Overuse microtearing of the plantar fascia (medial calcaneal tubercle to the toes). Runners, long standing, flat or high arches, tight calves. Sharp medial heel pain, worst on the first steps in the morning or after rest, worse barefoot on hard floors."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Windlass test",
+         "positive": "Reproduction of pain at the heel attachment."
+        }
+       ],
+       "protocols": [
+        "pf"
+       ]
+      },
+      {
+       "id": "o-morton",
+       "title": "Morton's neuroma",
+       "blocks": [
+        {
+         "text": "Compressive neuropathy of the common digital nerve, usually between the 3rd and 4th metatarsal heads. Tight shoes, forefoot overload, splay, overpronation, high heels. Burning, tingling or sharp forefoot pain into the toes, like a pebble in the shoe; better barefoot or with massage."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Metatarsal squeeze test",
+         "positive": "Reproduction of pain between the metatarsal heads."
+        }
+       ],
+       "protocols": [
+        "morton"
+       ]
+      },
+      {
+       "id": "o-footnerve",
+       "title": "Peripheral nerve irritation (deep peroneal, posterior tibial)",
+       "blocks": [
+        {
+         "heading": "Deep peroneal nerve",
+         "text": "Compressed under the extensor retinaculum by tight shoes, swelling or overuse. Dorsal pain between the 1st and 2nd toes, numbness, weak toe extension when severe."
+        },
+        {
+         "heading": "Posterior tibial nerve (tarsal tunnel)",
+         "text": "Compressed behind the medial malleolus under the flexor retinaculum (overpronation, lesions, trauma). Burning and numbness of the medial ankle, heel and sole, worse standing or walking. Can be mistaken for plantar fasciitis. Nerve studies or imaging support the diagnosis."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Tinel's test",
+         "positive": "Reproduction of neurological symptoms distal to the tap."
+        }
+       ],
+       "protocols": [
+        "tarsaltunnel"
+       ]
+      },
+      {
+       "id": "o-anklefx",
+       "title": "Ankle and foot fractures",
+       "blocks": [
+        {
+         "text": "Malleolar (lateral, medial, posterior), bimalleolar or trimalleolar fractures, and fractures of the 5th metatarsal base, anterior calcaneal process or distal fibula, often with inversion sprains. The Ottawa ankle rules decide who needs an X-ray."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Ottawa ankle rules",
+         "positive": "Unable to bear weight for 4 or more steps, and pain on palpation of one of: lateral malleolus, medial malleolus, navicular, base of the 5th metatarsal."
+        }
+       ],
+       "protocols": [
+        "jones",
+        "ankle"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neuro",
+   "title": "Neuro exam",
+   "subtitle": "Clinical Neurology Lab Manual",
+   "source": "Parker University, Clinical Neurology Student Lab Manual, August 2025",
+   "groups": [
+    {
+     "id": "n-basics",
+     "title": "Basics and tools",
+     "topics": [
+      {
+       "id": "n-umnl",
+       "title": "UMNL vs. LMNL: where is the lesion?",
+       "blocks": [
+        {
+         "heading": "Lower motor neuron lesion (nerve root and beyond)",
+         "bullets": [
+          "Hyporeflexia",
+          "Muscle weakness",
+          "Noticeable atrophy",
+          "Fasciculations (twitches of muscle fibers)"
+         ]
+        },
+        {
+         "heading": "Upper motor neuron lesion (brain and spinal cord)",
+         "bullets": [
+          "Hyperreflexia",
+          "Increased tone (spasticity)",
+          "Pathological reflexes present"
+         ]
+        },
+        {
+         "heading": "Check point answers",
+         "table": {
+          "columns": [
+           "Lesion",
+           "Type"
+          ],
+          "rows": [
+           [
+            "Cervical radiculopathy",
+            "LMNL"
+           ],
+           [
+            "Cervical myelopathy",
+            "UMNL"
+           ],
+           [
+            "Carpal tunnel syndrome",
+            "LMNL"
+           ],
+           [
+            "Stroke",
+            "UMNL"
+           ]
+          ]
+         }
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      },
+      {
+       "id": "n-grading",
+       "title": "MSR and MMT grading",
+       "blocks": [
+        {
+         "heading": "MSR grading scale",
+         "table": {
+          "columns": [
+           "Grade",
+           "Response"
+          ],
+          "rows": [
+           [
+            "0",
+            "Absent"
+           ],
+           [
+            "1+",
+            "Trace"
+           ],
+           [
+            "2+",
+            "Normal"
+           ],
+           [
+            "3+",
+            "Brisk"
+           ],
+           [
+            "4+",
+            "Non-sustained clonus, under 10 beats"
+           ],
+           [
+            "5+",
+            "Sustained clonus, over 10 beats"
+           ]
+          ]
+         }
+        },
+        {
+         "heading": "MMT grading scale",
+         "table": {
+          "columns": [
+           "Grade",
+           "Response"
+          ],
+          "rows": [
+           [
+            "0/5",
+            "Complete paralysis"
+           ],
+           [
+            "1/5",
+            "Flicker of contraction, no movement"
+           ],
+           [
+            "2/5",
+            "Moves only with gravity eliminated"
+           ],
+           [
+            "3/5",
+            "Moves against gravity, not resistance"
+           ],
+           [
+            "4/5",
+            "Holds against resistance, but less than the uninvolved side"
+           ],
+           [
+            "5/5",
+            "Normal strength, full resistance for 4 or more seconds"
+           ]
+          ]
+         }
+        },
+        {
+         "heading": "Rules for muscle testing",
+         "steps": [
+          "Increase pressure gradually, about 4 seconds",
+          "Cross only 1 joint",
+          "Stabilize the opposing muscle group"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      },
+      {
+       "id": "n-jendrassik",
+       "title": "Jendrassik (reinforcement) maneuver",
+       "blocks": [
+        {
+         "text": "Enhances muscle stretch reflexes when responses are diminished."
+        },
+        {
+         "heading": "Technique",
+         "bullets": [
+          "Upper extremity reflexes: the patient interlocks the ankles and pulls them apart while you strike the tendon (biceps, triceps)",
+          "Lower extremity reflexes: the patient interlocks the fingers and pulls the hands apart while you strike the tendon"
+         ]
+        },
+        {
+         "heading": "Mechanism",
+         "bullets": [
+          "Activates gamma motor neurons, increasing muscle spindle sensitivity",
+          "Reduces inhibition, amplifying the reflex"
+         ]
+        },
+        {
+         "heading": "Clinical note",
+         "text": "Helps separate a subtle reflex deficit from normal variation. A reflex that stays absent even with Jendrassik suggests nerve root pathology."
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      },
+      {
+       "id": "n-tools",
+       "title": "Pinwheel and reflex hammer",
+       "blocks": [
+        {
+         "heading": "Pinwheel",
+         "bullets": [
+          "Disposable head piece",
+          "Weighted reusable stainless-steel handle",
+          "Ejector button",
+          "Use only a two-point contact for accurate, consistent results"
+         ]
+        },
+        {
+         "heading": "Taylor reflex hammer",
+         "bullets": [
+          "Triangular rubber head",
+          "Metal handle",
+          "Broad grip at the beveled end; keep grip and wrist loose for speed"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      },
+      {
+       "id": "n-roots",
+       "title": "Nerve root tables",
+       "blocks": [
+        {
+         "heading": "Upper extremity",
+         "text": "LMNL signs: decreased strength, sensation and MSR.",
+         "table": {
+          "columns": [
+           "Root",
+           "Dermatome",
+           "Myotome",
+           "MSR"
+          ],
+          "rows": [
+           [
+            "C5",
+            "Lateral upper arm",
+            "Shoulder abduction: deltoid. Elbow flexion: biceps",
+            "Biceps tendon"
+           ],
+           [
+            "C6",
+            "Lateral forearm and thumb",
+            "Wrist extensors: extensor carpi radialis longus and extensor carpi ulnaris",
+            "Brachioradialis tendon"
+           ],
+           [
+            "C7",
+            "Midline of palm through 3rd digit",
+            "Elbow extension: triceps. Wrist flexion: FCR, FCU. Finger extension: extensor indicis, extensor digiti minimi, extensor digitorum",
+            "Triceps tendon"
+           ],
+           [
+            "C8",
+            "Medial forearm through 5th digit",
+            "Finger flexion: FDS, FDP, lumbricals",
+            "Finger flexors"
+           ],
+           [
+            "T1",
+            "Medial upper arm",
+            "Finger abduction: dorsal interossei. Finger adduction: palmar interossei",
+            "None"
+           ]
+          ]
+         }
+        },
+        {
+         "heading": "Lower extremity",
+         "text": "LMNL signs: decreased strength, sensation and MSR.",
+         "table": {
+          "columns": [
+           "Root",
+           "Dermatome",
+           "Myotome",
+           "MSR"
+          ],
+          "rows": [
+           [
+            "L1",
+            "Inguinal area",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L2",
+            "Proximal 2/3 of anterior thigh",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L3",
+            "Distal third of anterior thigh",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L4",
+            "Medial leg and shin, behind the medial malleolus, through the 1st MTP",
+            "Knee extension: quadriceps. Ankle dorsiflexion and inversion: tibialis anterior",
+            "Patellar tendon"
+           ],
+           [
+            "L5",
+            "Lateral leg and shin, in front of the lateral malleolus, across the dorsum of the foot to the 1st and 2nd toe web",
+            "Knee flexion: hamstring. Ankle dorsiflexion: extensor digitorum longus. Big toe extension: extensor hallucis longus",
+            "Medial hamstring tendon"
+           ],
+           [
+            "S1",
+            "Lateral heel and foot",
+            "Plantarflexion: gastrocnemius. Plantarflexion and eversion: peroneals",
+            "Achilles tendon"
+           ]
+          ]
+         }
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      }
+     ]
+    },
+    {
+     "id": "n-spine",
+     "title": "Radiculopathy, stenosis and cauda equina",
+     "topics": [
+      {
+       "id": "n-cervrad",
+       "title": "Cervical radiculopathy",
+       "blocks": [
+        {
+         "heading": "Patient might say",
+         "bullets": [
+          "\"I woke up with left-sided shoulder and arm pain. My pain is relieved when I rest my hand on top of my head.\"",
+          "\"I lifted multiple grocery bags at once. Since then, I have shooting pain to my middle finger and some arm weakness.\""
+         ]
+        },
+        {
+         "heading": "History",
+         "bullets": [
+          "Acute onset with a seemingly benign mechanism; sometimes repeated lifting, pulling, pushing",
+          "Neck pain with paresthesia in a dermatomal pattern",
+          "Sensory change, weakness, reduced MSR",
+          "Bakody's sign: arm above the head relieves spinal tethering"
+         ]
+        },
+        {
+         "heading": "Exam index",
+         "bullets": [
+          "Vitals",
+          "Inspection",
+          "Neurological examination",
+          "ROM and palpation",
+          "Orthopedic examination"
+         ]
+        },
+        {
+         "heading": "Upper extremity neurological exam",
+         "text": "LMNL signs: decreased strength, sensation and MSR.",
+         "table": {
+          "columns": [
+           "Root",
+           "Dermatome",
+           "Myotome",
+           "MSR"
+          ],
+          "rows": [
+           [
+            "C5",
+            "Lateral upper arm",
+            "Shoulder abduction: deltoid. Elbow flexion: biceps",
+            "Biceps tendon"
+           ],
+           [
+            "C6",
+            "Lateral forearm and thumb",
+            "Wrist extensors: extensor carpi radialis longus and extensor carpi ulnaris",
+            "Brachioradialis tendon"
+           ],
+           [
+            "C7",
+            "Midline of palm through 3rd digit",
+            "Elbow extension: triceps. Wrist flexion: FCR, FCU. Finger extension: extensor indicis, extensor digiti minimi, extensor digitorum",
+            "Triceps tendon"
+           ],
+           [
+            "C8",
+            "Medial forearm through 5th digit",
+            "Finger flexion: FDS, FDP, lumbricals",
+            "Finger flexors"
+           ],
+           [
+            "T1",
+            "Medial upper arm",
+            "Finger abduction: dorsal interossei. Finger adduction: palmar interossei",
+            "None"
+           ]
+          ]
+         }
+        },
+        {
+         "heading": "Orthopedic exam",
+         "bullets": [
+          "Spurling's A",
+          "Cervical distraction",
+          "ULTT",
+          "Wainner's cluster"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": [
+        "cervrad"
+       ]
+      },
+      {
+       "id": "n-lumbrad",
+       "title": "Lumbar radiculopathy",
+       "blocks": [
+        {
+         "heading": "Patient might say",
+         "bullets": [
+          "\"I have sharp pain down my right leg. I also notice my pain is worse when seated.\"",
+          "\"I have right-sided thigh pain that makes it difficult for me to walk.\""
+         ]
+        },
+        {
+         "heading": "History",
+         "bullets": [
+          "Acute onset with a mechanism; repeated lifting, pulling, pushing",
+          "Low back pain with dermatomal paresthesia",
+          "Sensory change and weakness",
+          "Gait change: foot drop or heel drop"
+         ]
+        },
+        {
+         "heading": "Inspection",
+         "bullets": [
+          "Foot drop: cannot sustain dorsiflexion. L4-L5 disc lesion or L5 radiculopathy",
+          "Heel drop: cannot sustain plantarflexion. L5-S1 disc lesion or S1 radiculopathy",
+          "Heel walk: watch for toe drop",
+          "Toe walk: watch for heel drop"
+         ]
+        },
+        {
+         "heading": "Lower extremity neurological exam",
+         "text": "LMNL signs: decreased strength, sensation and MSR.",
+         "table": {
+          "columns": [
+           "Root",
+           "Dermatome",
+           "Myotome",
+           "MSR"
+          ],
+          "rows": [
+           [
+            "L1",
+            "Inguinal area",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L2",
+            "Proximal 2/3 of anterior thigh",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L3",
+            "Distal third of anterior thigh",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L4",
+            "Medial leg and shin, behind the medial malleolus, through the 1st MTP",
+            "Knee extension: quadriceps. Ankle dorsiflexion and inversion: tibialis anterior",
+            "Patellar tendon"
+           ],
+           [
+            "L5",
+            "Lateral leg and shin, in front of the lateral malleolus, across the dorsum of the foot to the 1st and 2nd toe web",
+            "Knee flexion: hamstring. Ankle dorsiflexion: extensor digitorum longus. Big toe extension: extensor hallucis longus",
+            "Medial hamstring tendon"
+           ],
+           [
+            "S1",
+            "Lateral heel and foot",
+            "Plantarflexion: gastrocnemius. Plantarflexion and eversion: peroneals",
+            "Achilles tendon"
+           ]
+          ]
+         }
+        },
+        {
+         "heading": "Orthopedic exam",
+         "bullets": [
+          "Well leg raise",
+          "Passive straight leg raise",
+          "Bragard's sign",
+          "Slump test"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": [
+        "sciatica"
+       ]
+      },
+      {
+       "id": "n-stenosis",
+       "title": "Lumbar central canal stenosis",
+       "blocks": [
+        {
+         "heading": "Patient might say",
+         "text": "\"Leg heaviness and numbness after walking two blocks, relieved by sitting. Bending forward eases back and leg pain. Standing causes low back tightness with tingling in both legs. Walking uphill is easier than downhill. It has gotten worse over months.\""
+        },
+        {
+         "heading": "History",
+         "bullets": [
+          "Gradual onset",
+          "Looks like a bilateral, multi-level radiculopathy",
+          "Leg pain more than back pain",
+          "Worse walking and standing, better seated",
+          "Shopping cart sign: walks with the trunk flexed"
+         ]
+        },
+        {
+         "heading": "Inspection",
+         "bullets": [
+          "Altered gait: short strides, stooped forward",
+          "Difficulty standing upright"
+         ]
+        },
+        {
+         "heading": "Neurological exam",
+         "text": "LMNL signs: decreased strength, sensation and MSR. Why not UMNL signs? The spinal cord ends at L1-L2.",
+         "table": {
+          "columns": [
+           "Root",
+           "Dermatome",
+           "Myotome",
+           "MSR"
+          ],
+          "rows": [
+           [
+            "L1",
+            "Inguinal area",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L2",
+            "Proximal 2/3 of anterior thigh",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L3",
+            "Distal third of anterior thigh",
+            "Hip flexion: iliacus and psoas",
+            "None"
+           ],
+           [
+            "L4",
+            "Medial leg and shin, behind the medial malleolus, through the 1st MTP",
+            "Knee extension: quadriceps. Ankle dorsiflexion and inversion: tibialis anterior",
+            "Patellar tendon"
+           ],
+           [
+            "L5",
+            "Lateral leg and shin, in front of the lateral malleolus, across the dorsum of the foot to the 1st and 2nd toe web",
+            "Knee flexion: hamstring. Ankle dorsiflexion: extensor digitorum longus. Big toe extension: extensor hallucis longus",
+            "Medial hamstring tendon"
+           ],
+           [
+            "S1",
+            "Lateral heel and foot",
+            "Plantarflexion: gastrocnemius. Plantarflexion and eversion: peroneals",
+            "Achilles tendon"
+           ]
+          ]
+         }
+        },
+        {
+         "heading": "Orthopedic exam",
+         "bullets": [
+          "Lumbar stenosis prediction rule"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": [
+        "stenosis"
+       ]
+      },
+      {
+       "id": "n-cauda",
+       "title": "Cauda equina syndrome",
+       "blocks": [
+        {
+         "heading": "Patient might say",
+         "text": "\"I've had worsening low back pain for a week, then suddenly developed numbness around my groin. I am having trouble peeing, and weakness in both legs, but I have not fallen.\""
+        },
+        {
+         "heading": "History",
+         "bullets": [
+          "Onset insidious or acute depending on cause: gradual with stenosis, sudden with herniation",
+          "Saddle paresthesia (altered sensation in the perineal area)",
+          "Bladder or bowel dysfunction (retention or incontinence)",
+          "Acute: progressive over hours to days. Chronic: intermittent, worsening over months"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": [
+        "cauda"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n-cord",
+     "title": "Spinal cord lesions",
+     "topics": [
+      {
+       "id": "n-myelo",
+       "title": "Cervical myelopathy",
+       "blocks": [
+        {
+         "heading": "Patient might say",
+         "bullets": [
+          "\"I have pain that goes to both hands. I have also noticed that I am dropping objects and tripping over my feet.\"",
+          "\"I have neck stiffness and hand pain on both sides that gets worse when I look down.\""
+         ]
+        },
+        {
+         "heading": "History",
+         "bullets": [
+          "Gradual onset, chronic",
+          "Gait disturbance",
+          "Loss of fine motor skill in the fingers",
+          "Neck pain radiating into both arms",
+          "Older than 45",
+          "Worse with cervical flexion"
+         ]
+        },
+        {
+         "heading": "Inspection",
+         "text": "Gait: stumbling, clumsy, unsteady, wide base."
+        },
+        {
+         "heading": "Neurological exam",
+         "text": "UMNL signs: hyperreflexia and pathological reflexes present."
+        },
+        {
+         "heading": "Cook's cluster for myelopathy",
+         "text": "Age over 45, Hoffmann's sign, Babinski's sign, inverted brachioradialis sign, gait disturbance (clumsy, stumbling, wide base). 3 or more positive: sensitivity 95%, specificity 80%."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Ankle clonus",
+         "note": "Sensitivity 13, specificity 100",
+         "steps": [
+          "Rapidly thrust the ankle into dorsiflexion, both sides"
+         ],
+         "normal": "Nothing",
+         "abnormal": "Continued involuntary contractions. Unsustained clonus is under 10 beats; sustained is over 10."
+        },
+        {
+         "name": "Hoffmann's sign",
+         "note": "Sensitivity 59, specificity 84",
+         "steps": [
+          "Hold the middle finger by the medial and lateral borders of the middle phalanx",
+          "Flick the distal phalanx into flexion and release quickly"
+         ],
+         "normal": "Nothing",
+         "abnormal": "Thumb and index finger come together"
+        },
+        {
+         "name": "Inverted brachioradialis",
+         "note": "Sensitivity 51, specificity 81",
+         "steps": [
+          "Find the distal brachioradialis tendon, about 1 inch above the radial styloid",
+          "Strike it with the indirect technique"
+         ],
+         "normal": "Elbow flexion",
+         "abnormal": "Finger flexion"
+        },
+        {
+         "name": "Babinski (plantar response)",
+         "note": "Sensitivity 13, specificity 100",
+         "steps": [
+          "Stabilize the ankle or dorsum of the foot",
+          "Stroke the sole from the lateral heel to the 5th MTP, then across to the 1st MTP in one motion"
+         ],
+         "normal": "Toes plantarflex",
+         "abnormal": "Great toe dorsiflexes and toes 2 to 5 fan"
+        },
+        {
+         "name": "Lhermitte's",
+         "steps": [
+          "Have the patient flex the head forward, chin to chest"
+         ],
+         "abnormal": "Shock-like sensation down the spine and/or into both arms"
+        }
+       ],
+       "protocols": [
+        "myelopathy"
+       ]
+      },
+      {
+       "id": "n-transverse",
+       "title": "Transverse cord syndrome",
+       "blocks": [
+        {
+         "text": "Complete motor and sensory loss below the lesion from trauma, infarction or infection."
+        },
+        {
+         "heading": "Key presentation",
+         "bullets": [
+          "Bilateral loss of all motor function below the lesion",
+          "Bilateral loss of all sensation below the lesion",
+          "Bladder and bowel dysfunction"
+         ]
+        },
+        {
+         "heading": "Exam index",
+         "bullets": [
+          "Vitals",
+          "Inspection",
+          "Neurological examination"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Beevor's sign",
+         "steps": [
+          "Patient lies supine",
+          "Patient flexes the neck to the chest"
+         ],
+         "abnormal": "The umbilicus moves toward the head. Typically a T10 to T12 transverse cord lesion."
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "n-hemicord",
+       "title": "Hemicord syndrome",
+       "blocks": [
+        {
+         "text": "Asymmetric motor and sensory loss from trauma, tumor or ischemia affecting one half of the cord."
+        },
+        {
+         "heading": "Key presentation",
+         "bullets": [
+          "Same-side motor weakness below the lesion",
+          "Same-side loss of vibration and proprioception below the lesion",
+          "Opposite-side loss of pain and temperature below the lesion"
+         ]
+        },
+        {
+         "heading": "Why",
+         "text": "The ventral commissure is where the spinothalamic tract crosses."
+        }
+       ],
+       "tests": [],
+       "protocols": [],
+       "aka": "Brown-Séquard syndrome"
+      },
+      {
+       "id": "n-centralsmall",
+       "title": "Central cord lesion (small)",
+       "blocks": [
+        {
+         "text": "Typically a syrinx (syringomyelia): a fluid-filled cavity in the cord that can expand and press from within."
+        },
+        {
+         "heading": "Key presentation",
+         "bullets": [
+          "Pain and temperature loss in both upper extremities",
+          "Cape-like distribution at the level of the lesion"
+         ]
+        },
+        {
+         "heading": "Why",
+         "text": "The cavity first damages the ventral commissure, where the spinothalamic tract crosses."
+        }
+       ],
+       "tests": [],
+       "protocols": [
+        "syrinx"
+       ]
+      },
+      {
+       "id": "n-centrallarge",
+       "title": "Central cord lesion (large)",
+       "blocks": [
+        {
+         "text": "Typically an expanding syrinx."
+        },
+        {
+         "heading": "Key presentation",
+         "bullets": [
+          "Bilateral motor weakness below the lesion",
+          "Bilateral loss of pain and temperature below the lesion",
+          "Bilateral loss of vibration and position sense below the lesion",
+          "Sacral sparing"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": [
+        "syrinx"
+       ]
+      },
+      {
+       "id": "n-posterior",
+       "title": "Posterior cord syndrome",
+       "blocks": [
+        {
+         "text": "Dorsal column disease: vitamin B12 deficiency, multiple sclerosis, tabes dorsalis, cord trauma, Friedreich's ataxia. Impairs vibration, proprioception and fine touch."
+        },
+        {
+         "heading": "Key presentation",
+         "bullets": [
+          "Bilateral loss of proprioception and vibration below the lesion",
+          "Gait instability",
+          "Motor strength, pain and temperature preserved"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Romberg's test",
+         "steps": [
+          "Feet together, heels touching, hands by the sides",
+          "Guard the patient side to side",
+          "Ask the patient to close the eyes"
+         ],
+         "abnormal": "Cannot stay still. Swaying from the ankles with eyes closed: posterior column. Swaying from the ankles with eyes open, worse closed: cerebellar dysfunction. Swaying from the hips, catching themselves just in time: balance problem or malingering."
+        },
+        {
+         "name": "Vibration test",
+         "steps": [
+          "Place a vibrating 128 Hz tuning fork on one side, then the same spot on the other",
+          "3 spots on each extremity, 12 total"
+         ],
+         "abnormal": "Cannot feel the vibration"
+        },
+        {
+         "name": "Joint position sense",
+         "steps": [
+          "Stabilize the medial and lateral PIP of the 4th finger and toe",
+          "Move the digit up or down several times and stop",
+          "Ask which way it was placed; 3 times on each 4th digit, 12 total"
+         ],
+         "abnormal": "Cannot tell where the joint was placed"
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "n-anterior",
+       "title": "Anterior cord syndrome",
+       "blocks": [
+        {
+         "text": "Motor and sensory loss from anterior spinal artery infarction, trauma or compression."
+        },
+        {
+         "heading": "Key presentation",
+         "bullets": [
+          "Bilateral motor weakness or paralysis below the lesion",
+          "Loss of pain and temperature below the lesion",
+          "Proprioception, vibration and fine touch preserved"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      }
+     ]
+    },
+    {
+     "id": "n-entrap",
+     "title": "Peripheral nerve entrapment",
+     "topics": [
+      {
+       "id": "n-mono",
+       "title": "Mononeuropathy: what entrapments share",
+       "blocks": [
+        {
+         "heading": "History",
+         "bullets": [
+          "Repeated motion, trauma or occupational load (prolonged postures, manual labor)",
+          "Systemic risk: diabetes, hypothyroidism",
+          "Aggravated by specific postures (elbow flexion, wrist extension)"
+         ]
+        },
+        {
+         "heading": "Symptoms",
+         "bullets": [
+          "Pain: persistent, worse at night or after activity; burning, shooting or aching; can radiate back up the nerve",
+          "Paresthesia or numbness in the nerve's skin territory, sometimes beyond it",
+          "Weakness or atrophy in the nerve's muscles, especially when chronic",
+          "Nerve trunk tenderness above or below the compression"
+         ]
+        },
+        {
+         "heading": "Exam",
+         "bullets": [
+          "Positive provocative tests (Tinel's, nerve tension tests)",
+          "Sensory, motor or atrophy changes in the nerve's distribution",
+          "Neurodynamic tests may reproduce symptoms"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      },
+      {
+       "id": "n-median",
+       "title": "Median nerve entrapment (carpal tunnel)",
+       "blocks": [
+        {
+         "heading": "History",
+         "bullets": [
+          "Pain with forearm, wrist and finger flexion",
+          "Prolonged motion, trauma or occupational load",
+          "Night pain and numbness that wakes them",
+          "Flick sign: shakes the hands for relief"
+         ]
+        },
+        {
+         "heading": "Inspection",
+         "bullets": [
+          "Bruising, redness, swelling, heat",
+          "Thenar eminence atrophy"
+         ]
+        },
+        {
+         "heading": "Neurological exam",
+         "bullets": [
+          "Muscle test: abductor pollicis brevis (thumb abduction)",
+          "Dermatomes: C6, C7 and C8"
+         ]
+        },
+        {
+         "heading": "Orthopedic exam",
+         "bullets": [
+          "Modified Phalen's",
+          "Reverse Phalen's",
+          "Carpal compression"
+         ]
+        },
+        {
+         "heading": "Best diagnostic tool",
+         "text": "Electrodiagnostic testing: EMG and nerve conduction study."
+        },
+        {
+         "heading": "To prevent symptoms during conservative care",
+         "text": "Wrist brace or splint at night."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Thumb abduction strength",
+         "note": "Grade 0/5 to 5/5 on the MMT scale",
+         "steps": [
+          "Test both sides, starting with the asymptomatic side",
+          "Palm up on a flat surface, fingers relaxed, thumb neutral",
+          "Ask the patient to lift the thumb toward the ceiling",
+          "Press gently down against the abduction and have the patient hold"
+         ]
+        }
+       ],
+       "protocols": [
+        "cts"
+       ]
+      },
+      {
+       "id": "n-peroneal",
+       "title": "Peroneal nerve entrapment",
+       "blocks": [
+        {
+         "heading": "History",
+         "bullets": [
+          "Foot drop from dorsiflexor weakness",
+          "Sensory loss over the anterior and lateral leg, dorsum of the foot and toes, including the medial big toe",
+          "Prolonged leg crossing or bed rest"
+         ]
+        },
+        {
+         "heading": "Inspection",
+         "bullets": [
+          "Gait: foot drop, cannot keep dorsiflexion in normal gait",
+          "Heel walk: watch for toe drop"
+         ]
+        },
+        {
+         "heading": "Neurological exam",
+         "text": "LMNL signs may be present: uneven sensation in the skin territory, weakness, pain or paresthesia.",
+         "bullets": [
+          "Muscle tests: tibialis anterior, peroneals, extensor hallucis longus",
+          "Dermatomes: L4, L5, S1"
+         ]
+        },
+        {
+         "heading": "Best diagnostic tool",
+         "text": "Nerve conduction study."
+        },
+        {
+         "heading": "If foot drop is permanent",
+         "text": "An ankle-foot orthosis (AFO) holds the foot in neutral for gait."
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      }
+     ]
+    },
+    {
+     "id": "n-vision",
+     "title": "Vision and vestibular (CN 2, 3, 4, 6, 8)",
+     "topics": [
+      {
+       "id": "n-visionhx",
+       "title": "Vision complaints",
+       "blocks": [
+        {
+         "text": "May be the chief complaint or an associated symptom, such as neck pain or headache with vision change. Think VAD/VBI, or migraine with or without aura."
+        },
+        {
+         "heading": "Funduscopic exam",
+         "text": "See your Physical Diagnosis course material."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Visual acuity (CN 2)",
+         "steps": [
+          "Use a well-lit Snellen chart",
+          "Patient stands 20 feet away",
+          "Glasses on if worn for anything other than reading",
+          "Cover one eye and read the smallest line possible",
+          "Record the smallest line where more than half the letters are right",
+          "Repeat with the other eye. 20/30 means the patient reads at 20 feet what a normal eye reads at 30"
+         ]
+        },
+        {
+         "name": "Peripheral vision, confrontation (CN 2)",
+         "note": "Field defects: optic nerve lesion, same-eye loss; chiasm, bitemporal hemianopia; optic tract, opposite homonymous hemianopia; parietal radiation, opposite inferior quadrantanopia; temporal radiation, opposite superior quadrantanopia; occipital cortex, opposite homonymous hemianopia with macular sparing.",
+         "steps": [
+          "Patient covers one eye and fixes on a spot",
+          "Start in one quadrant with your hand behind the limit of their peripheral vision",
+          "Wiggle digits 2 and 3 as you move them forward; patient says when they see them",
+          "Test the other 3 quadrants",
+          "Switch eyes and repeat"
+         ]
+        },
+        {
+         "name": "Direct and consensual light reflex (CN 2 and 3)",
+         "note": "CN 2 is the sensor (input); CN 3 is the motor signal (output) to both irises.",
+         "steps": [
+          "Patient looks at a distant point",
+          "Block the nose bridge so light does not cross",
+          "Light the right eye: watch the right pupil constrict (direct) and the left (consensual)",
+          "Light the left eye: watch the left (direct) and the right (consensual)",
+          "Interpret findings"
+         ]
+        },
+        {
+         "name": "Oculomotor inspection (CN 3)",
+         "steps": [
+          "Look for ptosis, miosis, mydriasis, anisocoria",
+          "Note blepharospasm"
+         ]
+        },
+        {
+         "name": "Convergence and divergence",
+         "steps": [
+          "Start at eye level, midline, at least 18 inches away",
+          "Patient follows your finger toward the bridge of the nose (convergence)",
+          "Keep the target right between the eyes; full convergence is about 1 inch away",
+          "Bring it back out (divergence)"
+         ],
+         "normal": "Both eyes adduct and abduct together and evenly",
+         "abnormal": "One eye fails to adduct, or moves slower than the other"
+        },
+        {
+         "name": "H in space test (CN 3, 4, 6)",
+         "note": "SO4, LR6, all else 3. Superior rectus: up. Inferior rectus: down. Medial rectus: in. Inferior oblique: up and in. Superior oblique (CN 4): down and in. Lateral rectus (CN 6): out.",
+         "steps": [
+          "Patient sits upright, head still; target about 18 inches away to avoid convergence",
+          "\"Keep your head still and follow the target with your eyes only.\"",
+          "Horizontal bar: from the patient's left to right at eye level",
+          "Left vertical bar: up, then down",
+          "Right vertical bar: up, then down",
+          "Observe"
+         ],
+         "abnormal": "Weak extraocular muscle; catch-up saccades (cerebellar disease, Parkinson's); nystagmus (vestibular disorders such as BPPV or vestibular neuritis)"
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "n-vestibular",
+       "title": "Vestibular exam (CN 8)",
+       "blocks": [
+        {
+         "text": "May be the chief complaint or an associated symptom, such as dizziness or BPPV. Balance needs visual, proprioceptive and vestibular input."
+        },
+        {
+         "heading": "What does \"dizzy\" mean?",
+         "bullets": [
+          "Off balance: unsteady, wobbling, usually no spinning. Cerebellar ataxia (cerebellar stroke), peripheral neuropathy (diabetes)",
+          "Lightheaded: faint or woozy. Orthostatic hypotension, dehydration, hypoglycemia, arrhythmia",
+          "Vertigo: spinning, often with nausea. BPPV, Meniere's, vestibular neuritis, vestibular migraine"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Tandem gait",
+         "steps": [
+          "Clear, flat space for 6 to 10 steps",
+          "Heel to toe in a straight line, looking ahead",
+          "Guard close, slightly behind, hands near both shoulders",
+          "Eyes open for 6 to 10 steps",
+          "Repeat with eyes closed"
+         ],
+         "abnormal": "Eyes open: swaying, stepping off the line, cannot keep heel to toe. Eyes closed: more sway or drift, showing reliance on vision for balance"
+        },
+        {
+         "name": "Vestibulo-ocular reflex (VOR)",
+         "steps": [
+          "Patient sits facing you at eye level in good light",
+          "\"Keep your eyes on the tip of my nose while I gently move your head.\"",
+          "Move the head slowly through flexion, extension, rotation and lateral flexion both ways"
+         ],
+         "normal": "Eyes stay on the target",
+         "abnormal": "Catch-up saccades"
+        },
+        {
+         "name": "Head impulse test (HIT)",
+         "steps": [
+          "Patient sits facing you and focuses on your nose",
+          "\"Keep your eyes fixed on my nose as I quickly turn your head.\"",
+          "Head in slight flexion; make a rapid, small (10 to 20 degree) turn to one side",
+          "Reset to center and repeat to the other side"
+         ],
+         "normal": "Eyes stay on the target",
+         "abnormal": "Catch-up saccades"
+        }
+       ],
+       "protocols": [
+        "cgd",
+        "concussion"
+       ]
+      },
+      {
+       "id": "n-bppv",
+       "title": "BPPV: Dix-Hallpike and Epley",
+       "blocks": [
+        {
+         "text": "Episodes of spinning with certain head movements."
+        },
+        {
+         "heading": "Differential",
+         "bullets": [
+          "Cerebellar stroke: sudden, continuous vertigo for hours or days",
+          "Vestibular neuritis: sudden, continuous vertigo for days or longer",
+          "Meniere's disease: progressive deafness with attacks of tinnitus and vertigo"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Dix-Hallpike test",
+         "steps": [
+          "Patient sits on the table, legs extended, head turned 45 degrees to one side",
+          "\"Keep your eyes open as I guide you backward.\" (gaze not fixed on anything)",
+          "Support the head and neck and lower them quickly but smoothly until the head is 20 to 30 degrees below the table, keeping the 45 degree turn. Hold 30 seconds",
+          "Sit up and repeat to the other side"
+         ],
+         "normal": "Nothing happens",
+         "abnormal": "Torsional up-beating nystagmus: positive for BPPV"
+        },
+        {
+         "name": "Epley maneuver (treatment)",
+         "steps": [
+          "Start as in a positive Dix-Hallpike: supine, head 20 to 30 degrees below the table, turned 45 degrees to the affected side. Hold until nystagmus stops or at least 30 seconds",
+          "Turn the head through center to 45 degrees to the other side, still extended. Hold 30 seconds or until nystagmus stops",
+          "Roll the patient onto that shoulder while turning the head another 45 degrees, nose toward the floor. Hold 30 seconds or until nystagmus stops",
+          "Sit up with the chin slightly down and keep that position for at least a few minutes"
+         ]
+        }
+       ],
+       "protocols": [
+        "bppv"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n-cranial",
+     "title": "Cranial nerves (CN 1, 5, 7, 9 to 12)",
+     "topics": [
+      {
+       "id": "n-corticobulbar",
+       "title": "Corticobulbar tract",
+       "blocks": [
+        {
+         "text": "Fibers from the motor cortex (precentral gyrus) to the brainstem motor nuclei of CN 5, 7, 9, 10, 11 and 12. Controls chewing, facial expression, swallowing and tongue movement."
+        },
+        {
+         "heading": "Sensory and motor vs. motor only",
+         "bullets": [
+          "Combined: CN 5, 7, 9 and 10",
+          "Motor only: CN 11 and 12"
+         ]
+        },
+        {
+         "heading": "What each nerve does",
+         "bullets": [
+          "CN 5 trigeminal: sensation of the face; muscles of mastication",
+          "CN 7 facial: taste, anterior 2/3 of the tongue (sweet, salty, sour); facial expression, salivation, tearing",
+          "CN 9 glossopharyngeal: taste, posterior 1/3 (bitter); swallowing sensation; gag and carotid sinus sensory",
+          "CN 10 vagus: phonation; palate elevation; swallowing motor (CN 9 minor role via stylopharyngeus); gag motor; carotid sinus motor (heart rate and blood pressure)",
+          "CN 11 spinal accessory: trapezius and sternocleidomastoid",
+          "CN 12 hypoglossal: intrinsic and extrinsic tongue muscles"
+         ]
+        }
+       ],
+       "tests": [],
+       "protocols": []
+      },
+      {
+       "id": "n-face",
+       "title": "Face exam (CN 5 and 7)",
+       "blocks": [
+        {
+         "heading": "Sensory (CN 5)",
+         "text": "Pain and light touch in V1, V2 and V3 on both sides. Pain uses the spinal nucleus; light touch uses the main (chief, principal) sensory nucleus. A change in both pain and light touch points to the trigeminal nerve or a branch; only one affected points to the CNS."
+        },
+        {
+         "heading": "Motor (CN 5)",
+         "text": "Palpate at rest, then on contraction: masseters, temporalis. Lateral pterygoids: patient opens the mouth; stabilize the top of the head and challenge at the chin."
+        },
+        {
+         "heading": "Sensory (CN 7)",
+         "text": "Ask about taste change, anterior 2/3 of the tongue (sweet, salty, sour)."
+        },
+        {
+         "heading": "Motor (CN 7)",
+         "text": "Inspect at rest, then on contraction: raise eyebrows, close eyes tightly, puff cheeks, show teeth, smile, frown."
+        },
+        {
+         "heading": "Bell's palsy vs. cortical stroke",
+         "bullets": [
+          "Bell's palsy: acute peripheral facial nerve palsy of unknown cause, rapid onset of facial weakness; the most common cause of facial nerve injury. Whole side of the face, forehead included",
+          "Stroke (CVA): occlusion or rupture of a cerebral vessel causing sudden deficit: loss of motor control, altered sensation, cognitive or language impairment, disequilibrium or coma"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Corneal reflex",
+         "steps": [
+          "Sensory CN 5, motor CN 7"
+         ],
+         "normal": "Blinking, tearing",
+         "abnormal": "No response"
+        },
+        {
+         "name": "Jaw jerk reflex",
+         "steps": [
+          "Sensory CN 5, motor CN 5"
+         ],
+         "normal": "Nothing",
+         "abnormal": "Excessive jaw closing (UMNL)"
+        }
+       ],
+       "protocols": [
+        "trigeminal",
+        "tmd"
+       ]
+      },
+      {
+       "id": "n-mouth",
+       "title": "Mouth, neck and throat (CN 9 to 12)",
+       "blocks": [
+        {
+         "heading": "Summary",
+         "bullets": [
+          "Ask about vocal change such as hoarseness (CN 10)",
+          "Ask about trouble swallowing (CN 9)",
+          "Watch the anterior neck as the patient swallows (CN 10). CN 9 gives the sensation that coordinates swallowing",
+          "Palate elevation (CN 10)",
+          "Tongue: inspect for atrophy and fasciculations (CN 12)",
+          "Tongue muscle test: tongue-in-cheek (CN 12)",
+          "Trapezius and SCM: inspect, palpate, muscle test (CN 11)"
+         ]
+        }
+       ],
+       "tests": [
+        {
+         "name": "Tongue protrusion (CN 12)",
+         "abnormal": "Unilateral paralysis: the tongue deviates toward the involved side"
+        },
+        {
+         "name": "Gag reflex (CN 9 and 10)",
+         "steps": [
+          "Stimulate the posterior pharynx, one side then the other",
+          "Sensory CN 9, motor CN 10"
+         ]
+        },
+        {
+         "name": "Carotid sinus reflex (CN 9 and 10)",
+         "steps": [
+          "Unilateral test on the right side",
+          "Sensory CN 9; motor CN 10 autonomic efferents (heart rate and blood pressure)"
+         ],
+         "normal": "Heart rate drops"
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "n-special",
+       "title": "Special senses (CN 1, 7, 8, 9)",
+       "blocks": [
+        {
+         "heading": "Smell (CN 1)",
+         "text": "Ask about smell and taste. Taste fades with loss of smell and patients often notice taste first. Causes of smell loss: neurodegenerative disease (Alzheimer's, Parkinson's), viral infection, obstruction."
+        },
+        {
+         "heading": "Taste (CN 7 and 9)",
+         "bullets": [
+          "\"Any changes to taste?\"",
+          "\"Changes to sweet, salty or sour?\" Anterior 2/3, CN 7",
+          "\"Changes to bitter?\" Posterior 1/3, CN 9"
+         ]
+        },
+        {
+         "heading": "Hearing (CN 8, cochlear)",
+         "text": "Hyperacusis (sound louder in one ear) points to the stapedius muscle (CN 7), which dampens sound. Options: finger rub then Rinne; Weber then Rinne; whisper test (see Physical Diagnosis) then Rinne."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Smell test (CN 1)",
+         "steps": [
+          "Occlude one nostril and check patency by breathing in; repeat on the other side",
+          "Eyes closed, one nostril occluded: sniff a familiar, non-irritating odor (coffee, cinnamon)",
+          "\"Do you smell anything? Can you identify it?\"",
+          "Repeat on the other side with a different scent"
+         ],
+         "normal": "Normal sense of smell",
+         "abnormal": "One-sided or two-sided change in smell"
+        },
+        {
+         "name": "Finger rub test",
+         "steps": [
+          "Eyes closed; patient plugs the ear not being tested",
+          "Rub your fingers by the tested ear: \"Tell me when the sound stops.\"",
+          "Slowly move away",
+          "Repeat on the other side"
+         ],
+         "normal": "Same sound and distance both sides",
+         "abnormal": "Distance differs side to side"
+        },
+        {
+         "name": "Rinne's test",
+         "steps": [
+          "512 Hz fork on the mastoid of the side with decreased hearing",
+          "\"Tell me when you can no longer hear this.\"",
+          "Then quickly hold the tines by the ear canal: \"Can you hear it?\""
+         ],
+         "abnormal": "After finger rub or whisper: BC > AC means conductive loss; AC > BC means sensorineural loss. After Weber: BC > AC means conductive loss in the same ear; AC > BC means sensorineural loss in the opposite ear"
+        },
+        {
+         "name": "Weber's test",
+         "steps": [
+          "Eyes closed; 512 Hz fork on top of the head",
+          "\"Is the sound equal on both sides or louder in one ear?\"",
+          "If it lateralizes, do Rinne on the louder side"
+         ]
+        }
+       ],
+       "protocols": []
+      }
+     ]
+    },
+    {
+     "id": "n-coord",
+     "title": "Cerebellum, dorsal columns, somatosensory",
+     "topics": [
+      {
+       "id": "n-cerebellar",
+       "title": "Cerebellar exam",
+       "blocks": [
+        {
+         "heading": "Ataxic gait",
+         "text": "Wide base, stumbling and clumsy, stance may sway. Watch 5 to 10 normal steps (the doctor demonstrates this in the lab practical)."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Tandem gait",
+         "steps": [
+          "Heel to toe in a straight line for 6 to 10 steps, guarded at the shoulders",
+          "Repeat with eyes closed"
+         ],
+         "abnormal": "Swaying, imbalance or deviation"
+        },
+        {
+         "name": "Romberg's test",
+         "steps": [
+          "Feet together, arms by the sides, looking ahead",
+          "Guard against a fall",
+          "If stable, close the eyes"
+         ],
+         "abnormal": "Truncal titubation and/or swaying with eyes open or closed"
+        },
+        {
+         "name": "Rapid alternating movements: patting",
+         "steps": [
+          "Seated, alternately pat the palms and backs of the hands on the thighs",
+          "Speed up if smooth"
+         ],
+         "abnormal": "Dysdiadochokinesia (DDK), uncoordinated or exaggerated movement"
+        },
+        {
+         "name": "Rapid alternating movements: supination and pronation",
+         "steps": [
+          "Turn the palms up and down",
+          "Speed up if smooth"
+         ],
+         "abnormal": "Dysdiadochokinesia (DDK), uncoordinated or exaggerated movement"
+        },
+        {
+         "name": "Rebound",
+         "steps": [
+          "Arms forward, palms down",
+          "Press down at the distal forearm; patient holds position",
+          "Release suddenly",
+          "Repeat with the other arm"
+         ],
+         "abnormal": "Overshooting, or trouble returning to the start position"
+        },
+        {
+         "name": "Finger-nose-finger",
+         "steps": [
+          "Touch own nose, then your finger at arm's length",
+          "Move your finger to new positions",
+          "Alternate smoothly and quickly",
+          "Repeat with the other hand"
+         ],
+         "abnormal": "Dysmetria (past-pointing, missing) or intention tremor worsening near the target"
+        },
+        {
+         "name": "Heel tap",
+         "steps": [
+          "Supine, lift one heel and tap the kneecap 5 times",
+          "Repeat with the other leg"
+         ],
+         "abnormal": "Dysmetria: cannot hit the target"
+        },
+        {
+         "name": "Heel-shin",
+         "steps": [
+          "Heel on the opposite shin just below the knee",
+          "Slide smoothly down to the ankle and foot",
+          "Repeat with the other leg"
+         ],
+         "abnormal": "Intention tremor: zig-zagging side to side"
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "n-dorsal",
+       "title": "Dorsal column exam",
+       "blocks": [
+        {
+         "heading": "Sensory (stomping) gait",
+         "text": "Wide base, stomps the feet, worse in the dark. Watch 5 to 10 normal steps (the doctor demonstrates this in the lab practical)."
+        }
+       ],
+       "tests": [
+        {
+         "name": "Romberg's test",
+         "steps": [
+          "Feet together, arms by the sides, looking ahead",
+          "Guard against a fall",
+          "If stable, close the eyes"
+         ],
+         "abnormal": "Swaying or falling"
+        },
+        {
+         "name": "Vibration sense (pallesthesia)",
+         "steps": [
+          "Eyes closed",
+          "128 Hz fork handle on the first bony prominence (distal finger) on one side",
+          "Ask if they feel it; compare the same spot on the other side",
+          "Two more bony prominences in each upper limb, then the same for the lower limbs"
+         ],
+         "abnormal": "Reduced or absent vibration at the tested sites"
+        },
+        {
+         "name": "Joint position sense",
+         "steps": [
+          "Eyes closed",
+          "Hold the 4th digit by its sides just behind the proximal joint",
+          "Move the distal joint up or down and stop; ask which way",
+          "Repeat 2 to 3 times; test all four limbs"
+         ],
+         "abnormal": "Wrong or absent detection of the direction of movement"
+        }
+       ],
+       "protocols": []
+      },
+      {
+       "id": "n-somato",
+       "title": "Somatosensory cortex exam",
+       "blocks": [],
+       "tests": [
+        {
+         "name": "Point localization (topognosis)",
+         "steps": [
+          "Seated, hands on thighs palms up, eyes closed",
+          "\"I am going to press a point on you, and I want you to use your opposite index finger to press directly on my finger.\"",
+          "3 spots on each upper limb, compare sides; then 3 spots on each lower limb"
+         ],
+         "normal": "Presses right on the examiner's finger; an immediate correction shows parietal lobe function",
+         "abnormal": "A clear side-to-side difference"
+        },
+        {
+         "name": "Sharp vs. dull discrimination",
+         "steps": [
+          "Seated, palms up, eyes closed",
+          "Break a cotton tip applicator to get a sharp and a dull end",
+          "\"Tell me if you feel sharp or dull.\"",
+          "Alternate at 3 spots per limb, compare sides"
+         ],
+         "normal": "Recognizes sharp and dull equally on both sides",
+         "abnormal": "A clear side-to-side difference"
+        },
+        {
+         "name": "Graphesthesia",
+         "steps": [
+          "Eyes closed",
+          "Trace capital letters or numbers (one or the other, not both) on the palm, oriented so they can be read",
+          "\"What am I drawing?\" Compare sides, then the dorsum of the feet"
+         ],
+         "normal": "Recognizes the letters or numbers",
+         "abnormal": "A clear side-to-side difference"
+        },
+        {
+         "name": "Two-point discrimination",
+         "steps": [
+          "Eyes closed",
+          "Two sharp points on the limb, narrowing the gap from distal to proximal",
+          "\"Do you feel one or two points?\" Compare sides, then the dorsum of the feet"
+         ],
+         "normal": "Tells one from two equally on both sides",
+         "abnormal": "Cannot tell one from two as the points get closer. Note where, and any side difference"
+        },
+        {
+         "name": "Barognosis",
+         "steps": [
+          "Eyes closed",
+          "Two identically shaped objects, one heavier",
+          "\"What's the difference between these?\""
+         ],
+         "normal": "Recognizes the weight difference",
+         "abnormal": "Cannot tell the difference"
+        },
+        {
+         "name": "Stereognosis",
+         "steps": [
+          "Eyes closed",
+          "Familiar objects: batteries, coins, paper clips",
+          "\"What is this?\" Use different objects in both hands"
+         ],
+         "normal": "Names the objects",
+         "abnormal": "Cannot name the objects"
+        }
+       ],
+       "protocols": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

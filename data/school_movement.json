@@ -556,7 +556,7 @@
    "id": "lowbear",
    "name": "Low bear / high bear rotation stability",
    "region": "Low back",
-   "video": "",
+   "video": "https://youtu.be/XMx0M1FkrzI",
    "how": [
     "Hands and knees, knees 2 mm off the ground (low bear), or knees higher (high bear)",
     "Lift one limb at a time, 5 count hold each",
@@ -583,7 +583,7 @@
    "id": "compression",
    "name": "Compression and lateral shear sensitivity",
    "region": "Low back",
-   "video": "",
+   "video": "https://youtu.be/rbghs68o5e4",
    "how": [
     "Test without a brace, then with a brace",
     "Compression: does it recreate pain? Does bracing improve it?",
@@ -629,7 +629,8 @@
     "Extreme knee valgus or varus (losing 1st MTP)",
     "Heel contact lost",
     "Lumbar hyperextension, cervical protraction"
-   ]
+   ],
+   "video": "https://youtu.be/12QuADy8Klg"
   },
   {
    "id": "wedge",
@@ -646,7 +647,8 @@
     "Starting too early (lumbar flexion)",
     "Not breaking the bar (shoulder external rotation)",
     "Strap not at the ball of the foot"
-   ]
+   ],
+   "video": "https://youtu.be/59naXfu6zqI"
   },
   {
    "id": "bbdl",
@@ -668,7 +670,8 @@
     "Cervical protraction",
     "Loss of lat tension",
     "Bar drifting away"
-   ]
+   ],
+   "video": "https://youtu.be/laB77BsuA48"
   },
   {
    "id": "mcgill",
@@ -687,7 +690,8 @@
     "Lumbar flexion (flattening the curve)",
     "Turning it into a crunch",
     "Cervical protraction, extension or chin to chest"
-   ]
+   ],
+   "video": "https://youtu.be/x4-cpjCyB7o"
   },
   {
    "id": "sidebridge",
@@ -706,7 +710,8 @@
     "Lumbar or TL hyperextension",
     "Losing ribcage and pelvis stacking",
     "Dumping on the way down"
-   ]
+   ],
+   "video": "https://youtu.be/BAg9IOQb75E"
   },
   {
    "id": "birddog",
@@ -724,7 +729,8 @@
    "faults": [
     "Lumbar extension with hip extension",
     "Pelvis dropping (frontal or transverse plane)"
-   ]
+   ],
+   "video": "https://youtu.be/R8ccf94Jzao"
   },
   {
    "id": "frontplank",
@@ -741,7 +747,8 @@
    "faults": [
     "Hips piking",
     "Lumbar hyperextension or flexion"
-   ]
+   ],
+   "video": "https://youtu.be/6AHiPzbF4WY"
   },
   {
    "id": "wallbug",
@@ -761,7 +768,8 @@
     "Losing tension against the wall",
     "Rib flare",
     "Tempo too fast"
-   ]
+   ],
+   "video": "https://youtu.be/6l-Tr7pvTLQ"
   },
   {
    "id": "torsional",
@@ -780,7 +788,8 @@
     "Hip flexion",
     "Ribcage and pelvis separation",
     "Too much weight shift"
-   ]
+   ],
+   "video": "https://youtu.be/J_39XErWoaY"
   },
   {
    "id": "deadbug",
@@ -845,7 +854,8 @@
    "faults": [
     "Handle drifting off the midline",
     "Ribcage and pelvis instability"
-   ]
+   ],
+   "video": "https://youtu.be/3jcQzhGMZkw"
   },
   {
    "id": "lowdiagmob",
@@ -860,7 +870,8 @@
     "Ribs and pelvis not stacked",
     "Rib flare",
     "Back knee lifting off the table"
-   ]
+   ],
+   "video": "https://youtu.be/WClhkaKrn9M"
   },
   {
    "id": "lowdiagfac",
@@ -877,7 +888,8 @@
    "faults": [
     "Back knee lifting",
     "Rotation driven by the chest"
-   ]
+   ],
+   "video": "https://youtu.be/pUmYFGNzALI"
   },
   {
    "id": "sumo",
@@ -897,7 +909,8 @@
     "Side to side translation",
     "Steps too big",
     "Losing band tension"
-   ]
+   ],
+   "video": "https://youtu.be/bpeHiLWib_Q"
   },
   {
    "id": "monster",
@@ -913,7 +926,8 @@
    "faults": [
     "Cross-crawl",
     "Feet turning out"
-   ]
+   ],
+   "video": "https://youtu.be/bpeHiLWib_Q"
   },
   {
    "id": "copenhagen",
@@ -930,7 +944,8 @@
    "faults": [
     "Top hip flexed",
     "Lateral flexion of the torso"
-   ]
+   ],
+   "video": "https://youtu.be/FjrY1lBhNko"
   },
   {
    "id": "rfess",
@@ -949,7 +964,8 @@
     "Gross knee valgus",
     "Split too big",
     "Torso flexion or extension"
-   ]
+   ],
+   "video": "https://youtu.be/QRor1emCtxM"
   },
   {
    "id": "cablesldl",
@@ -985,7 +1001,8 @@
     "Bar moving forward",
     "Squatting instead of hinging",
     "Lumbar flexion"
-   ]
+   ],
+   "video": "https://youtu.be/zJNx68tYvAo"
   },
   {
    "id": "kbsldl",
@@ -1004,7 +1021,8 @@
     "Kettlebell too far from center of mass",
     "Back leg bent",
     "Tibia not vertical"
-   ]
+   ],
+   "video": "https://youtu.be/nB7eSeEbmGI"
   },
   {
    "id": "nordic",
@@ -1036,7 +1054,8 @@
    "faults": [
     "Not loading through the 1st MTP",
     "Ankle inverting or everting when sitting back"
-   ]
+   ],
+   "video": "https://youtu.be/Qxu2bPMebTw"
   },
   {
    "id": "toethread",
@@ -1051,7 +1070,8 @@
    ],
    "faults": [
     "Excessive plantar flexion"
-   ]
+   ],
+   "video": "https://youtu.be/01Vq_-HjtYE"
   },
   {
    "id": "pronekne",
@@ -1067,7 +1087,8 @@
    "faults": [
     "Hip flexion during load",
     "Ramping up too fast"
-   ]
+   ],
+   "video": "https://youtu.be/WvRyh_LPi3w"
   },
   {
    "id": "hkknee",
@@ -1085,7 +1106,8 @@
     "Losing tension into the table",
     "TL hyperextension",
     "Arms locked out"
-   ]
+   ],
+   "video": "https://youtu.be/xUswYFXSK8o"
   },
   {
    "id": "revnordic",
@@ -1101,7 +1123,8 @@
    "faults": [
     "TL extension",
     "Falling into hip flexion"
-   ]
+   ],
+   "video": "https://youtu.be/F4Zbc9ufKHw"
   },
   {
    "id": "latwall",
@@ -1119,7 +1142,8 @@
     "Lead foot away from the wall",
     "Stance too narrow",
     "Shifting the hips away when lifting"
-   ]
+   ],
+   "video": "https://youtu.be/kWQn4onTaJw"
   },
   {
    "id": "crosswall",
@@ -1135,7 +1159,8 @@
    "faults": [
     "Hips shift away from the wall",
     "Lead leg straightens"
-   ]
+   ],
+   "video": "https://youtu.be/lIPgy66q6WQ"
   },
   {
    "id": "latsquat",
@@ -1153,7 +1178,8 @@
     "Foot turned out",
     "Tibia vertical",
     "Losing 1st MTP contact"
-   ]
+   ],
+   "video": "https://youtu.be/xp7ncAd2678"
   },
   {
    "id": "spanish",
@@ -1170,7 +1196,8 @@
     "Torso staying forward",
     "Tibia losing its near-vertical position",
     "Stance too wide"
-   ]
+   ],
+   "video": "https://youtu.be/DAS6o94CByI"
   },
   {
    "id": "catcamel",
@@ -1186,7 +1213,8 @@
    "faults": [
     "Hinging at the TL junction",
     "Movement dominated by the neck"
-   ]
+   ],
+   "video": "https://youtu.be/Bn3RP_OlY_M"
   },
   {
    "id": "jerzy",
@@ -1203,7 +1231,8 @@
     "Cervical extension instead of retraction",
     "Feet lifting",
     "Elbows too low"
-   ]
+   ],
+   "video": "https://youtu.be/9B8NGP0PJOg"
   },
   {
    "id": "foamroller",
@@ -1220,7 +1249,8 @@
    "faults": [
     "Rib flare / TL extension",
     "Bottom coming off the ground"
-   ]
+   ],
+   "video": "https://youtu.be/6LYHl3PWgME"
   },
   {
    "id": "kneelt4",
@@ -1237,7 +1267,8 @@
     "Shrugging",
     "Weight shifting onto the arms",
     "TL extension"
-   ]
+   ],
+   "video": "https://youtu.be/N1SVbEHPPuE"
   },
   {
    "id": "latmobe",
@@ -1253,7 +1284,8 @@
    "faults": [
     "Sitting down instead of extending",
     "Forcing the head through the arms"
-   ]
+   ],
+   "video": "https://youtu.be/1ALm8UVgrLs"
   },
   {
    "id": "lktsrot",
@@ -1269,7 +1301,8 @@
    "faults": [
     "Losing tension in the down arm",
     "Repping it out without a pause"
-   ]
+   ],
+   "video": "https://youtu.be/d88QYH7U8tU"
   },
   {
    "id": "halo",
@@ -1286,7 +1319,8 @@
     "Cervical protraction",
     "Extension from the TL junction",
     "Elbows flaring"
-   ]
+   ],
+   "video": "https://youtu.be/9vBLOgJtueA"
   },
   {
    "id": "hktsrot",
@@ -1302,7 +1336,8 @@
    "faults": [
     "Freezing the scapula while the humerus keeps going",
     "Rotating through the lumbar spine"
-   ]
+   ],
+   "video": "https://youtu.be/SlmBkrSP3Ow"
   },
   {
    "id": "cxretraction",
@@ -1318,7 +1353,8 @@
    "faults": [
     "Too much cervical flexion or extension",
     "Protraction after retraction"
-   ]
+   ],
+   "video": "https://youtu.be/JVZ35BxOHmo"
   },
   {
    "id": "cxretrpassive",
@@ -1347,7 +1383,8 @@
    "faults": [
     "Progressing too quickly",
     "Moving the wrong limb"
-   ]
+   ],
+   "video": "https://youtu.be/F5Htxm9cV5Q"
   },
   {
    "id": "cxcars",
@@ -1363,7 +1400,8 @@
    "faults": [
     "Starting with too much extension",
     "Moving into pain too quickly"
-   ]
+   ],
+   "video": "https://youtu.be/sw7E5kSuFbA"
   },
   {
    "id": "baseball",
@@ -1378,7 +1416,8 @@
    ],
    "faults": [
     "Ball held too deep in the hand"
-   ]
+   ],
+   "video": "https://youtu.be/1CYNcTHthtA"
   },
   {
    "id": "wristcent",
@@ -1394,7 +1433,8 @@
    "faults": [
     "Losing the 2nd MCP",
     "Elbow hyperextension"
-   ]
+   ],
+   "video": "https://youtu.be/s551kXxRfm8"
   },
   {
    "id": "wristgraded",
@@ -1410,7 +1450,8 @@
    "faults": [
     "Progressing too early",
     "Rotation from the elbow or shoulder"
-   ]
+   ],
+   "video": "https://youtu.be/ox2c_9UkoKc"
   },
   {
    "id": "pistolgrip",
@@ -1426,7 +1467,8 @@
    "faults": [
     "Wrist extending",
     "Kettlebell not under the shoulder"
-   ]
+   ],
+   "video": "https://youtu.be/ZTyM8z-sw7s"
   },
   {
    "id": "bottomsup",
@@ -1442,7 +1484,8 @@
    "faults": [
     "Wrist extension",
     "Losing wrist stiffness"
-   ]
+   ],
+   "video": "https://youtu.be/hCx-wgHYytc"
   },
   {
    "id": "serratus",
@@ -1458,7 +1501,8 @@
    "faults": [
     "Shrugging",
     "Cervical protraction"
-   ]
+   ],
+   "video": "https://youtu.be/FL3FEVuxcqg"
   },
   {
    "id": "sabor",
@@ -1474,7 +1518,8 @@
    "faults": [
     "Pulling to the armpit (shoulder dumps forward)",
     "Humerus too far from the torso"
-   ]
+   ],
+   "video": "https://youtu.be/Byox3n7N0lY"
   },
   {
    "id": "hkohp",
@@ -1491,7 +1536,8 @@
     "Cervical protraction",
     "Shrugging",
     "Finishing in front of the shoulder"
-   ]
+   ],
+   "video": "https://youtu.be/XczGWaMUxnM"
   },
   {
    "id": "landmine",
@@ -1507,7 +1553,8 @@
    "faults": [
     "Shrugging",
     "Bar crossing the midline"
-   ]
+   ],
+   "video": "https://youtu.be/mbXd4DCMKqs"
   },
   {
    "id": "pushupplank",
@@ -1524,7 +1571,8 @@
     "Hip flexion",
     "Lumbar extension",
     "Scapular winging"
-   ]
+   ],
+   "video": "https://youtu.be/qci2OTBUR5Y"
   },
   {
    "id": "cookhip",
@@ -1540,7 +1588,8 @@
    "faults": [
     "Lumbar extension",
     "Losing the ball"
-   ]
+   ],
+   "video": "https://youtu.be/12mnzvuahQc"
   }
  ]
 }

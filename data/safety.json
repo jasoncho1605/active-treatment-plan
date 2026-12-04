@@ -1,0 +1,1654 @@
+{
+ "lecture": "Contraindications & Red Flags, Patient Management (Justin Holmes, D.C.)",
+ "revision": "Contraindications and Precautions to Active / Passive Therapies, evidence-informed revision, September 2026",
+ "definitions": [
+  {
+   "term": "Contraindication",
+   "text": "A condition suggesting a technique should not be used or needs modification.",
+   "bullets": [
+    "Absolute: never safe. Severe risk, damaging or life-threatening if ignored. Examples: fracture, spinal cord compression, malignancy, aneurysm",
+    "Relative: use with caution after a risk-benefit analysis. Potential for harm that can be managed by modifying. Examples: pregnancy, osteoporosis, metal implants"
+   ]
+  },
+  {
+   "term": "Red flags",
+   "text": "Possible serious pathology: refer or take caution. Red flags include both absolute and relative contraindications.",
+   "bullets": [
+    "Neurological compromise",
+    "Infection, tumor, systemic disease",
+    "Circulatory problems such as DVT or aneurysm"
+   ]
+  },
+  {
+   "term": "Yellow flags",
+   "text": "Psychosocial risk factors. Not pathology, but they affect prognosis, predict chronicity and delay recovery.",
+   "bullets": [
+    "Somatization, maladaptive coping, psychiatric comorbidity, functional impairment",
+    "Access to care, support system, financial resources",
+    "Biological comorbidities that delay healing"
+   ]
+  },
+  {
+   "term": "Limiting factors",
+   "text": "The steps taken or limits put on treatment when a red flag is present, to keep the patient safe.",
+   "bullets": [
+    "Abstain from care or a specific treatment",
+    "Modify a therapy"
+   ]
+  }
+ ],
+ "takeaway": "This is not about memorizing a list. It is about taking all of the patient's current and past medical health into account when you decide.",
+ "manipulation": {
+  "title": "Contraindications to spinal manipulation (WHO)",
+  "source": "World Health Organization. WHO guidelines on basic training and safety in chiropractic. 2005; pages 21 to 24.",
+  "url": "https://apps.who.int/iris/bitstream/handle/10665/43352/9241593717_eng.pdf",
+  "keys": [
+   "adjust"
+  ],
+  "items": [
+   "Anomalies such as dens hypoplasia, unstable os odontoideum",
+   "Acute fracture",
+   "Spinal cord tumour",
+   "Acute infection such as osteomyelitis, septic discitis and tuberculosis of the spine",
+   "Meningeal tumour",
+   "Haematomas, spinal cord or intracanalicular",
+   "Malignancy of the spine",
+   "Frank disc herniation with signs of progressive neurological deficit",
+   "Basilar invagination of the upper cervical spine",
+   "Arnold-Chiari malformation of the upper cervical spine",
+   "Dislocation of a vertebra",
+   "Aggressive benign tumours such as aneurysmal bone cyst, giant cell tumour, osteoblastoma or osteoid osteoma",
+   "Internal fixation or stabilization devices",
+   "Neoplastic disease of muscle or other soft tissue",
+   "Positive Kernig's or Lhermitte's signs",
+   "Congenital, generalized hypermobility",
+   "Signs or patterns of instability",
+   "Syringomyelia",
+   "Hydrocephalus of unknown aetiology",
+   "Diastematomyelia",
+   "Cauda equina syndrome"
+  ]
+ },
+ "levels": [
+  {
+   "code": "A",
+   "title": "Do not treat",
+   "text": "Medically unstable: defer until the condition is stabilized or managed."
+  },
+  {
+   "code": "B",
+   "title": "Not over the area",
+   "text": "Do not apply over the involved region; treatment elsewhere may still be fine."
+  },
+  {
+   "code": "C",
+   "title": "Modify",
+   "text": "Precaution: change site, dose, technique, position or monitoring."
+  },
+  {
+   "code": "D",
+   "title": "Not a blanket rule",
+   "text": "A commonly taught restriction that evidence does not support as a general contraindication."
+  }
+ ],
+ "caveat": "Device instructions, local rules, scope of practice, medical clearance and patient-specific risk can override general guidance. \"Not a blanket rule\" does not mean \"always appropriate\". Many restrictions rest on consensus, adverse-event data or physiology rather than harm trials, which would be unethical to run.",
+ "therapies": [
+  {
+   "id": "estim",
+   "name": "Electrical stimulation",
+   "aka": "TENS, IFC, NMES, HVPC, microcurrent",
+   "keys": [
+    "mod-E-Stim"
+   ],
+   "classAbsolute": [
+    "Pacemaker or implanted device",
+    "Pregnancy over the uterus",
+    "Active cancer",
+    "Epilepsy (head and neck)",
+    "DVT, hemorrhage, infection"
+   ],
+   "classRelative": [
+    "Impaired sensation or circulation",
+    "Cardiac disease without a device",
+    "Pregnancy (limbs and back)",
+    "Metal implants near the site",
+    "Recent surgery, chronic skin conditions"
+   ],
+   "takeaway": "Pacemaker risk is about the current path and device interference; pregnancy is a regional, not whole-body, restriction; metal orthopedic hardware is not a general contraindication.",
+   "A": [
+    {
+     "name": "Untreated active DVT or thrombophlebitis",
+     "detail": "Do not use stimulation meant to create real muscle contraction with an untreated acute thrombus. Once treated, follow VTE guidance rather than avoiding it forever.",
+     "refs": [
+      1,
+      4
+     ]
+    },
+    {
+     "name": "Active uncontrolled hemorrhage or untreated bleeding disorder",
+     "detail": "Defer stimulation that could increase local blood flow or muscle activity until hemostasis is established.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Hemodynamically unstable cardiac disease",
+     "detail": "Defer nonessential e-stim until medically stable. Not a ban on all future e-stim.",
+     "refs": [
+      1,
+      7
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Pacemaker, ICD or implanted electronic device, near the current path",
+     "detail": "Do not place electrodes so current could interfere with the device. Device type and location matter; a pacemaker is not a whole-body ban.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Pregnancy: abdomen, pelvis or low back",
+     "detail": "Avoid current that may cross the gravid uterus. Peripheral NMES is not a blanket pregnancy contraindication.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Known or suspected malignancy in the treatment region",
+     "detail": "Avoid stimulation over a tumor unless part of an oncology-directed rehab plan with medical coordination.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Anterior neck or carotid sinus",
+     "detail": "Avoid because of possible cardiovascular reflex effects.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Active local infection with risk of spread",
+     "detail": "Avoid routine stimulation over infected tissue. Some currents are used on purpose in wound care.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Active bleeding in the treatment field",
+     "detail": "Avoid stimulation over actively bleeding tissue.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Epilepsy: cranial or upper cervical placement",
+     "detail": "Avoid, or use specialist-directed care, for head and neck placement. Peripheral use is not a blanket contraindication.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Impaired sensation",
+     "detail": "Lower intensity and check the skin more often; the patient may not report too much stimulation.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Impaired circulation or peripheral vascular disease",
+     "detail": "Conservative dosing; monitor tissue response.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Cardiac disease without an implanted device",
+     "detail": "Avoid transthoracic current paths; monitor arrhythmia, heart failure or other significant cardiac disease.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Recent surgery",
+     "detail": "Match current, intensity and contraction to tissue healing and surgeon guidance.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Osteoporosis or recent fracture",
+     "detail": "The concern is forceful electrically induced contraction across fragile or healing bone; sensory-level stimulation differs.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Chronic skin disease or fragile skin",
+     "detail": "Inspect skin; change electrode type or placement.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "Metal orthopedic implants",
+     "detail": "Not a contraindication by itself. Avoid device-specific electrical components and follow implant guidance.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Open wounds",
+     "detail": "Not universal: some currents, especially HVPC, are used in wound care.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Pregnancy: extremity treatment",
+     "detail": "Peripheral NMES or TENS is not banned through pregnancy; avoid uterine and trunk placement.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "History of cancer away from the treatment site",
+     "detail": "Not the same as active malignancy in the field. Individualize to current disease status.",
+     "refs": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ultrasound",
+   "name": "Therapeutic ultrasound",
+   "keys": [
+    "mod-US"
+   ],
+   "classAbsolute": [
+    "Malignancy",
+    "Pregnancy (abdomen and low back)",
+    "Over epiphyseal plates",
+    "Carotid sinus",
+    "DVT, infection, hemorrhage",
+    "Bleeding disorders and anticoagulants"
+   ],
+   "classRelative": [
+    "Over metal implants or prosthetic joints",
+    "Poor circulation",
+    "Reduced sensation",
+    "Chronic skin conditions",
+    "Osteoporosis, recent fractures"
+   ],
+   "takeaway": "Metal implants are not a general contraindication; growth plates are better treated as a precaution; several restrictions are local rather than patient-wide.",
+   "A": [
+    {
+     "name": "Untreated active hemorrhagic disorder",
+     "detail": "Defer thermal or nonthermal ultrasound with active uncontrolled bleeding or untreated hemorrhagic disease.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Pregnancy: abdomen, pelvis or low back over the fetus",
+     "detail": "Do not apply over the gravid uterus or fetal region.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Known or suspected malignancy",
+     "detail": "Avoid applying over malignant tissue.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Active DVT or thrombophlebitis",
+     "detail": "Do not apply over an active thrombus.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Actively bleeding tissue",
+     "detail": "Avoid.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Electronic implants",
+     "detail": "Avoid directly over device components.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Anterior neck or carotid sinus",
+     "detail": "Avoid direct application.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Eyes and reproductive organs",
+     "detail": "Do not direct over the eyes or testes.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Exposed or poorly protected spinal cord",
+     "detail": "Avoid over unprotected neural tissue, such as some post-laminectomy areas.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Active epiphyseal plate",
+     "detail": "A precaution, not a universal ban: avoid high thermal doses, use conservative parameters.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Poor circulation or peripheral arterial disease",
+     "detail": "Avoid excessive heat; heat dissipation may be impaired.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Reduced sensation",
+     "detail": "Nonthermal or conservative dosing with frequent checks.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Superficial bone",
+     "detail": "Careful technique: periosteal heating can hurt, especially continuous or high intensity.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Osteoporosis",
+     "detail": "Not a blanket contraindication; conservative parameters over fragile bone.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Recent fracture",
+     "detail": "Use high-intensity thermal ultrasound cautiously. Low-intensity pulsed ultrasound is a different intervention.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Chronic skin disease",
+     "detail": "Treat only intact skin; watch for irritation.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "Metal implants",
+     "detail": "Plates and screws are not a general contraindication; meaningful heating of metal is not a routine hazard.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Prosthetic joints",
+     "detail": "Not automatic. Consider materials, cement, depth, thermal dose and surgical guidance.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Pacemaker elsewhere in the body",
+     "detail": "The concern is direct treatment over the device, not its presence.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Active inflammation",
+     "detail": "Not a universal contraindication; pulsed ultrasound has been used in inflammatory conditions.",
+     "refs": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "myofascial",
+   "name": "Myofascial release, IASTM, cupping, pin and stretch",
+   "keys": [
+    "manual"
+   ],
+   "classAbsolute": [
+    "Acute infection",
+    "DVT or thrombophlebitis",
+    "Open wounds or lesions",
+    "Uncontrolled hypertension",
+    "Active cancer, bone infection",
+    "Bleeding disorders and anticoagulants"
+   ],
+   "classRelative": [
+    "Pregnancy (avoid abdomen and low back)",
+    "Varicose veins",
+    "Osteoporosis or osteopenia",
+    "Fibromyalgia, chronic fatigue",
+    "Diabetes with neuropathy"
+   ],
+   "takeaway": "Bleeding risk and tissue integrity matter, but many \"absolute\" lists are expert opinion rather than proven in harm trials.",
+   "A": [
+    {
+     "name": "Untreated acute DVT or thrombophlebitis",
+     "detail": "No pressure-based soft tissue work over or near an untreated thrombus. Medical management first.",
+     "refs": [
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Uncontrolled major bleeding disorder",
+     "detail": "Avoid techniques likely to bruise until bleeding risk is managed.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Hemodynamic instability or severely uncontrolled hypertension",
+     "detail": "Defer aggressive manual work or cupping when unstable. Hypertension alone has limited evidence as an absolute; focus on instability and intensity.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Active infection",
+     "detail": "No aggressive soft tissue work over infection, cellulitis or osteomyelitis.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Open wound or active skin lesion",
+     "detail": "No IASTM, cupping or friction over open wounds, active dermatitis or compromised tissue.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Acute fracture",
+     "detail": "No compressive or shear techniques over an unstable or acute fracture.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Fresh surgical incision",
+     "detail": "No aggressive work across tissue that has not healed unless cleared.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Known aneurysm in the area",
+     "detail": "No deep pressure over it.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Known malignancy in the area",
+     "detail": "No aggressive mobilization over tumor tissue unless coordinated with oncology.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Anticoagulant therapy",
+     "detail": "Not an automatic absolute. Lighter force, avoid aggressive IASTM or cupping, consider dose and bleeding history.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Pregnancy",
+     "detail": "Adjust position; avoid undue abdominal pressure. Local soft tissue care is not banned.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Varicose veins",
+     "detail": "No aggressive direct pressure over prominent veins.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Osteoporosis or osteopenia",
+     "detail": "Lighter force; avoid aggressive work over fragile bone or fracture sites.",
+     "refs": [
+      2,
+      6
+     ]
+    },
+    {
+     "name": "Fibromyalgia or chronic fatigue syndrome",
+     "detail": "Dose to irritability; avoid excessive soreness after.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Diabetes with neuropathy or impaired sensation",
+     "detail": "Less force; inspect tissue.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Chronic skin disease",
+     "detail": "Avoid flare areas and techniques that shear fragile skin.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Subacute fracture healing",
+     "detail": "Only once the fracture is stable; match force to the healing stage.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Recent strain or sprain",
+     "detail": "Avoid aggressive work on highly irritable acute tissue; gentle work may fit.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "Cognitive or communication impairment",
+     "detail": "Only when discomfort can be monitored and consent managed.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "\"Absolute contraindication\" lists for IASTM",
+     "detail": "Mostly expert-derived. Teach them as risk management, not proven biological absolutes.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "name": "All myofascial techniques as one category",
+     "detail": "IASTM, cupping, pin and stretch and massage differ in load and adverse events. Match the contraindication to the technique.",
+     "refs": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laser",
+   "name": "Low level laser (photobiomodulation)",
+   "keys": [
+    "mod-Laser"
+   ],
+   "classAbsolute": [
+    "Active cancer or history at the site",
+    "Pregnancy (abdomen and low back)",
+    "Eyes (must protect)",
+    "Active hemorrhage",
+    "Thyroid and endocrine glands"
+   ],
+   "classRelative": [
+    "Impaired sensation",
+    "Poor circulation",
+    "Epiphyseal plates in children",
+    "Photosensitizing medications",
+    "Over metal implants, tattoos"
+   ],
+   "takeaway": "Pacemakers and metal implants are not general contraindications; avoid the eyes, gravid uterus, active bleeding, active thrombus and malignant tissue in the field.",
+   "A": [
+    {
+     "name": "Untreated active hemorrhage",
+     "detail": "Defer local treatment until hemostasis.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Eyes",
+     "detail": "Never direct laser into the eyes; use eye protection as the device class requires.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Pregnancy: abdomen, pelvis or low back",
+     "detail": "Avoid over the gravid uterus; safety not established.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Known or suspected malignancy",
+     "detail": "Avoid outside an oncology-directed plan.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Active DVT or thrombophlebitis",
+     "detail": "Avoid over an active thrombus.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Actively bleeding tissue",
+     "detail": "Avoid.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Virulent local infection (active tuberculosis)",
+     "detail": "Avoid routine treatment over serious active infection.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Photosensitizing medications",
+     "detail": "Review the medication and wavelength; watch for skin reaction.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Impaired sensation",
+     "detail": "Monitor and dose carefully.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Dark pigmentation or tattoos",
+     "detail": "Pigment can absorb more; conservative dosing if heat is possible.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Chronic skin disease",
+     "detail": "Treat intact skin; watch for flare.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Recent surgery",
+     "detail": "Used in some post-op protocols; time and dose to tissue status and surgeon guidance.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Epiphyseal plates",
+     "detail": "No universal ban; conservative parameters in children.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "Pacemaker or implanted electrical device",
+     "detail": "Laser does not pass current through the patient; not a general contraindication. Device warnings still apply.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Metal implant",
+     "detail": "Not a general contraindication.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Osteoporosis",
+     "detail": "Not a general contraindication.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "name": "Thyroid as a universal absolute",
+     "detail": "Commonly taught as a precaution; evidence does not make all thyroid exposure absolute. Avoid needless direct gland irradiation.",
+     "refs": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acupuncture",
+   "name": "Acupuncture and electroacupuncture",
+   "keys": [
+    "mod-Needling"
+   ],
+   "classAbsolute": [
+    "Bleeding disorder or anticoagulants",
+    "Active infection at the site",
+    "Unstable cardiac condition",
+    "Pacemaker (electroacupuncture)",
+    "Pregnancy (certain points)"
+   ],
+   "classRelative": [
+    "Impaired sensation",
+    "Pregnancy (general caution)",
+    "Autoimmune conditions",
+    "Epilepsy or seizure disorders",
+    "Weakened immune system"
+   ],
+   "takeaway": "Therapeutic anticoagulation is not an automatic absolute; pregnancy is not a blanket contraindication; electroacupuncture adds device-specific electrical risks.",
+   "A": [
+    {
+     "name": "Hemodynamic or acute medical instability",
+     "detail": "Acute MI, unstable arrhythmia, acute stroke or shock need urgent medical care, not elective acupuncture.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Severe uncontrolled coagulopathy with real bleeding risk",
+     "detail": "Defer needling until evaluated. Therapeutic anticoagulation alone is not this category.",
+     "refs": [
+      3,
+      8
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Active skin infection, ulcer or open wound",
+     "detail": "Do not needle through infected or broken skin.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Pacemaker or implanted device: electroacupuncture",
+     "detail": "Avoid current paths near the device. Does not apply automatically to manual acupuncture.",
+     "refs": [
+      1,
+      8
+     ]
+    },
+    {
+     "name": "Fresh surgical site",
+     "detail": "Do not needle through unhealed incisions.",
+     "refs": [
+      8
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Therapeutic anticoagulant therapy",
+     "detail": "Can be done with a high degree of safety with appropriate location and depth; consider individual bleeding risk.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "name": "Pregnancy",
+     "detail": "Not a general contraindication; use clinicians trained in obstetric acupuncture.",
+     "refs": [
+      9
+     ]
+    },
+    {
+     "name": "Traditionally forbidden pregnancy points",
+     "detail": "Evidence cannot prove safety or harm; treat as a pregnancy-specific precaution.",
+     "refs": [
+      9
+     ]
+    },
+    {
+     "name": "Impaired sensation",
+     "detail": "Conservative depth and careful monitoring.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Immunosuppression",
+     "detail": "Strict aseptic technique; not necessarily a ban.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Epilepsy or seizure disorder",
+     "detail": "Manual acupuncture is not contraindicated; extra caution with electroacupuncture.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Metal allergy",
+     "detail": "Use suitable needle material or avoid needling.",
+     "refs": [
+      8
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "Anticoagulant therapy",
+     "detail": "Do not teach warfarin or heparin as an automatic absolute; serious bleeding from acupuncture is very rare with good technique.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "name": "Autoimmune disease",
+     "detail": "Not a general contraindication; decide by immune status, medications and stability.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Osteoporosis",
+     "detail": "Not a general contraindication; avoid deep needling near fragile bone.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "name": "Pregnancy as a whole",
+     "detail": "Not a blanket contraindication; assess technique, point, stage and patient.",
+     "refs": [
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exercise",
+   "name": "Therapeutic exercise",
+   "keys": [
+    "exercise"
+   ],
+   "classAbsolute": [
+    "Acute fracture",
+    "Unstable cardiopulmonary conditions",
+    "Active joint infection",
+    "Acute DVT or pulmonary embolism",
+    "Severe uncontrolled pain"
+   ],
+   "classRelative": [
+    "Recent surgery",
+    "Osteoporosis or osteopenia",
+    "Pregnancy (avoid high impact)",
+    "Uncontrolled diabetes",
+    "Chronic heart failure (with clearance)"
+   ],
+   "takeaway": "Treated DVT and low-risk treated PE should generally be mobilized; osteoporosis, pregnancy, stable heart failure, chronic pain and diabetes are not contraindications to exercise.",
+   "A": [
+    {
+     "name": "Acute fracture when exercise would load or move it",
+     "detail": "Protect the fracture; uninvolved regions may still be exercised.",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "name": "Unstable cardiopulmonary disease",
+     "detail": "Unstable angina, significant arrhythmia, decompensated heart failure, acute myocarditis or pericarditis.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Acute MI, early unstable period",
+     "detail": "Start cardiac rehab when medically appropriate.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Massive or intermediate/high-risk PE with instability",
+     "detail": "Do not mobilize until low risk and stable.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "name": "Untreated acute DVT",
+     "detail": "Confirm anticoagulation and work with the medical team first.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "name": "Acute stroke before stabilization",
+     "detail": "Rehab begins after medical stabilization.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Severe symptomatic uncontrolled hypertension",
+     "detail": "Defer higher-intensity exercise until evaluated and controlled.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Acute septic joint or severe systemic infection",
+     "detail": "Do not load a septic joint or exercise an unstable patient.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Suspected cauda equina or progressive cord compression",
+     "detail": "Exercise must not delay urgent evaluation.",
+     "refs": [
+      7
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Healing surgical tissue",
+     "detail": "Follow procedure-specific load and range limits.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Acute, highly irritable tendon or bursa",
+     "detail": "Modify load, range and frequency instead of banning exercise.",
+     "refs": [
+      10
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "DVT after therapeutic anticoagulation",
+     "detail": "Mobilize once anticoagulation is therapeutic; strong guideline support.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "name": "Low-risk PE after anticoagulation and stability",
+     "detail": "Mobilization is appropriate.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "name": "Pregnancy",
+     "detail": "Recommended for most pregnancies; screen obstetric contraindications and modify.",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "name": "Osteoporosis or osteopenia",
+     "detail": "Recommended, especially resistance and balance. Modify high-risk flexion, twisting, impact and falls.",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "name": "Stable chronic heart failure",
+     "detail": "Generally beneficial when stable and monitored.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Diabetes",
+     "detail": "Recommended; adjust for glucose swings, neuropathy, retinopathy, heart disease, medications.",
+     "refs": [
+      11
+     ]
+    },
+    {
+     "name": "Chronic pain or fibromyalgia",
+     "detail": "Not a contraindication; graded activity is generally safe.",
+     "refs": [
+      10
+     ]
+    },
+    {
+     "name": "Peripheral vascular disease",
+     "detail": "Structured walking can help; monitor ischemic symptoms.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Neurologic disease",
+     "detail": "Tailor for fatigue, balance, weakness, autonomic issues and falls.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Immunosuppression",
+     "detail": "Watch infection exposure, blood counts, fatigue and treatment status.",
+     "refs": [
+      7
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "Osteoporosis",
+     "detail": "Exercise is core treatment, not a relative contraindication.",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "name": "Pregnancy",
+     "detail": "Uncomplicated pregnancy is not a relative contraindication.",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "name": "Stable heart failure",
+     "detail": "Prescribed exercise is standard care.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "name": "Chronic pain",
+     "detail": "Not a reason to avoid exercise; dose to irritability.",
+     "refs": [
+      10
+     ]
+    },
+    {
+     "name": "Diabetes",
+     "detail": "An indication for activity, with precautions.",
+     "refs": [
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taping",
+   "name": "Kinesiology taping",
+   "keys": [
+    "mod-Taping"
+   ],
+   "classAbsolute": [
+    "Active skin infection or open wounds",
+    "Adhesive allergy",
+    "DVT",
+    "Malignancy at the site",
+    "Severe heart failure"
+   ],
+   "classRelative": [
+    "Diabetes with neuropathy",
+    "Fragile skin",
+    "Pregnancy (abdomen caution)",
+    "Post-surgical sites",
+    "Varicose veins"
+   ],
+   "takeaway": "The strongest restrictions are skin integrity and adhesive reactions; many systemic \"contraindications\" have little direct evidence.",
+   "A": [
+    {
+     "name": "Severe adhesive hypersensitivity with a prior significant reaction",
+     "detail": "Do not use the same or a cross-reactive adhesive.",
+     "refs": [
+      12,
+      13
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Active skin infection",
+     "detail": "Do not tape over cellulitis or infected skin.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "name": "Open wound or broken skin",
+     "detail": "Standard tape should not go over open wounds.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "name": "Active adhesive dermatitis or acute skin reaction",
+     "detail": "Remove; do not reapply until resolved.",
+     "refs": [
+      12,
+      13
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Fragile or thin skin",
+     "detail": "Lower tension, shorter wear, careful removal, frequent checks.",
+     "refs": [
+      12,
+      13
+     ]
+    },
+    {
+     "name": "Diabetes with neuropathy or impaired sensation",
+     "detail": "Inspect skin regularly.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "name": "Post-surgical state",
+     "detail": "Not across fresh incisions; may be used once healed.",
+     "refs": [
+      14
+     ]
+    },
+    {
+     "name": "Pregnancy",
+     "detail": "Not a general contraindication; adjust placement.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "name": "Varicose veins or edema",
+     "detail": "Caution with fragile skin; never a substitute for evaluating suspected DVT or organ-failure edema.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "name": "Cognitive or communication impairment",
+     "detail": "Only when the skin can be monitored.",
+     "refs": [
+      12
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "DVT",
+     "detail": "Do not tape a suspected or untreated DVT as a substitute for care, but there is little evidence tape dislodges thrombi.",
+     "refs": [
+      4,
+      12
+     ]
+    },
+    {
+     "name": "Malignancy",
+     "detail": "A cancer diagnosis alone is not a blanket contraindication.",
+     "refs": [
+      12,
+      14
+     ]
+    },
+    {
+     "name": "Severe CHF",
+     "detail": "Not absolute by itself; decompensated failure is the unstable state.",
+     "refs": [
+      7,
+      12
+     ]
+    },
+    {
+     "name": "Pregnancy",
+     "detail": "Skin tolerance and site matter more.",
+     "refs": [
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "traction",
+   "name": "Mechanical traction",
+   "keys": [
+    "mod-Traction",
+    "mod-Decompression"
+   ],
+   "classAbsolute": [
+    "Acute spinal trauma",
+    "Cord compression or cauda equina",
+    "Severe osteoporosis",
+    "Malignancy in the spine",
+    "Spinal infection or recent surgery"
+   ],
+   "classRelative": [
+    "Pregnancy (lumbar)",
+    "Joint hypermobility",
+    "Mild osteoporosis",
+    "Post-surgical (stable)",
+    "Chronic conditions like spondylolisthesis"
+   ],
+   "takeaway": "The strongest restrictions are structural instability, severe fragility, cord or cauda equina compromise, malignancy or infection with instability, and recent unhealed surgery; many others are precautions.",
+   "A": [
+    {
+     "name": "Acute spinal trauma or unstable fracture",
+     "detail": "Not with suspected or confirmed trauma, fracture or instability.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Cord compression or cauda equina syndrome",
+     "detail": "Never in place of urgent evaluation.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Spinal malignancy with structural compromise",
+     "detail": "Avoid when tumor bone may be unstable.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Active spinal infection",
+     "detail": "Avoid with osteomyelitis or discitis.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Severe osteoporosis with high vertebral fracture risk",
+     "detail": "Avoid high-force traction.",
+     "refs": [
+      6,
+      15
+     ]
+    },
+    {
+     "name": "Atlantoaxial or severe inflammatory instability",
+     "detail": "No cervical traction, including high-risk rheumatoid cervical disease.",
+     "refs": [
+      15
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Recent spinal surgery without clearance",
+     "detail": "Wait for healing and surgeon restrictions.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Known vascular compromise at risk from position or force",
+     "detail": "Seek medical guidance (known aneurysm).",
+     "refs": [
+      15
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Pregnancy",
+     "detail": "Lumbar straps may add abdominal pressure; cervical case by case.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Joint hypermobility",
+     "detail": "Low force, reassess often.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Mild to moderate osteoporosis",
+     "detail": "Conservative force.",
+     "refs": [
+      6,
+      15
+     ]
+    },
+    {
+     "name": "Prior spinal surgery, stable",
+     "detail": "Not automatically banned; consider fusion level, hardware, surgeon guidance.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Vertigo or dizziness",
+     "detail": "Screen vascular and vestibular red flags; stop if symptoms are reproduced.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Severe anxiety or claustrophobia",
+     "detail": "Modify harnessing or choose another treatment.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Obesity",
+     "detail": "An equipment and positioning issue more than a medical one.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Stable spondylolisthesis or hypermobility disorders",
+     "detail": "Start conservatively; stop if worse.",
+     "refs": [
+      15
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "Traction contraindication lists",
+     "detail": "Many items rest on plausibility and expert practice, not harm trials.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "name": "Obesity as a relative contraindication",
+     "detail": "Affects fit and positioning, not medical safety.",
+     "refs": [
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eswt",
+   "name": "Shockwave (ESWT)",
+   "keys": [
+    "mod-Shockwave"
+   ],
+   "classAbsolute": [
+    "Pregnancy (over the abdomen, pelvis or low back)",
+    "Malignancy (active cancer at or near the treatment site)",
+    "Over growth plates (epiphyseal plates) in children",
+    "Coagulation disorders or anticoagulant use (active bleeding risk)"
+   ],
+   "classRelative": [
+    "Impaired sensation",
+    "Metal implants or prosthetics near the site",
+    "Mild osteoporosis",
+    "Chronic conditions like fibromyalgia"
+   ],
+   "takeaway": "Modern guidance narrows the absolute restrictions; energy level and treatment field matter. Central concerns: pregnancy, active infection, malignant tissue in the field, high-energy exposure of vulnerable structures.",
+   "A": [
+    {
+     "name": "Pregnancy with the fetus or uterus in the field",
+     "detail": "Avoid.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "Active infection or osteomyelitis in the region",
+     "detail": "Infection management first.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "Malignant tumor in the treatment field",
+     "detail": "Avoid focused shockwave over it. A remote cancer history is different.",
+     "refs": [
+      16,
+      17
+     ]
+    }
+   ],
+   "B": [
+    {
+     "name": "Lung or pleura in the focus",
+     "detail": "Cavitation and tissue injury risk.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "Brain, spinal cord or major neural structures in the focus",
+     "detail": "Avoid high-energy focused treatment.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "Eye or reproductive organs",
+     "detail": "Avoid direct high-energy treatment.",
+     "refs": [
+      16
+     ]
+    }
+   ],
+   "C": [
+    {
+     "name": "Significant coagulopathy or anticoagulant therapy",
+     "detail": "Severe coagulopathy is a strong contraindication to high-energy ESWT; lower-energy or radial needs individual assessment.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "Growth plate or skeletal immaturity",
+     "detail": "Avoid high-energy focused ESWT over an active epiphysis.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "Poor circulation or impaired sensation",
+     "detail": "Conservative dosing.",
+     "refs": [
+      16
+     ]
+    },
+    {
+     "name": "Recent surgery",
+     "detail": "Time it to the surgery and indication.",
+     "refs": [
+      16
+     ]
+    },
+    {
+     "name": "Recent fracture",
+     "detail": "Not universal; shockwave treats some delayed unions and nonunions.",
+     "refs": [
+      17
+     ]
+    },
+    {
+     "name": "Metal implant or prosthesis",
+     "detail": "Not automatic; avoid focusing on hardware interfaces.",
+     "refs": [
+      16
+     ]
+    }
+   ],
+   "D": [
+    {
+     "name": "DVT",
+     "detail": "Suspected acute DVT needs medical evaluation, but modern lists focus elsewhere.",
+     "refs": [
+      16
+     ]
+    },
+    {
+     "name": "Fibromyalgia",
+     "detail": "Not an absolute contraindication; adjust dose.",
+     "refs": [
+      16
+     ]
+    },
+    {
+     "name": "Osteoporosis",
+     "detail": "Not universal.",
+     "refs": [
+      17
+     ]
+    },
+    {
+     "name": "Cancer diagnosis away from the treatment site",
+     "detail": "Different from active tumor in the field.",
+     "refs": [
+      16,
+      17
+     ]
+    }
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "cite": "Houghton PE, Nussbaum EL, Hoens AM. Electrophysical agents: contraindications and precautions. Physiother Can. 2010;62(5):1-80.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3031347/"
+  },
+  {
+   "n": 2,
+   "cite": "Cheatham SW, Baker R, Kreiswirth E. Instrument assisted soft-tissue mobilization: a commentary on clinical practice guidelines. Int J Sports Phys Ther. 2019;14(4):670-682.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6670063/"
+  },
+  {
+   "n": 3,
+   "cite": "McCulloch M, et al. Acupuncture safety in patients receiving anticoagulants: a systematic review. Perm J. 2015;19(1):68-73.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4315381/"
+  },
+  {
+   "n": 4,
+   "cite": "Hillegass E, et al. Physical therapists and venous thromboembolism: clinical practice guideline 2022. Phys Ther. 2022;102(8):pzac057.",
+   "url": "https://academic.oup.com/ptj/article/102/8/pzac057/6585463"
+  },
+  {
+   "n": 5,
+   "cite": "Mottola MF, et al. 2019 Canadian guideline for physical activity throughout pregnancy. Br J Sports Med. 2018;52(21):1339-1346.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30337460/"
+  },
+  {
+   "n": 6,
+   "cite": "Giangregorio LM, et al. Too Fit To Fracture: exercise recommendations for osteoporosis. Osteoporos Int. 2014;25(3):821-835.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5112023/"
+  },
+  {
+   "n": 7,
+   "cite": "Makita S, et al. JCS/JACR 2021 guideline on rehabilitation in patients with cardiovascular disease. Circ J. 2023;87(1).",
+   "url": "https://www.jstage.jst.go.jp/article/circj/87/1/87_CJ-22-0234/_html/-char/en"
+  },
+  {
+   "n": 8,
+   "cite": "Bäumler P, et al. Acupuncture-related adverse events: systematic review and meta-analyses. BMJ Open. 2021;11:e045961.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8422480/"
+  },
+  {
+   "n": 9,
+   "cite": "Levett KM, et al. Using forbidden points in pregnancy: a systematic narrative review. Med Acupunct. 2019;31(6):346-360.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6918516/"
+  },
+  {
+   "n": 10,
+   "cite": "Geneen LJ, et al. Physical activity and exercise for chronic pain in adults: an overview of Cochrane Reviews. Cochrane Database Syst Rev. 2017;4:CD011279.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5461882/"
+  },
+  {
+   "n": 11,
+   "cite": "Kanaley JA, et al. Exercise/physical activity in type 2 diabetes: ACSM consensus statement. Med Sci Sports Exerc. 2022;54(2):353-368.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8802999/"
+  },
+  {
+   "n": 12,
+   "cite": "Andrýsková A, Lee JH. Guidelines for kinesiology tape in sports injuries. Healthcare (Basel). 2020;8(2):144.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7349891/"
+  },
+  {
+   "n": 13,
+   "cite": "Smith SM, Zirwas MJ. Nonallergic reactions to medical tapes. Dermatitis. 2015;26(1):38-43.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25581669/"
+  },
+  {
+   "n": 14,
+   "cite": "Hörmann J, et al. Kinesiotaping for postoperative oedema: a systematic review. BMC Sports Sci Med Rehabil. 2020;12:14.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052984/"
+  },
+  {
+   "n": 15,
+   "cite": "Blanpied PR, et al. Neck pain: revision 2017. J Orthop Sports Phys Ther. 2017;47(7):A1-A83.",
+   "url": "https://www.jospt.org/doi/10.2519/jospt.2017.0302"
+  },
+  {
+   "n": 16,
+   "cite": "Tenforde AS, et al. Best practices for extracorporeal shockwave therapy in musculoskeletal medicine. PM R. 2022;14(5):611-619.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9321712/"
+  },
+  {
+   "n": 17,
+   "cite": "Chun DI, Jung KH, Kim JH. Current concepts in extracorporeal shock wave therapy. J Korean Orthop Assoc. 2024;59(4):235-246.",
+   "url": "https://www.jkoa.org/DOIx.php?id=10.4055%2Fjkoa.2024.59.4.235"
+  }
+ ]
+}
