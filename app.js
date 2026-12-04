@@ -237,7 +237,7 @@ function optHTML(p, o) {
     const ph = p.phases[S.level];
     h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn(ph.exercises.map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
     ph.exercises.forEach((ex) => {
-      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
+      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}${ex.pt && exById(ex.pt)?.video ? `<a class="vid sm" href="${esc(exById(ex.pt).video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
     });
     h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
   } else if (o.key === "education") {
@@ -307,7 +307,7 @@ function assessHTML(a) {
   h += `<div class="acols"><div><h4>How to test</h4><ul>${a.how.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div><div class="lookfor"><h4>Look for</h4>${(a.lookFor || []).length ? `<ul>${a.lookFor.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<span style="color:var(--muted)">The guide gives no notes for this one.</span>`}</div><div><h4>To pass</h4>${a.pass.length ? `<ul>${a.pass.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<span style="color:var(--muted)">The guide gives no pass standard for this one.</span>`}</div></div>`;
   if (a.ifFail || a.exercises.length) {
     h += `<div class="iffail"><div class="k">If it fails</div>${a.ifFail ? `<div>${esc(a.ifFail)}</div>` : ""}`;
-    if (a.exercises.length) h += `<div class="exlinks">${a.exercises.map((id) => { const e = exById(id); return `<span class="exlink"><button data-jump="${id}" type="button">${esc(e.name)} ›</button>${copyBtn(exCopy(e.name, e.dose), e.name)}</span>`; }).join("")}</div>`;
+    if (a.exercises.length) h += `<div class="exlinks">${a.exercises.map((id) => { const e = exById(id); return `<span class="exlink"><button data-jump="${id}" type="button">${esc(e.name)} ›</button>${e.video ? `<a class="vid sm" href="${esc(e.video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}${copyBtn(exCopy(e.name, e.dose), e.name)}</span>`; }).join("")}</div>`;
     h += `</div>`;
   }
   if (a.video) h += `<a class="vid" href="${esc(a.video)}" target="_blank" rel="noopener">Class video ↗</a>`;
@@ -326,7 +326,7 @@ function renderExercises() {
 }
 function exHTML(e) {
   const from = D.move.assessments.filter((a) => a.exercises.includes(e.id));
-  let h = `<article class="excard" id="ex-${e.id}"><div class="top"><div><div class="kind">${esc(kindOf(e.name))}</div><div class="disp">${esc(e.name)}</div><div class="wk">${esc(e.week)}${from.length ? ` · For a failed ${from.map((a) => esc(a.name)).join(", ")}` : ""}</div></div><div class="dose"><b>${esc(e.dose)}</b>${copyBtn(exCopy(e.name, e.dose), e.name)}</div></div>`;
+  let h = `<article class="excard" id="ex-${e.id}"><div class="top"><div><div class="kind">${esc(kindOf(e.name))}</div><div class="disp">${esc(e.name)}</div><div class="wk">${esc(e.week)}${from.length ? ` · For a failed ${from.map((a) => esc(a.name)).join(", ")}` : ""}</div></div><div class="dose"><b>${esc(e.dose)}</b>${copyBtn(exCopy(e.name, e.dose), e.name)}</div></div>${e.video ? `<a class="vid" href="${esc(e.video)}" target="_blank" rel="noopener">▶ PT2 class video ↗</a>` : ""}`;
   const facts = [["Goal", e.goal], ["Primary tissue", e.tissue], ["Use when", e.indication]].filter(([, v]) => v);
   if (facts.length || e.cues.length || e.faults.length) {
     h += `<div class="exgrid">`;
