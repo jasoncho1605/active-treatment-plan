@@ -235,11 +235,11 @@ function optHTML(p, o) {
   h += `<div class="detail">` + beforeHTML(o.key);
   if (o.key === "exercise") {
     const ph = p.phases[S.level];
-    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn((ph.exercises.some((e) => e.pt) ? ph.exercises.filter((e) => e.pt) : ph.exercises).map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
+    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn([...ph.exercises.filter((e) => e.pt), ...ph.exercises.filter((e) => !e.pt)].map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
     const exRow = (ex) => `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}${ex.pt && exById(ex.pt)?.video ? `<a class="vid sm" href="${esc(exById(ex.pt).video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
     const parker = ph.exercises.filter((e) => e.pt), others = ph.exercises.filter((e) => !e.pt);
-    h += parker.length ? parker.map(exRow).join("") : `<div class="note" style="margin:10px 0">No Parker University exercise for this level yet.</div>`;
-    if (others.length) h += `<details class="more-ex"><summary>More exercises (not from the PT lab guide)</summary>${others.map(exRow).join("")}</details>`;
+    if (parker.length) h += `<div class="exsec"><span class="schooltag">Parker University</span>From your PT lab guide</div>${parker.map(exRow).join("")}`;
+    if (others.length) h += `<div class="exsec">General plan${parker.length ? `<small>More exercises to round out the level</small>` : ""}</div>${others.map(exRow).join("")}`;
     h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
   } else if (o.key === "education") {
     h += `<div class="note" style="margin-top:0;font-size:15px">${esc(p.edu)}</div>`;
@@ -473,7 +473,7 @@ window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
 
-const DATA_V = 28; // bump with the ?v= in index.html so browsers fetch new data
+const DATA_V = 29; // bump with the ?v= in index.html so browsers fetch new data
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");
