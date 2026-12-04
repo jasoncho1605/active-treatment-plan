@@ -43,7 +43,7 @@ function columnsFor(name) {
 }
 
 const D = { protocols: [], school: [], icd: {}, codes: null, move: { assessments: [], exercises: [] } };
-const S = { xgroup: "", book: "ortho", topic: "", therapy: "", xq: "", view: "home", region: null, id: null, side: "", level: 0, open: new Set(), result: new Map(), filter: "", jump: "" };
+const S = { exId: "", exCat: "", xgroup: "", book: "ortho", topic: "", therapy: "", xq: "", view: "home", region: null, id: null, side: "", level: 0, open: new Set(), result: new Map(), filter: "", jump: "" };
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -163,7 +163,7 @@ function renderHome() {
   setRegion(null);
   let h = `<section class="hero wrap"><h1 class="disp">Active<br>Treatment Plan</h1><div class="eyebrow">Backed by Parker University's evidence</div>
   <p>You have the diagnosis. See what Parker University's evidence supports, with the exact exercises and doses.</p>
-  <button class="bigsearch" data-search type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Search injury, e.g. rolled ankle<kbd>Ctrl K</kbd></button></section>`;
+  <button class="bigsearch" data-search type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Search anything: condition, test, exercise, code<kbd>Ctrl K</kbd></button></section>`;
   h += `<section class="sect wrap"><div class="eyebrow">Regions</div><div class="tilegrid">${REGIONS.map(([name, short, fill]) => `<button class="rtile" style="background:${fill}" data-region="${esc(name)}" type="button"><span class="n"></span><span class="t">${esc(short)}</span></button>`).join("")}</div></section>`;
   h += `<section class="sect wrap"><div class="eyebrow">From your classes</div><div class="feature">
     <button class="fcard" data-go="screening" type="button"><span><span class="disp">Screening</span><p>Every functional assessment from FAP. See how to test, what counts as a pass, and the corrective exercise the guide gives.</p></span><span class="more">Open screening ›</span></button>
@@ -315,30 +315,6 @@ function assessHTML(a) {
   return h + `</article>`;
 }
 
-// ---------- exercise library (PT2) ----------
-function renderExercises() {
-  setRegion(null);
-  const weeks = [...new Set(D.move.exercises.map((e) => e.week))];
-  const list = D.move.exercises.filter((e) => !S.filter || e.week === S.filter);
-  let h = `<section class="libhero wrap"><h1 class="disp">Exercise library</h1><p>Every exercise from your PT lab guide: what it's for, who it's for, the dose, how to cue it and what to watch for. Copy any exercise with its dose.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(D.move.sources.pt2)}</div>
-  <div class="chips" role="group" aria-label="Filter by section"><button class="chip" data-filter="" aria-pressed="${!S.filter}" type="button">All</button>${weeks.map((w) => `<button class="chip" data-filter="${esc(w)}" aria-pressed="${S.filter === w}" type="button">${esc(w)}</button>`).join("")}</div></section>`;
-  h += `<div class="wrap libwork"><div class="cards">${list.map(exHTML).join("")}</div></div>`;
-  $("#view").innerHTML = h;
-}
-function exHTML(e) {
-  const from = D.move.assessments.filter((a) => a.exercises.includes(e.id));
-  let h = `<article class="excard" id="ex-${e.id}"><div class="top"><div><div class="kind">${esc(kindOf(e.name))}</div><div class="disp">${esc(e.name)}</div><div class="wk">${esc(e.week)}${from.length ? ` · For a failed ${from.map((a) => esc(a.name)).join(", ")}` : ""}</div></div><div class="dose"><b>${esc(e.dose)}</b>${copyBtn(exCopy(e.name, e.dose), e.name)}</div></div>${e.video ? `<a class="vid" href="${esc(e.video)}" target="_blank" rel="noopener">▶ PT2 class video ↗</a>` : ""}`;
-  const facts = [["Goal", e.goal], ["Primary tissue", e.tissue], ["Use when", e.indication]].filter(([, v]) => v);
-  if (facts.length || e.cues.length || e.faults.length) {
-    h += `<div class="exgrid">`;
-    if (facts.length) h += `<div>${facts.map(([k, v]) => `<h4>${k}</h4><p style="margin-bottom:12px">${esc(v)}</p>`).join("")}</div>`;
-    h += `<div class="lookfor"><h4>Look for</h4>${e.faults.length ? `<ul>${e.faults.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : `<span style="color:var(--muted)">The guide lists no faults for this one.</span>`}</div>`;
-    if (e.cues.length) h += `<div><h4>Cues</h4><ul>${e.cues.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></div>`;
-    h += `</div>`;
-  }
-  return h + scaleHTML(placeOfPT(e.id)) + `</article>`;
-}
-
 // ---------- codes ----------
 function renderCodes() {
   setRegion(null);
@@ -353,25 +329,6 @@ function renderCodes() {
 
 // ---------- search ----------
 let hits = [], sel = 0;
-function search(q) {
-  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-  if (!words.length) return [];
-  return D.protocols.filter((p) => {
-    const icd = D.icd[p.id];
-    const hay = [p.name, ...p.aliases, icd ? `${icd.code} ${icd.right} ${icd.left}` : ""].join(" ").toLowerCase();
-    return words.every((w) => hay.includes(w));
-  }).slice(0, 40);
-}
-function renderResults() {
-  const q = $("#q").value.trim();
-  hits = search(q); sel = Math.min(sel, Math.max(hits.length - 1, 0));
-  $("#results").innerHTML = !q ? `<div class="hint">Type a diagnosis like "sciatica" or "runner's knee", or a code like "M54".</div>`
-    : hits.length ? hits.map((p, i) => { const icd = D.icd[p.id]; const [, short, fill] = regionOf(p.region); return `<button class="res" role="option" aria-selected="${i === sel}" data-id="${p.id}" type="button"><span class="dot" style="background:${fill}"></span><span><div class="nm">${esc(p.name)}</div><div class="sub">${esc(short)}${p.kind === "refer" ? " · Refer out" : ""}</div></span>${icd ? `<span class="code">${esc(icd.code)}</span>` : "<span></span>"}</button>`; }).join("")
-    : "";
-  const xh = q ? examSearch(q) : [];
-  if (xh.length) $("#results").innerHTML += `<div class="hint" style="padding-top:10px">Exam from your lab manuals</div>` + xh.map(({ t, b, test }) => `<button class="res" data-topic="${t.id}" data-book="${b.id}" type="button"><span class="dot" style="background:var(--muted)"></span><span><div class="nm">${esc(test || t.title)}</div><div class="sub">${esc(test ? t.title : b.title)}</div></span><span class="code">${b.id === "ortho" ? "Ortho" : "Neuro"}</span></button>`).join("");
-  else if (q && !hits.length) $("#results").innerHTML = `<div class="hint">No match. Try plain words, part of a code, or a test name.</div>`;
-}
 function openPalette() { $("#palette").hidden = false; $("#q").value = ""; sel = 0; renderResults(); setTimeout(() => $("#q").focus(), 0); }
 function closePalette() { $("#palette").hidden = true; }
 
@@ -418,7 +375,8 @@ function route() {
     S.view = "plan";
   } else if (kind === "r" && REGIONS.some((r) => r[0] === a)) { S.view = "region"; S.region = a; }
   else if (kind === "training") S.view = "training";
-  else if (kind === "screening" || kind === "exercises") { if (S.view !== kind) S.filter = ""; S.view = kind; }
+  else if (kind === "screening") { if (S.view !== kind) S.filter = ""; S.view = kind; }
+  else if (kind === "exercises") { S.view = "exercises"; S.exId = D.move.exercises.some((e) => e.id === a) ? a : ""; if (!S.exId && !a) S.exCat = ""; else if (!S.exId) S.exCat = a; }
   else if (kind === "codes") S.view = "codes";
   else if (kind === "ortho" || kind === "neuro") { S.view = "exam"; if (S.book !== kind) { S.xq = ""; S.xgroup = ""; } S.book = kind; S.topic = X.topic.has(a) ? a : ""; if (!S.topic) S.xgroup = ""; }
   else if (kind === "flags") { S.view = "flags"; S.therapy = a; }
@@ -431,7 +389,7 @@ function route() {
     const view = $("#view");
     view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter");
     if (morphFrom) { const hero = view.querySelector(".rhero, .chero, .libhero"); if (hero) hero.style.viewTransitionName = "morph"; }
-    if (S.jump) { const el = document.getElementById(S.jump.startsWith("ld-") ? S.jump : "ex-" + S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
+    if (S.jump) { const el = document.getElementById(S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
   };
   const from = morphFrom; morphFrom = null;
   if (!firstRoute && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -461,9 +419,12 @@ function update() { const y = window.scrollY; $("#view").classList.remove("enter
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
+  const t = e.target.closest("[data-ex],[data-excat],[data-goscreen],[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
   if (!t) return;
   if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
+  if (t.dataset.ex) return go(`#/exercises/${t.dataset.ex}`);
+  if (t.dataset.excat !== undefined) { const c = MOVE_CATS.find((c) => c.id === t.dataset.excat); const first = c && D.move.exercises.find((e) => moveCat(e) === c); return go(first ? `#/exercises/${first.id}` : "#/exercises"); }
+  if (t.dataset.goscreen) { S.filter = ""; S.jump = "as-" + t.dataset.goscreen; return go("#/screening"); }
   if (t.dataset.xgroup !== undefined) { S.xgroup = t.dataset.xgroup; S.xq = ""; const g = X.books.find((b) => b.id === S.book).groups.find((g) => g.id === S.xgroup); return go(`#/${S.book}${g ? "/" + g.topics[0].id : ""}`); }
   if (t.dataset.topic) { const bk = t.dataset.book || S.book; return go(`#/${bk}/${t.dataset.topic}`); }
   if (t.dataset.therapy !== undefined) return go(t.dataset.therapy ? `#/flags/${t.dataset.therapy}` : "#/flags");
@@ -475,7 +436,7 @@ document.addEventListener("click", (e) => {
   if (t.dataset.open) { toggleSet(S.open, t.dataset.open); return update(); }
   if (t.dataset.level) { S.level = +t.dataset.level; return update(); }
   if (t.dataset.copy) { e.stopPropagation(); return copyText(COPIES[+t.dataset.copy], t); }
-  if (t.dataset.jump) { S.filter = ""; S.jump = t.dataset.jump; return go("#/exercises"); }
+  if (t.dataset.jump) return go(`#/exercises/${t.dataset.jump}`);
   if (t.dataset.result) { const [id, r] = t.dataset.result.split("|"); S.result.get(id) === r ? S.result.delete(id) : S.result.set(id, r); return update(); }
   if (t.dataset.filter !== undefined) { S.filter = t.dataset.filter; return update(); }
   if (t.dataset.search !== undefined) return openPalette();
@@ -489,7 +450,7 @@ document.addEventListener("keydown", (e) => {
   if (!$("#palette").hidden) {
     if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(sel + 1, hits.length - 1); renderResults(); }
     else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(sel - 1, 0); renderResults(); }
-    else if (e.key === "Enter" && hits[sel]) { e.preventDefault(); go(`#/c/${hits[sel].id}`); }
+    else if (e.key === "Enter" && hits[sel]) { e.preventDefault(); const b = $("#results").querySelector('[aria-selected="true"]'); if (b) b.click(); }
     return;
   }
   if ((e.key === " " || e.key === "Enter") && e.target.matches('[role="checkbox"]')) { e.preventDefault(); e.target.click(); }
