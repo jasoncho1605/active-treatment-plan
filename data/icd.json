@@ -407,7 +407,7 @@
   ],
   "note": ""
  },
- "sciatica": {
+ "lumbrad": {
   "code": "M54.16",
   "name": "Radiculopathy, lumbar region",
   "right": "",
@@ -415,12 +415,22 @@
   "school": true,
   "alternates": [
    {
-    "code": "M54.31",
-    "name": "Sciatica, right side"
-   },
+    "code": "M51.26",
+    "name": "Lumbar disc herniation, unspecified level (needs imaging)"
+   }
+  ],
+  "note": ""
+ },
+ "sciatica": {
+  "code": "M54.3-",
+  "name": "Sciatica",
+  "right": "M54.31",
+  "left": "M54.32",
+  "school": true,
+  "alternates": [
    {
-    "code": "M54.32",
-    "name": "Sciatica, left side"
+    "code": "M54.16",
+    "name": "Radiculopathy, lumbar region"
    },
    {
     "code": "M51.26",

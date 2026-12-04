@@ -543,6 +543,7 @@
         }
        ],
        "protocols": [
+        "lumbrad",
         "sciatica"
        ]
       },
@@ -2688,6 +2689,7 @@
        ],
        "tests": [],
        "protocols": [
+        "lumbrad",
         "sciatica"
        ]
       },

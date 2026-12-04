@@ -5310,22 +5310,279 @@
   "visits": "2 to 3 visits a week for 2 to 4 weeks, then re-evaluate. Chronic: about 1 a month (Clinical Compass 2022)."
  },
  {
-  "id": "sciatica",
+  "id": "lumbrad",
   "region": "Low back",
-  "name": "Lumbar radiculopathy (sciatica)",
+  "name": "Lumbar radiculopathy (pinched nerve root in the low back)",
   "aliases": [
-   "sciatica",
+   "lumbar radiculopathy",
+   "radiculopathy",
    "pinched nerve in back",
+   "pinched nerve back",
+   "nerve root",
    "herniated disc",
    "slipped disc",
    "bulging disc",
    "disc herniation",
+   "lumbar disc",
+   "radiating leg pain",
+   "anterior thigh pain",
+   "femoral nerve",
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "timeline": "Leg symptoms often settle in 6 to 12 weeks",
+  "flags": [
+   "Saddle numbness, new bladder or bowel changes (cauda equina, emergency)",
+   "Progressive leg weakness or foot drop",
+   "Symptoms in both legs, fever, history of cancer, or significant trauma"
+  ],
+  "edu": "A nerve root in the low back is irritated, most often by a disc. Most cases settle without surgery. A good sign is centralization, when leg symptoms move back toward the spine. Avoid positions that push pain further down the leg, and keep walking in short bouts.",
+  "evidenceNote": "",
+  "sources": [
+   {
+    "cite": "George SZ et al. Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021. J Orthop Sports Phys Ther. 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34719942/"
+   },
+   {
+    "cite": "NICE guideline NG59. Low back pain and sciatica in over 16s: assessment and management. 2016, updated 2020",
+    "url": "https://www.nice.org.uk/guidance/ng59"
+   },
+   {
+    "cite": "Kreiner DS et al. An evidence-based clinical guideline for the diagnosis and treatment of lumbar disc herniation with radiculopathy (NASS). Spine J. 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24239490/"
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewedBy": "",
+   "date": "",
+   "notes": ""
+  },
+  "phases": [
+   {
+    "title": "Phase 1: Calm the nerve",
+    "days": [
+     0,
+     14
+    ],
+    "goal": "Find positions of relief, keep moving, settle leg symptoms.",
+    "exercises": [
+     {
+      "name": "Prone lying on elbows",
+      "dose": "3 x 2 min",
+      "cue": "Stop if leg pain spreads further down",
+      "video": "",
+      "ref": 1,
+      "why": "Repeated extension positions can centralize symptoms in some patients."
+     },
+     {
+      "name": "McKenzie press-up",
+      "dose": "2 x 10, every 2 to 3 hours",
+      "cue": "Prone, progress gradually: fists, elbows, then press up; Keep the belt buckle on the ground",
+      "video": "",
+      "ref": 1,
+      "why": "Directional preference exercise is supported for low back pain with leg symptoms.",
+      "pt": "mckenzie"
+     },
+     {
+      "name": "Seated sciatic nerve slider",
+      "dose": "2 x 10",
+      "cue": "Straighten the knee as you look up, bend it as you look down. No stretch pain",
+      "video": "",
+      "ref": 1,
+      "why": "Neural mobilization can help low back pain with radiating leg pain."
+     },
+     {
+      "name": "Walking",
+      "dose": "5 to 15 min, several times a day",
+      "cue": "Short bouts, stop before leg pain builds",
+      "video": "",
+      "ref": 2,
+      "why": "Staying active is recommended for sciatica."
+     }
+    ],
+    "progressWhen": "Leg symptoms stable or centralizing and sitting 20 min is tolerable."
+   },
+   {
+    "title": "Phase 2: Trunk and hip control",
+    "days": [
+     14,
+     42
+    ],
+    "goal": "Build trunk endurance and hip strength while the nerve calms.",
+    "exercises": [
+     {
+      "name": "Bird dog",
+      "dose": "3 x 8 each side, 5 sec hold",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
+      "video": "https://youtu.be/R8ccf94Jzao",
+      "ref": 2,
+      "why": "Group exercise programs, including core work, are recommended for sciatica.",
+      "pt": "birddog"
+     },
+     {
+      "name": "Dead bug",
+      "dose": "3 x 8 each side",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
+      "video": "",
+      "ref": 2,
+      "why": "Trunk control exercise is part of recommended care.",
+      "pt": "deadbug"
+     },
+     {
+      "name": "Glute bridge",
+      "dose": "3 x 12",
+      "cue": "Squeeze at top, ribs down",
+      "video": "",
+      "ref": 1,
+      "why": "Hip and trunk strengthening supports return to activity."
+     },
+     {
+      "name": "Side bridge (knees bent)",
+      "dose": "3 x 20 sec each",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
+      "video": "https://youtu.be/BAg9IOQb75E",
+      "ref": 1,
+      "why": "Trunk endurance training is part of exercise care.",
+      "pt": "sidebridge"
+     },
+     {
+      "name": "Standing sciatic nerve slider",
+      "dose": "2 x 10",
+      "cue": "Heel on a step, slide gently, no lingering tingling",
+      "video": "",
+      "ref": 1,
+      "why": "Progressing neural mobilization as symptoms settle."
+     }
+    ],
+    "progressWhen": "Leg pain 2/10 or less most of the day, straight leg raise improving, no change in strength or reflexes."
+   },
+   {
+    "title": "Phase 3: Load and return",
+    "days": [
+     42,
+     84
+    ],
+    "goal": "Restore lifting, bending and training capacity.",
+    "exercises": [
+     {
+      "name": "Hip hinge with dowel",
+      "dose": "3 x 10",
+      "cue": "Dowel touches head, upper back and tailbone",
+      "video": "",
+      "ref": 2,
+      "why": "Movement retraining helps return to bending and lifting."
+     },
+     {
+      "name": "Goblet squat",
+      "dose": "3 x 10",
+      "cue": "Grab the bell by the horns, bring it to the chest and squat; Femur tracks in line with the 2nd and 3rd toes",
+      "video": "https://youtu.be/12QuADy8Klg",
+      "ref": 2,
+      "why": "Progressive strengthening is part of recommended exercise.",
+      "pt": "goblet"
+     },
+     {
+      "name": "Romanian deadlift",
+      "dose": "3 x 8",
+      "cue": "Start light, flat back",
+      "video": "",
+      "ref": 2,
+      "why": "Progressive loading prepares for lifting tasks."
+     },
+     {
+      "name": "Suitcase carry",
+      "dose": "3 x 30 m each side",
+      "cue": "Do not lean",
+      "video": "",
+      "ref": 1,
+      "why": "Loaded trunk endurance for work tasks."
+     },
+     {
+      "name": "Split squat",
+      "dose": "3 x 8 each side",
+      "cue": "Torso upright",
+      "video": "",
+      "ref": 3,
+      "why": "Most disc herniation with radiculopathy improves with nonoperative care and return to activity."
+     }
+    ],
+    "progressWhen": "Work and training without leg symptoms flaring for more than 24 hours."
+   }
+  ],
+  "clinic": {
+   "adjustments": [
+    {
+     "name": "Lumbar mobilization or side posture HVLA",
+     "detail": "Option for symptom relief, only as part of a package with exercise.",
+     "evidence": "M",
+     "ref": 3
+    },
+    {
+     "name": "Flexion distraction",
+     "detail": "Commonly used for disc related leg pain.",
+     "evidence": "C",
+     "ref": 0
+    }
+   ],
+   "softTissue": [
+    {
+     "name": "Piriformis and glute soft tissue",
+     "detail": "For secondary muscle guarding.",
+     "evidence": "C",
+     "ref": 0
+    },
+    {
+     "name": "Neural mobilization (sciatic sliders)",
+     "detail": "Clinician guided sliders.",
+     "evidence": "M",
+     "ref": 1
+    }
+   ],
+   "modalities": [
+    {
+     "name": "Heat",
+     "detail": "Comfort.",
+     "evidence": "C",
+     "ref": 0
+    },
+    {
+     "name": "Traction",
+     "detail": "Not recommended for sciatica.",
+     "evidence": "X",
+     "ref": 2
+    },
+    {
+     "name": "TENS, ultrasound or interferential",
+     "detail": "Not recommended.",
+     "evidence": "X",
+     "ref": 2
+    }
+   ]
+  },
+  "recognize": {
+   "who": "Any lumbar nerve root. Younger adults: disc herniation. Older adults: facet arthropathy, osteophytes, foraminal or central stenosis.",
+   "signs": "Low back pain radiating into the leg with dermatomal numbness or tingling, myotomal weakness and reduced reflexes. Lower roots (L5, S1) run down the back of the leg (sciatica); upper roots (L2 to L4) give anterior thigh or groin pain.",
+   "exam": "SLR, crossed SLR and slump for L5 and S1; prone knee bend and modified Ely's for L2 to L4. Check myotomes, reflexes (patellar L4, Achilles S1) and sensation."
+  },
+  "kind": "rehab",
+  "visits": "2 to 3 visits a week for 2 to 4 weeks, then re-evaluate. Chronic: about 1 a month (Clinical Compass 2022)."
+ },
+ {
+  "id": "sciatica",
+  "region": "Low back",
+  "name": "Sciatica (pain down the back of the leg)",
+  "aliases": [
+   "sciatica",
+   "sciatic nerve",
+   "sciatic pain",
    "leg pain from back",
+   "pain down the back of the leg",
+   "buttock and leg pain",
    "radiating leg pain",
    "L5",
-   "S1",
-   "lumbar disc",
-   "pinched nerve back"
+   "S1"
   ],
   "timeline": "Leg symptoms often settle in 6 to 12 weeks",
   "flags": [
@@ -5558,9 +5815,9 @@
    ]
   },
   "recognize": {
-   "who": "Adults 30 to 50. 98% of lumbar disc herniations are at L4 to L5 or L5 to S1.",
-   "signs": "Leg pain worse than back pain, below the knee, with numbness or tingling in a dermatome. Worse with sitting, coughing and bending.",
-   "exam": "SLR and crossed SLR, slump test. Check myotomes, reflexes and sensation. Most herniations reabsorb."
+   "who": "Adults 30 to 50. Sciatica is lumbar radiculopathy of the lower roots (L4 to S1) felt along the sciatic nerve; 98% of lumbar disc herniations are at L4 to L5 or L5 to S1.",
+   "signs": "Pain from the buttock down the back of the leg, often below the knee and worse than the back pain, with numbness or tingling in the L5 or S1 dermatome. Worse with sitting, coughing and bending.",
+   "exam": "SLR and crossed SLR, Bragard's, slump test. Check myotomes, reflexes and sensation. Deep buttock pain without neuro signs points to deep gluteal (piriformis) syndrome instead."
   },
   "kind": "rehab",
   "visits": "2 to 3 visits a week for 2 to 4 weeks, then re-evaluate. Chronic: about 1 a month (Clinical Compass 2022)."

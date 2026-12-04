@@ -473,7 +473,7 @@ window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
 
-const DATA_V = 27; // bump with the ?v= in index.html so browsers fetch new data
+const DATA_V = 28; // bump with the ?v= in index.html so browsers fetch new data
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");

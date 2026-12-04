@@ -470,6 +470,7 @@
    "protocols": [
     "lbp",
     "lfacet",
+    "lumbrad",
     "sciatica"
    ],
    "hasMarks": true
@@ -557,6 +558,7 @@
    "link": "https://www.nice.org.uk/guidance/ng59",
    "protocols": [
     "lbp",
+    "lumbrad",
     "sciatica"
    ],
    "hasMarks": true
@@ -574,6 +576,7 @@
    "link": "",
    "protocols": [
     "lbp",
+    "lumbrad",
     "sciatica"
    ],
    "hasMarks": false
@@ -1323,6 +1326,7 @@
    "warning": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/35292455/",
    "protocols": [
+    "lumbrad",
     "sciatica",
     "cervrad"
    ],
