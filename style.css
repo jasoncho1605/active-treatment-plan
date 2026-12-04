@@ -422,3 +422,6 @@ html[data-dir="back"]::view-transition-new(root) { animation-name: vt-in-back; }
 .vid { color: var(--ink); background: var(--card2); border-radius: 999px; padding: 7px 14px; text-decoration: none; font-weight: 600; }
 .vid:hover { background: var(--line); }
 .vid.sm { margin: 0 6px; padding: 5px 10px; font-size: 12px; vertical-align: middle; }
+.more-ex { margin-top: 14px; border-top: 1px solid var(--line); }
+.more-ex summary { cursor: pointer; color: var(--muted); font-size: 14px; font-weight: 600; padding: 14px 0 6px; }
+.more-ex[open] summary { color: var(--ink); }

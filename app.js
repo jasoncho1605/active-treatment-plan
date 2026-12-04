@@ -235,10 +235,11 @@ function optHTML(p, o) {
   h += `<div class="detail">` + beforeHTML(o.key);
   if (o.key === "exercise") {
     const ph = p.phases[S.level];
-    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn(ph.exercises.map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
-    ph.exercises.forEach((ex) => {
-      h += `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}${ex.pt && exById(ex.pt)?.video ? `<a class="vid sm" href="${esc(exById(ex.pt).video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
-    });
+    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn((ph.exercises.some((e) => e.pt) ? ph.exercises.filter((e) => e.pt) : ph.exercises).map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
+    const exRow = (ex) => `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}${ex.pt && exById(ex.pt)?.video ? `<a class="vid sm" href="${esc(exById(ex.pt).video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
+    const parker = ph.exercises.filter((e) => e.pt), others = ph.exercises.filter((e) => !e.pt);
+    h += parker.length ? parker.map(exRow).join("") : `<div class="note" style="margin:10px 0">No Parker University exercise for this level yet.</div>`;
+    if (others.length) h += `<details class="more-ex"><summary>More exercises (not from the PT lab guide)</summary>${others.map(exRow).join("")}</details>`;
     h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
   } else if (o.key === "education") {
     h += `<div class="note" style="margin-top:0;font-size:15px">${esc(p.edu)}</div>`;
