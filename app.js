@@ -163,7 +163,7 @@ function renderHome() {
   setRegion(null);
   let h = `<section class="hero wrap"><h1 class="disp">Active<br>Treatment Plan</h1><div class="eyebrow">Backed by Parker University's evidence</div>
   <p>You have the diagnosis. See what Parker University's evidence supports, with the exact exercises and doses.</p>
-  <button class="bigsearch" data-search type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Search anything: condition, test, exercise, code<kbd>Ctrl K</kbd></button></section>`;
+  <div class="sbox bigsearch"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="sinput" type="search" placeholder="Search anything: condition, test, exercise, code" autocomplete="off" aria-label="Search anything" aria-controls="hres"><kbd>Ctrl K</kbd><div class="results drop" id="hres" role="listbox" hidden></div></div></section>`;
   h += `<section class="sect wrap"><div class="eyebrow">Regions</div><div class="tilegrid">${REGIONS.map(([name, short, fill]) => `<button class="rtile" style="background:${fill}" data-region="${esc(name)}" type="button"><span class="n"></span><span class="t">${esc(short)}</span></button>`).join("")}</div></section>`;
   h += `<section class="sect wrap"><div class="eyebrow">From your classes</div><div class="feature">
     <button class="fcard" data-go="screening" type="button"><span><span class="disp">Screening</span><p>Every functional assessment from FAP. See how to test, what counts as a pass, and the corrective exercise the guide gives.</p></span><span class="more">Open screening ›</span></button>
@@ -329,8 +329,16 @@ function renderCodes() {
 
 // ---------- search ----------
 let hits = [], sel = 0;
-function openPalette() { $("#palette").hidden = false; $("#q").value = ""; sel = 0; renderResults(); setTimeout(() => $("#q").focus(), 0); }
-function closePalette() { $("#palette").hidden = true; }
+// inline search: type in the box, results drop down under it
+let activeBox = null;
+function openPalette() { const i = document.querySelector(".gsearch .sinput"); i.focus(); i.select(); }
+function closePalette() { document.querySelectorAll(".sbox .drop").forEach((d) => (d.hidden = true)); activeBox = null; }
+function showResults(input) {
+  const box = input.closest(".sbox"); activeBox = box;
+  const drop = box.querySelector(".drop");
+  if (!input.value.trim()) { drop.hidden = true; hits = []; return; }
+  drop.hidden = false; renderResults(input.value, drop);
+}
 
 // ---------- training library (movement patterns, ladders easiest first) ----------
 const TIDX = { name: new Map(), pt: new Map() };
@@ -419,7 +427,7 @@ function update() { const y = window.scrollY; $("#view").classList.remove("enter
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-ex],[data-excat],[data-goscreen],[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-search],[data-result],[data-filter],#theme,.palette");
+  const t = e.target.closest("[data-ex],[data-excat],[data-goscreen],[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-result],[data-filter],#theme");
   if (!t) return;
   if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
   if (t.dataset.ex) return go(`#/exercises/${t.dataset.ex}`);
@@ -439,23 +447,26 @@ document.addEventListener("click", (e) => {
   if (t.dataset.jump) return go(`#/exercises/${t.dataset.jump}`);
   if (t.dataset.result) { const [id, r] = t.dataset.result.split("|"); S.result.get(id) === r ? S.result.delete(id) : S.result.set(id, r); return update(); }
   if (t.dataset.filter !== undefined) { S.filter = t.dataset.filter; return update(); }
-  if (t.dataset.search !== undefined) return openPalette();
   if (t.id === "theme") { setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"); return update(); }
-  if (t === e.target && t.classList.contains("palette")) return closePalette();
 });
 document.addEventListener("keydown", (e) => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); return openPalette(); }
   if (e.key === "/" && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); return openPalette(); }
-  if (e.key === "Escape") return closePalette();
-  if (!$("#palette").hidden) {
-    if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(sel + 1, hits.length - 1); renderResults(); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(sel - 1, 0); renderResults(); }
-    else if (e.key === "Enter" && hits[sel]) { e.preventDefault(); const b = $("#results").querySelector('[aria-selected="true"]'); if (b) b.click(); }
+  if (e.target.classList && e.target.classList.contains("sinput")) {
+    const drop = e.target.closest(".sbox").querySelector(".drop");
+    if (e.key === "Escape") { closePalette(); return e.target.blur(); }
+    if (drop.hidden) return;
+    if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(sel + 1, hits.length - 1); renderResults(e.target.value, drop); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(sel - 1, 0); renderResults(e.target.value, drop); }
+    else if (e.key === "Enter" && hits[sel]) { e.preventDefault(); const b = drop.querySelector('[aria-selected="true"]'); e.target.value = ""; if (b) b.click(); }
     return;
   }
+  if (e.key === "Escape") return closePalette();
   if ((e.key === " " || e.key === "Enter") && e.target.matches('[role="checkbox"]')) { e.preventDefault(); e.target.click(); }
 });
-$("#q").addEventListener("input", () => { sel = 0; renderResults(); });
+document.addEventListener("input", (e) => { if (e.target.classList.contains("sinput")) { sel = 0; showResults(e.target); } });
+document.addEventListener("focusin", (e) => { if (e.target.classList.contains("sinput") && e.target.value.trim()) showResults(e.target); });
+document.addEventListener("pointerdown", (e) => { if (activeBox && !activeBox.contains(e.target)) closePalette(); });
 document.addEventListener("input", (e) => { if (e.target.id === "xq") { S.xq = e.target.value; S.xfocus = true; const y = window.scrollY; render(); window.scrollTo(0, y); } });
 window.addEventListener("hashchange", route);
 

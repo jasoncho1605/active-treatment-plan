@@ -59,16 +59,16 @@ function siteSearch(q) {
   }
   return GROUP_ORDER.filter((g) => groups.has(g)).map((g) => [g, groups.get(g)]);
 }
-function renderResults() {
-  const q = $("#q").value.trim();
-  if (!q) { hits = []; $("#results").innerHTML = `<div class="hint">Search anything: a condition, test, exercise, code, contraindication or symptom.</div>`; return; }
+function renderResults(raw, box) {
+  const q = (raw || "").trim();
+  if (!q) { hits = []; box.innerHTML = ""; return; }
   const groups = siteSearch(q);
   hits = groups.flatMap(([, list]) => list);
   sel = Math.min(sel, Math.max(hits.length - 1, 0));
   let i = 0;
-  $("#results").innerHTML = groups.length ? groups.map(([g, list]) => `<div class="hint rgroup">${esc(g)}</div>` + list.map((it) => {
+  box.innerHTML = groups.length ? groups.map(([g, list]) => `<div class="hint rgroup">${esc(g)}</div>` + list.map((it) => {
     const n = i++;
     return `<button class="res" role="option" aria-selected="${n === sel}" ${it.attrs} type="button"><span class="dot" style="background:${it.color}"></span><span><div class="nm">${esc(it.title)}</div><div class="sub">${esc(it.sub)}${it.deep ? " · mentions it" : ""}</div></span><span></span></button>`;
   }).join("")).join("") : `<div class="hint">No match for "${esc(q)}".</div>`;
-  const cur = $("#results").querySelector('[aria-selected="true"]'); if (cur) cur.scrollIntoView({ block: "nearest" });
+  const cur = box.querySelector('[aria-selected="true"]'); if (cur) cur.scrollIntoView({ block: "nearest" });
 }

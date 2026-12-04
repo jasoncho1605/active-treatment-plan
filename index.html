@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Active Treatment Plan</title>
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
 <nav class="globalnav" aria-label="Main">
@@ -24,7 +24,7 @@
       <button data-go="codes" type="button">Codes</button>
     </div>
     <div class="gn-right">
-      <button class="gn-icon" data-search type="button" aria-label="Search (Ctrl K)"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <div class="sbox gsearch"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="sinput" type="search" placeholder="Search anything" autocomplete="off" aria-label="Search anything" aria-controls="gres"><div class="results drop" id="gres" role="listbox" hidden></div></div>
       <button class="gn-icon" id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
     </div>
   </div>
@@ -33,19 +33,11 @@
 <div id="subnav"></div>
 <main id="view"></main>
 
-<div class="palette" id="palette" hidden>
-  <div class="palette-box" role="dialog" aria-modal="true" aria-label="Search conditions">
-    <div class="pq"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    <input id="q" type="search" placeholder="Search anything: condition, test, exercise, code" autocomplete="off" aria-label="Search diagnosis"></div>
-    <div class="results" id="results" role="listbox"></div>
-  </div>
-</div>
-
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <footer class="foot"><div class="wrap">Nothing you pick is saved or sent anywhere. Do not type patient names. For clinical education, not a substitute for clinical judgment.</div></footer>
-<script src="exam.js?v=22"></script>
-<script src="moves.js?v=22"></script>
-<script src="search.js?v=22"></script>
-<script src="app.js?v=22"></script>
+<script src="exam.js?v=23"></script>
+<script src="moves.js?v=23"></script>
+<script src="search.js?v=23"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
