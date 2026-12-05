@@ -155,7 +155,24 @@ function render() {
   $("#subnav").innerHTML = "";
   COPIES.length = 0;
   const f = { home: renderHome, region: renderRegion, plan: renderPlan, screening: renderScreening, exercises: renderExercises, training: renderTraining, codes: renderCodes, exam: renderExam, flags: renderFlags, practice: renderPractice }[S.view] || renderHome;
+  document.body.classList.toggle("is-home", S.view === "home");
+  const view = $("#view");
+  view.style.setProperty("--page", PAGE_COLOR[S.view === "exam" ? S.book : S.view] || "var(--region)");
   f();
+  // library pages: title, intro and source sit in a color tile like the home page; chips stay below it
+  const lh = view.querySelector(".libhero");
+  if (lh && !lh.querySelector(".ctile")) {
+    const tile = document.createElement("div"); tile.className = "ctile ltile";
+    [...lh.children].filter((c) => !c.matches(".chips")).forEach((c) => tile.append(c));
+    lh.prepend(tile);
+  }
+  if (view.querySelector(".toc")) spyToc();
+}
+// one color per section, from the home page tiles
+const PAGE_COLOR = { screening: "#22C3E6", exercises: "#3DDC84", training: "#FFD60A", ortho: "#4DA3FF", neuro: "#B98CFF", flags: "#FF6A63", codes: "#FF7A2E", practice: "#FF7EB6" };
+// page with an "On this page" list: secs = [[id, title, html], ...]
+function tocPage(secs) {
+  return `<div class="wrap cgrid"><nav class="toc" aria-label="On this page"><div class="toc-h">On this page</div>${secs.map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join("")}</nav><div class="cmain">${secs.map(([id, t, body]) => `<section class="csec" id="${id}"><h2 class="disp">${esc(t)}</h2>${body}</section>`).join("")}</div></div>`;
 }
 
 // ---------- home ----------
@@ -324,23 +341,28 @@ const cite = (ref, link) => ref + (link ? ` ${link}` : "");
 const MOVE_REGIONS = ["Low back", "Hip and thigh", "Knee", "Lower leg, ankle and foot", "Neck and upper back", "Shoulder"];
 function renderScreening() {
   setRegion(null);
-  const list = D.move.assessments.filter((a) => !S.filter || a.region === S.filter);
-  const regs = MOVE_REGIONS.filter((r) => D.move.assessments.some((a) => a.region === r));
-  let h = `<section class="libhero wrap"><h1 class="disp">Screening</h1><p>Every functional assessment from your FAP class. Mark pass or fail. Each one shows what a fail means and the exercises the guide points to.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(D.move.sources.fap)}</div>
-  <div class="chips" role="group" aria-label="Filter by region"><button class="chip" data-filter="" aria-pressed="${!S.filter}" type="button">All</button>${regs.map((r) => `<button class="chip" data-filter="${esc(r)}" aria-pressed="${S.filter === r}" type="button">${esc(regionOf(r)[1])}</button>`).join("")}</div></section>`;
-  h += `<div class="wrap libwork"><div class="cards">${list.map(assessHTML).join("")}</div></div>`;
+  const all = D.move.assessments;
+  const regs = MOVE_REGIONS.filter((r) => all.some((a) => a.region === r));
+  const order = regs.flatMap((r) => all.filter((a) => a.region === r));
+  const cur = order.find((a) => a.id === S.asId) || order[0];
+  const i = order.indexOf(cur), next = order[i + 1], prev = order[i - 1];
+  let h = `<section class="libhero xhero wrap"><h1 class="disp">Screening</h1><p>Every functional assessment from your FAP class. Mark pass or fail. Each one shows what a fail means and the exercises the guide points to.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(D.move.sources.fap)}</div></section>`;
+  h += `<div class="wrap xwork"><aside class="xside">`;
+  for (const r of regs) h += `<div class="xg">${esc(regionOf(r)[1])}</div>${all.filter((a) => a.region === r).map((a) => { const res = S.result.get(a.id); return `<button class="xlink" data-as="${a.id}" aria-current="${a.id === cur.id}" type="button"><span>${esc(a.name)}</span>${res ? `<span class="pfdot ${res}" title="${res === "pass" ? "Passed" : "Failed"}">${res === "pass" ? "Pass" : "Fail"}</span>` : ""}</button>`; }).join("")}`;
+  h += `</aside><article class="xmain">${assessHTML(cur)}<div class="pager">${prev ? `<button class="copy" data-as="${prev.id}" type="button">‹ ${esc(prev.name)}</button>` : "<span></span>"}${next ? `<button class="pillbtn" data-as="${next.id}" type="button">Next: ${esc(next.name)} ›</button>` : ""}</div></article></div>`;
   $("#view").innerHTML = h;
 }
 function assessHTML(a) {
   const r = S.result.get(a.id);
-  let h = `<article class="acard ${r === "fail" ? "failed" : ""}" id="as-${a.id}"><div class="acard-h"><div class="disp">${esc(a.name)}<div class="rg">${esc(regionOf(a.region)[1])}</div></div><div class="pf" role="group" aria-label="Result for ${esc(a.name)}"><button class="pass" data-result="${a.id}|pass" aria-pressed="${r === "pass"}" type="button">Pass</button><button class="fail" data-result="${a.id}|fail" aria-pressed="${r === "fail"}" type="button">Fail</button></div></div>`;
-  h += `<div class="acols"><div><h4>How to test</h4><ul>${a.how.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div><div class="lookfor"><h4>Look for</h4>${(a.lookFor || []).length ? `<ul>${a.lookFor.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<span style="color:var(--muted)">The guide gives no notes for this one.</span>`}</div><div><h4>To pass</h4>${a.pass.length ? `<ul>${a.pass.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<span style="color:var(--muted)">The guide gives no pass standard for this one.</span>`}</div></div>`;
+  let h = `<article class="acard2 ${r === "fail" ? "failed" : ""}" id="as-${a.id}"><div class="eyebrow">${esc(regionOf(a.region)[1])}</div><div class="acard-h"><h2 class="disp xtitle">${esc(a.name)}</h2><div class="pf" role="group" aria-label="Result for ${esc(a.name)}"><button class="pass" data-result="${a.id}|pass" aria-pressed="${r === "pass"}" type="button">Pass</button><button class="fail" data-result="${a.id}|fail" aria-pressed="${r === "fail"}" type="button">Fail</button></div></div>`;
+  if (a.video) h += `<a class="vid" href="${esc(a.video)}" target="_blank" rel="noopener">▶ Class video ↗</a>`;
+  h += `<div class="xblock"><h4>How to test</h4><ol>${a.how.map((x) => `<li>${esc(x)}</li>`).join("")}</ol></div>`;
+  h += `<div class="mvcols"><div class="xblock"><h4>Look for</h4>${(a.lookFor || []).length ? `<ul>${a.lookFor.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted">The guide gives no notes for this one.</p>`}</div><div class="xblock"><h4>To pass</h4>${a.pass.length ? `<ul>${a.pass.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted">The guide gives no pass standard for this one.</p>`}</div></div>`;
   if (a.ifFail || a.exercises.length) {
-    h += `<div class="iffail"><div class="k">If it fails</div>${a.ifFail ? `<div>${esc(a.ifFail)}</div>` : ""}`;
-    if (a.exercises.length) h += `<div class="exlinks">${a.exercises.map((id) => { const e = exById(id); return `<span class="exlink"><button data-jump="${id}" type="button">${esc(e.name)} ›</button>${e.video ? `<a class="vid sm" href="${esc(e.video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}${copyBtn(exCopy(e.name, e.dose), e.name)}</span>`; }).join("")}</div>`;
+    h += `<div class="xblock iffail2"><h4>If it fails</h4>${a.ifFail ? `<p>${esc(a.ifFail)}</p>` : ""}`;
+    if (a.exercises.length) h += `<div class="xlist">${a.exercises.map((id) => { const e = exById(id); return `<div class="xrow"><span class="mini N">PT lab</span><span><button class="linkbtn" data-jump="${id}" type="button"><b>${esc(e.name)} ›</b></button>${e.dose ? `<small>${esc(setsReps(e.dose))}</small>` : ""}</span><span class="xrow-act">${e.video ? `<a class="vid sm" href="${esc(e.video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}${copyBtn(exCopy(e.name, e.dose), e.name)}</span></div>`; }).join("")}</div>`;
     h += `</div>`;
   }
-  if (a.video) h += `<a class="vid" href="${esc(a.video)}" target="_blank" rel="noopener">Class video ↗</a>`;
   return h + `</article>`;
 }
 
@@ -348,12 +370,13 @@ function assessHTML(a) {
 function renderCodes() {
   setRegion(null);
   const c = D.codes;
-  let h = `<section class="libhero wrap"><h1 class="disp">Codes</h1><p>ICD-10 and CPT codes from the Parker University handout. Not an exhaustive list.</p><div class="srcline"><span class="schooltag">Parker University</span>Common spinal ICD-10 and CPT codes handout</div></section><div class="wrap codes" style="padding-bottom:90px">`;
-  h += `<section class="sect" style="padding-top:30px"><div class="eyebrow">Rules</div><div class="group">${c.rules.map((r) => `<div class="rule">${esc(r)}</div>`).join("")}</div></section>`;
-  h += `<section class="sect"><div class="eyebrow">Therapy codes (CPT) · * goes in Billable Items, not Procedure</div><div class="group">${c.cpt.map((x) => `<div class="coderow"><b>${esc(x.code + (x.billable ? "*" : ""))}</b><span>${esc(x.name)}</span></div>`).join("")}</div></section>`;
-  for (const g of c.icd) h += `<section class="sect"><div class="eyebrow">ICD-10 · ${esc(g.group)}${g.note ? " · " + esc(g.note) : ""}</div><div class="group">${g.codes.map((x) => `<div class="coderow"><b>${esc(x.code)}</b><span>${esc(x.name)}</span></div>`).join("")}</div></section>`;
-  h += `<section class="sect"><div class="eyebrow">Expected to know · standard codes, confirm with your clinic</div><div class="group">${c.expected.map((x) => `<div class="coderow"><b>${esc(x.code)}</b><span>${esc(x.name)}</span></div>`).join("")}</div></section></div>`;
-  $("#view").innerHTML = h;
+  const rows = (list) => `<div class="group">${list.map((x) => `<div class="coderow"><b>${esc(x.code + (x.billable ? "*" : ""))}</b><span>${esc(x.name)}</span></div>`).join("")}</div>`;
+  let h = `<section class="libhero xhero wrap"><h1 class="disp">Codes</h1><p>ICD-10 and CPT codes from the Parker University handout. Not an exhaustive list.</p><div class="srcline"><span class="schooltag">Parker University</span>Common spinal ICD-10 and CPT codes handout</div></section>`;
+  const secs = [["rules", "Rules", `<div class="group">${c.rules.map((r) => `<div class="rule">${esc(r)}</div>`).join("")}</div>`],
+    ["cpt", "Therapy codes (CPT)", `<p class="lead">Codes marked * go in Billable Items, not Procedure.</p>${rows(c.cpt)}`],
+    ...c.icd.map((g, i) => [`icd${i}`, g.group, `${g.note ? `<p class="lead">${esc(g.note)}</p>` : ""}${rows(g.codes)}`]),
+    ["expected", "Expected to know", `<p class="lead">Standard codes. Confirm with your clinic.</p>${rows(c.expected)}`]];
+  $("#view").innerHTML = h + tocPage(secs);
 }
 
 // ---------- search ----------
@@ -388,17 +411,10 @@ function scaleHTML(pl) {
 function renderTraining() {
   setRegion(null);
   const R = D.training.refs;
-  let h = `<section class="libhero wrap"><h1 class="disp">Training library</h1><p>Exercises sorted by movement pattern, each ladder from easiest to hardest. Use it to build a training plan for an athlete or to scale an exercise up or down.</p>
-  <div class="chips">${D.training.patterns.map((p) => `<button class="chip" data-ladder="${p.ladders[0].id}" type="button">${esc(p.name)}</button>`).join("")}</div></section><div class="wrap" style="padding-bottom:90px">`;
-  for (const p of D.training.patterns) {
-    h += `<section class="sect" id="pt-${p.id}" style="padding-top:36px"><div class="eyebrow">${esc(p.name)}</div><p class="pat-about">${esc(p.about)}</p><div class="ladders">`;
-    for (const l of p.ladders) {
-      h += `<article class="ladder" id="ld-${l.id}"><h3 class="disp">${esc(l.name)}</h3><ol>${l.steps.map((s) => `<li><span>${esc(s.name)}</span>${s.pt ? `<button class="ptlink" data-jump="${s.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}</li>`).join("")}</ol>
-      <div class="why"><h4>Why this order</h4><p>${esc(l.why)}</p>${l.refs.map((k) => R[k]).filter(Boolean).map((r) => `<div class="lref">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.cite)} ↗</a>` : esc(r.cite)}${copyBtn(cite(r.cite, r.url), "reference")}</div>`).join("")}</div></article>`;
-    }
-    h += `</div></section>`;
-  }
-  $("#view").innerHTML = h + `</div>`;
+  let h = `<section class="libhero xhero wrap"><h1 class="disp">Training library</h1><p>Exercises sorted by movement pattern, each ladder from easiest to hardest. Use it to build a training plan for an athlete or to scale an exercise up or down.</p></section>`;
+  const secs = D.training.patterns.map((p) => [`pt-${p.id}`, p.name, `<p class="lead">${esc(p.about)}</p><div class="ladders">${p.ladders.map((l) => `<article class="ladder" id="ld-${l.id}"><h3>${esc(l.name)}</h3><ol>${l.steps.map((s) => `<li><span>${esc(s.name)}</span>${s.pt ? `<button class="ptlink" data-jump="${s.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}</li>`).join("")}</ol>
+      <div class="why"><h4>Why this order</h4><p>${esc(l.why)}</p>${l.refs.map((k) => R[k]).filter(Boolean).map((r) => `<div class="lref">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.cite)} ↗</a>` : esc(r.cite)}${copyBtn(cite(r.cite, r.url), "reference")}</div>`).join("")}</div></article>`).join("")}</div>`]);
+  $("#view").innerHTML = h + tocPage(secs);
 }
 
 // ---------- routing (hash, so Back works) ----------
@@ -412,7 +428,7 @@ function route() {
     S.view = "plan";
   } else if (kind === "r" && REGIONS.some((r) => r[0] === a)) { S.view = "region"; S.region = a; }
   else if (kind === "training") S.view = "training";
-  else if (kind === "screening") { if (S.view !== kind) S.filter = ""; S.view = kind; }
+  else if (kind === "screening") { S.view = kind; S.asId = a; }
   else if (kind === "exercises") { S.view = "exercises"; S.exId = D.move.exercises.some((e) => e.id === a) ? a : ""; if (!S.exId && !a) S.exCat = ""; else if (!S.exId) S.exCat = a; }
   else if (kind === "codes") S.view = "codes";
   else if (kind === "ortho" || kind === "neuro") { S.view = "exam"; if (S.book !== kind) { S.xq = ""; S.xgroup = ""; } S.book = kind; S.topic = X.topic.has(a) ? a : ""; if (!S.topic) S.xgroup = ""; }
@@ -463,12 +479,13 @@ document.addEventListener("click", (e) => {
   e.preventDefault(); el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
 });
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-ex],[data-excat],[data-goscreen],[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-result],[data-filter],#theme");
+  const t = e.target.closest("[data-ex],[data-excat],[data-goscreen],[data-as],[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-result],[data-filter],#theme");
   if (!t) return;
   if (t.matches(".rtile, .fcard, .crow, .ccard")) morphFrom = t;
   if (t.dataset.ex) return go(`#/exercises/${t.dataset.ex}`);
   if (t.dataset.excat !== undefined) { const c = MOVE_CATS.find((c) => c.id === t.dataset.excat); const first = c && D.move.exercises.find((e) => moveCat(e) === c); return go(first ? `#/exercises/${first.id}` : "#/exercises"); }
-  if (t.dataset.goscreen) { S.filter = ""; S.jump = "as-" + t.dataset.goscreen; return go("#/screening"); }
+  if (t.dataset.goscreen) return go(`#/screening/${t.dataset.goscreen}`);
+  if (t.dataset.as) return go(`#/screening/${t.dataset.as}`);
   if (t.dataset.xgroup !== undefined) { S.xgroup = t.dataset.xgroup; S.xq = ""; const g = X.books.find((b) => b.id === S.book).groups.find((g) => g.id === S.xgroup); return go(`#/${S.book}${g ? "/" + g.topics[0].id : ""}`); }
   if (t.dataset.topic) { const bk = t.dataset.book || S.book; return go(`#/${bk}/${t.dataset.topic}`); }
   if (t.dataset.therapy !== undefined) return go(t.dataset.therapy ? `#/flags/${t.dataset.therapy}` : "#/flags");
@@ -508,7 +525,7 @@ window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
 
-const DATA_V = 32; // bump with the ?v= in index.html so browsers fetch new data
+const DATA_V = 33; // bump with the ?v= in index.html so browsers fetch new data
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");

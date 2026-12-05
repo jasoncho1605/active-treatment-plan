@@ -104,25 +104,26 @@ function renderFlags() {
   setRegion(null);
   const s = X.safety;
   if (S.therapy) return renderTherapy();
-  let h = `<section class="libhero xhero wrap"><h1 class="disp">Red flags</h1><p>Red flags, yellow flags and the contraindications for each therapy, from your Patient Management lecture and the evidence-informed handouts.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(s.lecture)}</div></section><div class="wrap" style="padding-bottom:90px">`;
-  h += `<section class="sect" style="padding-top:30px"><div class="eyebrow">Before you treat</div><div class="tgrid"><button class="tcard" data-therapy="manip" type="button"><b>Spinal manipulation</b><span>WHO contraindications</span></button>${s.therapies.map((t) => `<button class="tcard" data-therapy="${t.id}" type="button"><b>${esc(t.name)}</b><span>${esc(t.aka || "Absolute, relative, graded A to D")}</span></button>`).join("")}</div></section>`;
-  h += `<section class="sect"><div class="eyebrow">Definitions</div><div class="defs">${s.definitions.map((d) => `<div class="def ${d.term === "Red flags" ? "red" : d.term === "Yellow flags" ? "yellow" : ""}"><h3>${esc(d.term)}</h3><p>${esc(d.text)}</p>${ul(d.bullets)}</div>`).join("")}</div><p class="xintro" style="margin-top:18px"><i>${esc(s.takeaway)}</i></p></section>`;
+  let h = `<section class="libhero xhero wrap"><h1 class="disp">Red flags</h1><p>Red flags, yellow flags and the contraindications for each therapy, from your Patient Management lecture and the evidence-informed handouts.</p><div class="srcline"><span class="schooltag">Parker University</span>${esc(s.lecture)}</div></section>`;
   const refer = [...X.topic.values()].filter(({ t }) => t.refer);
-  h += `<section class="sect"><div class="eyebrow">Refer: from your lab manuals</div><div class="group">${refer.map(({ t, b }) => `<button class="crow" data-topic="${t.id}" data-book="${b.id}" type="button"><span><div class="nm">${esc(t.title)}</div><div class="sub">${esc(t.refer)}</div></span><span></span>${chev}</button>`).join("")}</div></section>`;
-  h += `<section class="sect"><div class="eyebrow">How the revision grades contraindications</div><div class="levels-key">${s.levels.map((l) => `<div><span class="lv ${l.code}">${l.code}</span><b>${esc(l.title)}</b><span>${esc(l.text)}</span></div>`).join("")}</div><p class="note">${esc(s.caveat)}</p></section></div>`;
-  $("#view").innerHTML = h;
+  $("#view").innerHTML = h + tocPage([
+    ["treat", "Before you treat", `<p class="lead">Pick a therapy to see when not to use it.</p><div class="tgrid"><button class="tcard" data-therapy="manip" type="button"><b>Spinal manipulation</b><span>WHO contraindications</span></button>${s.therapies.map((t) => `<button class="tcard" data-therapy="${t.id}" type="button"><b>${esc(t.name)}</b><span>${esc(t.aka || "Absolute, relative, graded A to D")}</span></button>`).join("")}</div>`],
+    ["defs", "Definitions", `<div class="defs">${s.definitions.map((d) => `<div class="def ${d.term === "Red flags" ? "red" : d.term === "Yellow flags" ? "yellow" : ""}"><h3>${esc(d.term)}</h3><p>${esc(d.text)}</p>${ul(d.bullets)}</div>`).join("")}</div><p class="xintro" style="margin-top:18px"><i>${esc(s.takeaway)}</i></p>`],
+    ["refer", "Refer out", `<p class="lead">From your lab manuals.</p><div class="group">${refer.map(({ t, b }) => `<button class="crow" data-topic="${t.id}" data-book="${b.id}" type="button"><span><div class="nm">${esc(t.title)}</div><div class="sub">${esc(t.refer)}</div></span><span></span>${chev}</button>`).join("")}</div>`],
+    ["grades", "How grades work", `<p class="lead">How the evidence-informed revision grades contraindications.</p><div class="levels-key">${s.levels.map((l) => `<div><span class="lv ${l.code}">${l.code}</span><b>${esc(l.title)}</b><span>${esc(l.text)}</span></div>`).join("")}</div><p class="note">${esc(s.caveat)}</p>`]]);
 }
 function renderTherapy() {
   const s = X.safety;
-  let h = `<div class="wrap" style="padding:40px 0 90px"><button class="back" data-therapy="" type="button">‹ Red flags</button>`;
+  let h = `<div class="wrap chead"><button class="crumb" data-therapy="" type="button"><span aria-hidden="true">‹</span> Red flags</button>`;
+  const tile = (name, sub) => `<section class="ctile ltile"><h1 class="disp">${esc(name)}</h1>${sub ? `<p>${esc(sub)}</p>` : ""}</section></div><div class="wrap therapy">`;
   if (S.therapy === "manip") {
     const m = s.manipulation;
-    h += `<h1 class="disp xh1">Spinal manipulation</h1><p class="xintro">The WHO list your lecture uses for contraindications to chiropractic adjustments.</p><div class="xblock"><h4 style="color:var(--red)">${esc(m.title)}</h4>${ul(m.items)}</div><p class="note"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.source)} ↗</a></p>`;
+    h += tile("Spinal manipulation", "The WHO list your lecture uses for contraindications to chiropractic adjustments.") + `<div class="xblock"><h4 style="color:var(--red)">${esc(m.title)}</h4>${ul(m.items)}</div><p class="note"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.source)} ↗</a></p>`;
     $("#view").innerHTML = h + `</div>`; return;
   }
   const t = s.therapies.find((x) => x.id === S.therapy);
   if (!t) { S.therapy = ""; return renderFlags(); }
-  h += `<h1 class="disp xh1">${esc(t.name)}</h1>${t.aka ? `<p class="xaka">${esc(t.aka)}</p>` : ""}`;
+  h += tile(t.name, t.aka);
   h += `<div class="eyebrow" style="margin-top:28px">Your lecture</div><div class="lect"><div class="xblock"><h4 style="color:var(--red)">Absolute: never safe</h4>${ul(t.classAbsolute)}</div><div class="xblock"><h4 style="color:var(--amber)">Relative: use with caution</h4>${ul(t.classRelative)}</div></div>`;
   h += `<div class="eyebrow" style="margin-top:28px">Evidence-informed revision</div><div class="xrefer take">${esc(t.takeaway)}</div>`;
   for (const l of s.levels) {
