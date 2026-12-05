@@ -278,12 +278,11 @@ function infosHTML(p) {
 
 // "3 x 12" -> "3 sets / 12 reps", "3 x 30 sec each" -> "3 sets / 30 sec each". Anything else is left as written.
 function setsReps(dose) {
-  return dose.split(/ or /).map((part) => {
-    const m = part.match(/^(\d+)\s*x\s*(\d+(?:\s*to\s*\d+)?)(?:\s*(breaths|steps|rolls|reps|secs?|min|m|s)\b)?(.*)$/i);
-    if (!m) return part;
-    const unit = !m[3] ? "reps" : /^s/i.test(m[3]) && !/^steps$/i.test(m[3]) ? "sec" : m[3].toLowerCase();
-    return `${m[1]} sets / ${m[2]} ${unit}${m[4]}`;
-  }).join(" or ");
+  // every "N x M" in the dose, e.g. "2 x 6, building to 3 x 10" -> "2 sets / 6 reps, building to 3 sets / 10 reps"
+  return dose.replace(/\b(\d+)\s*x\s*(\d+(?:\s*to\s*\d+)?)(?:\s*(breaths|steps|rolls|reps|secs?|min|m|s)\b)?/gi, (_, sets, n, u) => {
+    const unit = !u ? "reps" : /^s/i.test(u) && !/^steps$/i.test(u) ? "sec" : u.toLowerCase();
+    return `${sets} sets / ${n} ${unit}`;
+  });
 }
 const exCopy = (name, dose) => dose ? `${name}: ${setsReps(dose)}` : name;
 // copy buttons: only exercises (name + sets/reps) and article citations
@@ -473,7 +472,7 @@ window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
 
-const DATA_V = 29; // bump with the ?v= in index.html so browsers fetch new data
+const DATA_V = 30; // bump with the ?v= in index.html so browsers fetch new data
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");

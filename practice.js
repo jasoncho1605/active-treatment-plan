@@ -38,6 +38,9 @@ function distractors(it, pool, all, ok, label) {
   return out;
 }
 
+// words that say nothing about which test it is ("pain", "localized"...): a finding needs 3 others to be a question
+const GENERIC = new Set("pain painful localized localised recreation reproduction reproduced intense area cannot tell difference weakness dull achy sharp deep apprehension symptom symptoms stiffness with without and/or that this from side sides affected test sign positive increased decreased".split(" "));
+function distinct(s) { return new Set((s.toLowerCase().match(/[a-z]{4,}/g) || []).filter((w) => !GENERIC.has(w))).size; }
 function similar(a, b) {
   const w = (s) => new Set(s.toLowerCase().match(/[a-z]{4,}/g) || []);
   const A = w(a), B = w(b); if (!A.size || !B.size) return 0;
@@ -47,7 +50,7 @@ function similar(a, b) {
 function makeQuestion(it, pool, all) {
   const types = [];
   // only ask "which test is positive when…" if that finding belongs to this test alone and says enough to pick it
-  if (it.pos && it.pos.length >= 25 && (it.topics.length || it.pos.length >= 45)
+  if (it.pos && distinct(it.pos) >= 3 && (it.topics.length || it.pos.length >= 45)
       && all.filter((o) => pnorm(o.pos) === pnorm(it.pos)).length === 1) types.push("pos");
   if (it.topics.length) types.push("topic");
   const first = pnorm(it.x.name.split(/[ '’(]/)[0]);
@@ -61,6 +64,7 @@ function makeQuestion(it, pool, all) {
       // and, for the video-page tests (no condition listed), anything in the same region
       const mine = new Set(it.topics.map((t) => t.id));
       wrong = distractors(it, pool, all, (o) => o.pos && pnorm(o.pos) !== pnorm(it.pos) && similar(o.pos, it.pos) < 0.5
+        && similar(o.x.also || "", it.pos) < 0.5 && similar(o.pos, it.x.also || "") < 0.5
         && !o.topics.some((t) => mine.has(t.id)) && (it.topics.length && o.topics.length || o.g !== it.g), (o) => o.x.name);
     } else if (type === "steps") {
       q = { lead: "Which test is this?", steps: it.x.steps };
