@@ -9594,12 +9594,22 @@
       "why": "Scapular control."
      },
      {
-      "name": "Plank and side plank",
+      "name": "Front plank",
       "dose": "3 x 30 sec",
-      "cue": "Straight line",
+      "cue": "Elbows under shoulders, palms down, toes tucked; Crush the grape: press through the thenar and hypothenar",
       "video": "",
       "ref": 1,
-      "why": "Core strengthening is part of the plan."
+      "why": "Core strengthening is part of the plan.",
+      "pt": "frontplank"
+     },
+     {
+      "name": "Side bridge",
+      "dose": "3 x 30 sec",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
+      "video": "",
+      "ref": 1,
+      "why": "Core strengthening is part of the plan.",
+      "pt": "sidebridge"
      }
     ],
     "progressWhen": "Strength equal to the other side, no pain with daily overhead use."
@@ -10351,12 +10361,22 @@
       "why": "Rest from overhead sport is imperative for healing."
      },
      {
-      "name": "Core training (plank, side plank)",
+      "name": "Front plank",
       "dose": "3 x 30 sec",
-      "cue": "Straight line",
+      "cue": "Elbows under shoulders, palms down, toes tucked; Crush the grape: press through the thenar and hypothenar",
       "video": "",
       "ref": 2,
-      "why": "Core impairments must be addressed throughout."
+      "why": "Core impairments must be addressed throughout.",
+      "pt": "frontplank"
+     },
+     {
+      "name": "Side bridge",
+      "dose": "3 x 30 sec",
+      "cue": "Side lying, ribcage stacked with the pelvis; Belt buckle up and out toward a target",
+      "video": "",
+      "ref": 2,
+      "why": "Core impairments must be addressed throughout.",
+      "pt": "sidebridge"
      },
      {
       "name": "Single leg balance and squat",
@@ -16686,12 +16706,22 @@
       "why": "Hip extensor strengthening."
      },
      {
-      "name": "Bird dog and dead bug",
+      "name": "Bird dog",
       "dose": "3 x 8 each side",
-      "cue": "No arching",
+      "cue": "Hands under shoulders, knees under hips; rock solid pillar; Punch the front wall, kick the back wall with a dorsiflexed foot",
       "video": "",
       "ref": 2,
-      "why": "Lumbopelvic neuromuscular retraining."
+      "why": "Lumbopelvic neuromuscular retraining.",
+      "pt": "birddog"
+     },
+     {
+      "name": "Dead bug",
+      "dose": "3 x 8 each side",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
+      "video": "",
+      "ref": 2,
+      "why": "Lumbopelvic neuromuscular retraining.",
+      "pt": "deadbug"
      },
      {
       "name": "Resisted hip extension with band",
@@ -17114,12 +17144,21 @@
       "why": "Reduces tension at the inguinal ligament."
      },
      {
-      "name": "Abdominal bracing and dead bug",
+      "name": "Abdominal bracing",
       "dose": "3 x 8 each side",
       "cue": "Neutral spine",
       "video": "",
       "ref": 2,
       "why": "Abdominal exercises may reduce pressure."
+     },
+     {
+      "name": "Dead bug",
+      "dose": "3 x 8 each side",
+      "cue": "Depress the ribs and keep them down during opposite arm and leg",
+      "video": "",
+      "ref": 2,
+      "why": "Abdominal exercises may reduce pressure.",
+      "pt": "deadbug"
      },
      {
       "name": "Walking program",
