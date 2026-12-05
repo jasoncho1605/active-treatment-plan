@@ -185,74 +185,103 @@ function renderRegion() {
   setRegion(S.region);
   const [, short] = regionOf(S.region);
   const list = D.protocols.filter((p) => p.region === S.region);
-  let h = `<section class="rhero"><div class="wrap"><h1 class="disp">${esc(short)}</h1></div></section><div class="wrap" style="padding-bottom:90px"><div class="clist">`;
+  let h = `<div class="wrap chead"><button class="crumb" data-go="home" type="button"><span aria-hidden="true">‹</span> All regions</button><section class="ctile rtile-h"><h1 class="disp">${esc(short)}</h1><div class="cfacts">Pick a condition to see its plan.</div></section></div><div class="wrap" style="padding-bottom:90px"><div class="clist">`;
   h += list.map((p) => { const icd = D.icd[p.id]; return `<button class="crow" data-id="${p.id}" type="button"><span><div class="nm">${esc(p.name)}${p.kind === "refer" ? `<span class="refer">Refer out</span>` : ""}</div>${p.aliases.length ? `<div class="sub">${esc(p.aliases.slice(0, 3).join(" · "))}</div>` : ""}</span>${icd ? `<span class="icdchip">${esc(icd.code)}</span>` : "<span></span>"}${chev}</button>`; }).join("");
   $("#view").innerHTML = h + `</div></div>`;
 }
 
 // ---------- condition ----------
+// One open page: compact region-colored header, a sticky "On this page" list, every section open.
 function renderPlan() {
   const p = current();
   if (!p) { S.view = "home"; return render(); }
   setRegion(p.region);
   const icd = D.icd[p.id];
   const [, short] = regionOf(p.region);
-  $("#subnav").innerHTML = `<div class="subnav"><div class="wrap"><span class="sn-title">${esc(p.name)}</span><span class="sn-links"><a href="#plan">Plan</a><a href="#about">Exam</a><a href="#evidence">Evidence</a></span></div></div>`;
+  const opts = p.kind === "refer" ? [] : options(p);
+  const ex = opts.find((o) => o.key === "exercise");
+  const rest = opts.filter((o) => o.key !== "exercise");
+  const exams = examTopicsFor(p.id), rows = schoolRows(p.id);
+  const secs = [ex ? ["plan", "Exercise plan"] : p.kind === "refer" ? ["plan", "Refer out"] : null, rest.length ? ["treat", "Other treatments"] : null,
+    exams.length ? ["exam", "Exam"] : null, p.recognize ? ["recognize", "Recognize"] : null,
+    p.flags && p.flags.length && p.kind !== "refer" ? ["flags", "Red flags"] : null, ["evidence", "Sources"]].filter(Boolean);
+  $("#subnav").innerHTML = `<div class="subnav narrow-only"><div class="wrap"><span class="sn-title">${esc(p.name)}</span><span class="sn-links">${secs.map(([id, t]) => `<a href="#${id}">${t}</a>`).join("")}</span></div></div>`;
 
   const t = timelineStat(p);
-  let h = `<section class="chero"><div class="wrap"><div class="eyebrow">${esc(short)}${p.kind === "refer" ? " · Refer out" : ""}</div><h1 class="disp">${esc(p.name)}</h1>`;
-  if (icd) h += `<div class="icdline"><span class="k">ICD-10</span><span class="code disp">${esc(icdCode(icd))}</span><span class="nm">${esc(icd.name)}</span>${icd.school ? `<span class="schooltag">Parker University</span>` : ""}</div>`;
-  else h += `<div class="icdline"><span class="k">ICD-10</span><span class="nocode">No confirmed code. Look it up in VO.</span></div>`;
-  h += `<div class="stats">`;
-  if (p.kind !== "refer") h += `<div><span>Levels</span><b>${p.phases.length}</b></div><div><span>${t[0]}</span><b>${esc(t[1])}</b></div><div><span>Sources</span><b>${p.sources.length}</b></div>`;
-  if (icd && icd.right) h += `<div class="seg" role="group" aria-label="Side">${[["left", "Left"], ["right", "Right"]].map(([v, l]) => `<button data-side="${v}" aria-pressed="${S.side === v}" type="button">${l}</button>`).join("")}</div>`;
-  h += `</div></div></section>`;
+  let h = `<div class="wrap chead"><button class="crumb" data-region="${esc(p.region)}" type="button"><span aria-hidden="true">‹</span> ${esc(short)}</button>
+  <section class="ctile"><h1 class="disp">${esc(p.name)}</h1><div class="cmeta">`;
+  if (icd) h += `<span class="code disp">${esc(icdCode(icd))}</span><span class="nm">${esc(icd.name)}</span>${icd.school ? `<span class="schooltag">Parker University</span>` : ""}`;
+  else h += `<span class="nm">No confirmed ICD-10 code. Look it up in VO.</span>`;
+  if (icd && icd.right) h += `<span class="seg" role="group" aria-label="Side">${[["left", "Left"], ["right", "Right"]].map(([v, l]) => `<button data-side="${v}" aria-pressed="${S.side === v}" type="button">${l}</button>`).join("")}</span>`;
+  h += `</div>${p.kind !== "refer" ? `<div class="cfacts">${p.phases.length} levels · ${esc(t[1])} ${esc(t[0].toLowerCase())} · ${p.sources.length} sources${p.kind === "refer" ? "" : ""}</div>` : `<div class="cfacts">Refer out</div>`}</section></div>`;
 
-  h += `<div class="wrap work"><div><div class="planhead" id="plan">`;
+  h += `<div class="wrap cgrid"><nav class="toc" aria-label="On this page"><div class="toc-h">On this page</div>${secs.map(([id, t]) => `<a href="#${id}">${t}</a>`).join("")}</nav><div class="cmain">`;
   if (p.kind === "refer" && p.refer) {
     const r = p.refer;
-    h += `<h2 class="disp">Refer out</h2><p>${esc(r.urgency)} referral: ${esc(r.to)}</p></div><div class="group" style="margin-top:24px;padding:24px 28px">${r.action.length ? `<div class="eyebrow">What to do</div><ul>${r.action.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}${r.avoid.length ? `<div class="eyebrow" style="margin-top:14px">Do not</div><ul>${r.avoid.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</div>`;
-  } else {
-    h += `<h2 class="disp">Treatment plan</h2><p>Click any option to see exactly what it is.</p></div>`;
-    const opts = options(p);
+    h += `<section class="csec" id="plan"><h2 class="disp">Refer out</h2><p class="lead">${esc(r.urgency)} referral: ${esc(r.to)}</p>${r.action.length ? `<h3>What to do</h3><ul class="plain">${r.action.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}${r.avoid.length ? `<h3>Do not</h3><ul class="plain">${r.avoid.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</section>`;
+  }
+  if (ex) {
+    const [k, st] = statusOf(ex);
+    h += `<section class="csec" id="plan"><div class="csec-h"><h2 class="disp">Exercise plan</h2><span class="cpt">97110</span><span class="status ${k}">${st}</span></div>${exerciseHTML(p, ex)}</section>`;
+  }
+  if (rest.length) {
     const tiers = [["S", "Recommended by Parker University", (o) => o.v.code === "S"], ["M", "Mixed evidence", (o) => o.v.code === "M"], ["N", "Not rated by Parker University", (o) => !o.v.code], ["X", "Not recommended", (o) => o.v.code === "X"]];
+    h += `<section class="csec" id="treat"><h2 class="disp">Other treatments</h2>`;
     for (const [k, title, f] of tiers) {
-      const list = opts.filter(f);
-      if (!list.length) continue;
-      h += `<section class="tier"><div class="eyebrow"><span class="lamp ${k}"></span>${title}</div><div class="group">${list.map((o) => optHTML(p, o)).join("")}</div></section>`;
+      const list = rest.filter(f);
+      if (list.length) h += `<h3 class="tier-h"><span class="lamp ${k}"></span>${title}</h3><div class="tlist">${list.map((o) => optHTML(p, o)).join("")}</div>`;
     }
+    h += `</section>`;
   }
   h += infosHTML(p) + `</div></div>`;
   $("#view").innerHTML = h;
+  spyToc();
+}
+// highlight the section you are reading in "On this page"
+let tocSpy = null;
+function spyToc() {
+  if (tocSpy) tocSpy.disconnect();
+  const links = [...document.querySelectorAll(".toc a")]; if (!links.length || !("IntersectionObserver" in window)) return;
+  const mark = (id) => links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
+  tocSpy = new IntersectionObserver((es) => { const v = es.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0]; if (v) mark(v.target.id); }, { rootMargin: "-80px 0px -60% 0px" });
+  document.querySelectorAll(".csec[id]").forEach((s) => tocSpy.observe(s));
+  mark(links[0].getAttribute("href").slice(1));
+}
+
+function refsHTML(p, o) {
+  const refs = o.col ? schoolRows(p.id).filter((r) => r.marks[o.col]) : [];
+  return refs.length ? `<div class="refs">${refs.map((r) => { const m = r.marks[o.col]; return `<div class="ref"><span class="mini ${m === "rec" ? "S" : m === "not" ? "X" : "M"}">${m === "rec" ? "Parker: recommended" : m === "not" ? "Parker: not recommended" : "Parker: unclear"}</span>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener" title="${esc(r.reference)}">${esc(r.reference)} ↗</a>` : `<span title="${esc(r.reference)}">${esc(r.reference)}</span>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>`; }).join("")}</div>` : "";
+}
+
+function exerciseHTML(p, o) {
+  const ph = p.phases[S.level];
+  let h = beforeHTML(o.key);
+  h += `<div class="lvlbar"><div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div>${copyBtn([...ph.exercises.filter((e) => e.pt), ...ph.exercises.filter((e) => !e.pt)].map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
+  h += `<div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div>`;
+  const exRow = (ex) => `<div class="item ex"><span><div class="nm">${esc(ex.name)}<span class="kind">${esc(kindOf(ex.name))}</span></div><div class="cue">${esc(ex.cue)}</div>${ex.pt ? `<div class="exlinks"><button class="ptlink" data-jump="${ex.pt}" type="button">PT lab guide ›</button>${exById(ex.pt)?.video ? `<a class="vid sm" href="${esc(exById(ex.pt).video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}</div>` : ""}${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
+  const parker = ph.exercises.filter((e) => e.pt), others = ph.exercises.filter((e) => !e.pt);
+  if (parker.length) h += `<h3 class="exsec"><span class="schooltag">Parker University</span>From your PT lab guide</h3><div class="exlist">${parker.map(exRow).join("")}</div>`;
+  if (others.length) h += `<h3 class="exsec">General plan${parker.length ? `<small>More exercises to round out the level</small>` : ""}</h3><div class="exlist">${others.map(exRow).join("")}</div>`;
+  h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
+  return h + refsHTML(p, o);
 }
 
 function optHTML(p, o) {
-  const open = S.open.has(o.key);
   const cpt = billing(o.col).replace("*", "");
   const [k, st] = statusOf(o);
-  let h = `<div class="opt ${open ? "open" : ""}"><div class="opt-main" data-open="${o.key}"><span><div class="t">${esc(o.title)}</div><div class="s">${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}<span>${esc(o.detail)}</span>${o.v.plain ? `<span>${esc(o.v.plain)}</span>` : ""}${billing(o.col).endsWith("*") ? "<span>Billable Items</span>" : ""}</div></span><span class="status ${k}">${st}</span><button class="caret" type="button" aria-label="${open ? "Hide" : "Show"} details" aria-expanded="${open}">›</button></div>`;
-  if (!open) return h + `</div>`;
-  h += `<div class="detail">` + beforeHTML(o.key);
-  if (o.key === "exercise") {
-    const ph = p.phases[S.level];
-    h += `<div class="levels" role="group" aria-label="Level">${p.phases.map((_, i) => `<button data-level="${i}" aria-pressed="${S.level === i}" type="button">Level ${i + 1}</button>`).join("")}</div><div class="lvl-title">${esc(ph.title.replace(/^Phase \d+: /, ""))}</div><div class="lvl-goal">${esc(ph.goal)}</div><div class="lvl-copy">${copyBtn([...ph.exercises.filter((e) => e.pt), ...ph.exercises.filter((e) => !e.pt)].map((e) => exCopy(e.name, e.dose)).join("\n"), `level ${S.level + 1}`).replace(">Copy<", `>Copy level ${S.level + 1}<`)}</div>`;
-    const exRow = (ex) => `<div class="item ex"><span><div class="kind">${esc(kindOf(ex.name))}</div><div class="nm">${esc(ex.name)}</div>${ex.pt ? `<button class="ptlink" data-jump="${ex.pt}" type="button"><span class="schooltag">Parker University</span>PT lab guide ›</button>` : ""}${ex.pt && exById(ex.pt)?.video ? `<a class="vid sm" href="${esc(exById(ex.pt).video)}" target="_blank" rel="noopener">▶ Video</a>` : ""}<div class="cue">${esc(ex.cue)}</div>${scaleHTML(placeOf(ex.name))}</span>${doseHTML(ex.dose)}${copyBtn(exCopy(ex.name, ex.dose), ex.name)}</div>`;
-    const parker = ph.exercises.filter((e) => e.pt), others = ph.exercises.filter((e) => !e.pt);
-    if (parker.length) h += `<div class="exsec"><span class="schooltag">Parker University</span>From your PT lab guide</div>${parker.map(exRow).join("")}`;
-    if (others.length) h += `<div class="exsec">General plan${parker.length ? `<small>More exercises to round out the level</small>` : ""}</div>${others.map(exRow).join("")}`;
-    h += `<div class="note"><b>Move up when:</b> ${esc(ph.progressWhen)}</div>`;
-  } else if (o.key === "education") {
-    h += `<div class="note" style="margin-top:0;font-size:15px">${esc(p.edu)}</div>`;
+  let h = `<article class="tblock"><div class="tb-h"><h4>${esc(o.title)}</h4>${cpt ? `<span class="cpt">${esc(cpt)}</span>` : ""}${billing(o.col).endsWith("*") ? `<span class="bill">Billable item</span>` : ""}<span class="status ${k}">${st}</span></div>`;
+  if (o.detail && o.key !== "education" && !o.items.length) h += `<p class="tb-d">${esc(o.detail)}</p>`;
+  h += beforeHTML(o.key);
+  if (o.key === "education") {
+    h += `<p class="tb-body">${esc(p.edu)}</p>`;
   } else if (o.items.length) {
     if (o.key === "adjust") h += `<div class="warn">${p.region === "Neck and upper back" ? "Before cervical manipulation: screen for cervical arterial dysfunction and instability, and get informed consent." : "Before manipulation: rule out fracture, instability, bone weakening disease and anticoagulant use. Get informed consent."}</div>`;
-    o.items.forEach((it) => {
-      const code = itemCode(p, it);
-      h += `<div class="item ${code === "X" ? "x" : ""}"><span><div class="nm">${esc(it.name)}</div><div class="cue">${esc(it.detail)}</div>${it.ref && p.sources[it.ref - 1] ? `<div class="isrc">${p.sources[it.ref - 1].url ? `<a href="${esc(p.sources[it.ref - 1].url)}" target="_blank" rel="noopener">${esc(p.sources[it.ref - 1].cite)} ↗</a>` : esc(p.sources[it.ref - 1].cite)}</div>` : ""}</span><span class="mini ${code}">${TAGTEXT[code] || code}</span></div>`;
-    });
-  } else h += `<div class="note" style="margin-top:0">No specific technique listed for this condition. See Parker University's guidance below.</div>`;
-  const refs = o.col ? schoolRows(p.id).filter((r) => r.marks[o.col]) : [];
-  if (refs.length) h += `<div class="refs">${refs.map((r) => { const m = r.marks[o.col]; return `<div class="ref"><span class="schooltag">Parker University</span><span class="mini ${m === "rec" ? "S" : m === "not" ? "X" : "M"}">${m === "rec" ? "Recommended" : m === "not" ? "Not recommended" : "Unclear"}</span>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.reference)} ↗</a>` : `<span>${esc(r.reference)}</span>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>`; }).join("")}</div>`;
-  return h + `</div></div>`;
+    h += `<ul class="tb-items">${o.items.map((it) => {
+      const code = itemCode(p, it), src = it.ref && p.sources[it.ref - 1];
+      return `<li class="${code === "X" ? "x" : ""}"><div><b>${esc(it.name)}</b>${it.detail ? ` <span>${esc(it.detail)}</span>` : ""}${src ? `<div class="isrc">${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.cite)} ↗</a>` : esc(src.cite)}</div>` : ""}</div>${code && code !== o.v.code ? `<span class="mini ${code}">${esc(TAGTEXT[code] || code)}</span>` : ""}</li>`;
+    }).join("")}</ul>`;
+  }
+  return h + refsHTML(p, o) + `</article>`;
 }
 
 function doseHTML(dose) {
@@ -264,16 +293,17 @@ function doseHTML(dose) {
 }
 
 function infosHTML(p) {
-  let h = `<div class="infos" id="about">`;
-  h += examLinksHTML(p);
-  if (p.recognize) h += `<details class="info"><summary>Recognize</summary><div class="body"><div><b>Who:</b> ${esc(p.recognize.who)}</div><div><b>Presents with:</b> ${esc(p.recognize.signs)}</div><div><b>Exam:</b> ${esc(p.recognize.exam)}</div></div></details>`;
-  if (p.flags && p.flags.length && p.kind !== "refer") h += `<details class="info"><summary><span class="lamp X"></span>Red flags: refer out if</summary><div class="body"><ul>${p.flags.map((f) => `<li>${esc(f)}</li>`).join("")}</ul></div></details>`;
+  let h = "";
+  const exams = examTopicsFor(p.id);
+  if (exams.length) h += `<section class="csec" id="exam"><div class="csec-h"><h2 class="disp">Exam</h2><span class="schooltag">Parker University</span></div><p class="lead">From your lab manuals.</p><div class="xlist">${exams.map(({ t, b }) => `<button class="xrow" data-topic="${t.id}" data-book="${b.id}" type="button"><span class="mini N">${b.id === "ortho" ? "Ortho" : "Neuro"}</span><span><b>${esc(t.title)}</b><small>${esc(t.tests.slice(0, 5).map((x) => x.name).join(", "))}</small></span>${chev}</button>`).join("")}</div></section>`;
+  if (p.recognize) h += `<section class="csec" id="recognize"><h2 class="disp">Recognize</h2><dl class="facts"><dt>Who</dt><dd>${esc(p.recognize.who)}</dd><dt>Presents with</dt><dd>${esc(p.recognize.signs)}</dd><dt>Exam</dt><dd>${esc(p.recognize.exam)}</dd></dl></section>`;
+  if (p.flags && p.flags.length && p.kind !== "refer") h += `<section class="csec" id="flags"><div class="csec-h"><h2 class="disp">Red flags</h2></div><p class="lead">Refer out if:</p><ul class="flaglist">${p.flags.map((f) => `<li>${esc(f)}</li>`).join("")}</ul></section>`;
   const rows = schoolRows(p.id);
-  h += `<span id="evidence"></span>`;
-  if (rows.length) h += `<details class="info" open><summary><span class="schooltag">Parker University</span>From Parker University's sheet</summary><div class="body">${rows.map((r) => `<div class="src"><div class="src-h">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener"><b>${esc(r.reference)}</b> ↗</a>` : `<b>${esc(r.reference)}</b>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>${r.notes.map((n) => `<div class="n">${esc(n)}</div>`).join("")}</div>`).join("")}</div></details>`;
+  h += `<section class="csec" id="evidence"><h2 class="disp">Sources</h2>`;
+  if (rows.length) h += `<h3 class="tier-h"><span class="schooltag">Parker University</span>From Parker University's sheet</h3><div class="srclist">${rows.map((r) => `<div class="src"><div class="src-h">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.reference)} ↗</a>` : `<span>${esc(r.reference)}</span>`}${copyBtn(cite(r.reference, r.link), "reference")}</div>${r.notes.map((n) => `<div class="n">${esc(n)}</div>`).join("")}</div>`).join("")}</div>`;
   const schoolLinks = new Set(D.school.map((r) => r.link).filter(Boolean));
-  h += `<details class="info"><summary>Other sources</summary><div class="body">${p.sources.map((s, i) => `<div class="src"><div class="src-h"><span>${schoolLinks.has(s.url) ? `<span class="schooltag">Parker University</span> ` : ""}${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${i + 1}. ${esc(s.cite)} ↗</a>` : `${i + 1}. ${esc(s.cite)}`}</span>${copyBtn(cite(s.cite, s.url), "reference")}</div></div>`).join("")}</div></details>`;
-  return h + `</div>`;
+  h += `<h3 class="tier-h">Other sources</h3><ol class="srclist">${p.sources.map((s) => `<li class="src"><div class="src-h"><span>${schoolLinks.has(s.url) ? `<span class="schooltag">Parker University</span> ` : ""}${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.cite)} ↗</a>` : esc(s.cite)}</span>${copyBtn(cite(s.cite, s.url), "reference")}</div></li>`).join("")}</ol></section>`;
+  return h;
 }
 
 // "3 x 12" -> "3 sets / 12 reps", "3 x 30 sec each" -> "3 sets / 30 sec each". Anything else is left as written.
@@ -396,7 +426,7 @@ function route() {
     render(); window.scrollTo(0, 0);
     const view = $("#view");
     view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter");
-    if (morphFrom) { const hero = view.querySelector(".rhero, .chero, .libhero"); if (hero) hero.style.viewTransitionName = "morph"; }
+    if (morphFrom) { const hero = view.querySelector(".ctile, .rhero, .chero, .libhero"); if (hero) hero.style.viewTransitionName = "morph"; }
     if (S.jump) { const el = document.getElementById(S.jump); S.jump = ""; if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); } }
   };
   const from = morphFrom; morphFrom = null;
@@ -426,6 +456,12 @@ function update() { const y = window.scrollY; $("#view").classList.remove("enter
 
 // ---------- events ----------
 function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
+// in-page section links (#plan, #treat...) scroll instead of changing the route
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('.toc a, .sn-links a'); if (!a) return;
+  const el = document.getElementById(a.getAttribute("href").slice(1)); if (!el) return;
+  e.preventDefault(); el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+});
 document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-ex],[data-excat],[data-goscreen],[data-xgroup],[data-topic],[data-therapy],[data-ladder],[data-id],[data-go],[data-side],[data-open],[data-level],[data-copy],[data-jump],[data-region],[data-result],[data-filter],#theme");
   if (!t) return;
@@ -472,7 +508,7 @@ window.addEventListener("hashchange", route);
 
 function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").setAttribute("aria-label", `Switch to ${t === "dark" ? "light" : "dark"} mode`); try { localStorage.setItem("atp-theme", t); } catch {} }
 
-const DATA_V = 31; // bump with the ?v= in index.html so browsers fetch new data
+const DATA_V = 32; // bump with the ?v= in index.html so browsers fetch new data
 (async function init() {
   let saved = null; try { saved = localStorage.getItem("atp-theme"); } catch {}
   setTheme(saved || "dark");
